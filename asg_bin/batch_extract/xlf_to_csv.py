@@ -47,10 +47,6 @@ def is_junk(source: str) -> bool:
     if re.match(r'^\d{8,}#[A-Z]', source):
         return True
 
-    # 纯数字/符号 无意义行
-    if re.match(r'^[\d#\-.:\s]+$', source):
-        return True
-
     # 组件/设备路径: 大写缩写开头含点, 如 CMES.CB  PartModel.params
     if (re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', source)
             and not source.startswith('Failed')
@@ -75,12 +71,16 @@ def is_junk(source: str) -> bool:
     if re.match(r'^\d+(\.\d+)?\s*[a-zA-Z/°²³²]+$', source):
         return True
 
-    # 纯数字/emoji/符号, 无英文字母 (6 👥, 100%, #1)
-    if not re.search(r'[a-zA-Z]', source) and re.search(r'\d', source):
+    # 无英文字母: 纯数字/符号/emoji (🔧 ┴ 🔃, 6 👥, 100%, 12345)
+    if source and not re.search(r'[a-zA-Z]', source):
+        return True
+
+    # 调试日志模板: 含 {0:g3} {1:%h} 等格式占位符 (数字开头的大括号)
+    if re.search(r'\{\d[\d,.:%a-zA-Z-]*\}', source):
         return True
 
     # 程序内部错误日志, 不需要翻译
-    if (source.startswith('Could not load')
+    if ('Could not load' in source
             or source.startswith('Failed to load')
             or source.startswith('Failed at')):
         return True
@@ -112,6 +112,7 @@ def export():
 
     rows = []
     filtered_count = 0
+    already_count = 0
     filter_categories = {}
 
     for unit in units:
@@ -151,8 +152,6 @@ def export():
                     cat = '序列化标记'
                 elif re.match(r'^\d{8,}#', source):
                     cat = 'ID结构化消息'
-                elif re.match(r'^[\d#\-.:\s]+$', source):
-                    cat = '纯数字符号'
                 elif re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', source):
                     cat = '组件路径'
                 elif re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', source):
@@ -163,13 +162,20 @@ def export():
                     cat = '多段点路径'
                 elif re.match(r'^\d+(\.\d+)?\s*[a-zA-Z/°²³²]+$', source):
                     cat = '数字+单位'
-                elif not re.search(r'[a-zA-Z]', source) and re.search(r'\d', source):
-                    cat = '纯数字/符号无英文'
-                elif source.startswith('Could not load') or source.startswith('Failed to load') or source.startswith('Failed at'):
+                elif not re.search(r'[a-zA-Z]', source):
+                    cat = '无英文字母'
+                elif re.search(r'\{\d[\d,.:%a-zA-Z-]*\}', source):
+                    cat = '调试日志模板'
+                elif 'Could not load' in source or source.startswith('Failed to load') or source.startswith('Failed at'):
                     cat = '内部错误日志'
                 else:
                     cat = '其他'
                 filter_categories[cat] = filter_categories.get(cat, 0) + 1
+                continue
+
+            # 已有中文翻译的跳过
+            if re.search(r'[\u4e00-\u9fff]', target):
+                already_count += 1
                 continue
 
             rows.append({
@@ -209,6 +215,8 @@ def export():
         print(f'  已自动过滤 {filtered_count} 条非可翻译内容:')
         for cat, cnt in sorted(filter_categories.items(), key=lambda x: -x[1]):
             print(f'    {cat}: {cnt}')
+    if already_count:
+        print(f'  已跳过 {already_count} 条已有中文翻译')
     print()
     print(f'  下一步: 用 Excel/WPS 打开 {os.path.basename(csv_path)}，编辑 target 列')
     print(f'  完成后: python csv_to_xlf.py {os.path.basename(csv_path)}')

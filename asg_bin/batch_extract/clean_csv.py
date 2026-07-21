@@ -30,11 +30,7 @@ def is_junk(source: str) -> bool:
     if re.match(r'^\d{8,}#[A-Z]', source):
         return True
 
-    # 5. 纯数字 / 符号 / hex字符 无意义行
-    if re.match(r'^[\d#\-.:\s]+$', source):
-        return True
-
-    # 6. 组件/设备路径: 大写缩写开头, 含点分隔路径
+    # 5. 组件/设备路径: 大写缩写开头, 含点分隔路径
     #    如 CMES.CB  CMPSMU A.ecCpnStaticLoad  PartModel.params
     if (re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', source)
             and not source.startswith('Failed')
@@ -59,12 +55,16 @@ def is_junk(source: str) -> bool:
     if re.match(r'^\d+(\.\d+)?\s*[a-zA-Z/°²³²]+$', source):
         return True
 
-    # 11. 纯数字/emoji/符号, 无英文字母 (6 👥, 100%, #1)
-    if not re.search(r'[a-zA-Z]', source) and re.search(r'\d', source):
+    # 11. 无英文字母: 纯数字/符号/emoji (🔧 ┴ 🔃, 6 👥, 100%, 12345)
+    if source and not re.search(r'[a-zA-Z]', source):
         return True
 
-    # 12. 程序内部错误日志, 不需要翻译
-    if (source.startswith('Could not load')
+    # 12. 调试日志模板: 含 {0:g3} {1:%h} 等格式占位符
+    if re.search(r'\{\d[\d,.:%a-zA-Z-]*\}', source):
+        return True
+
+    # 13. 程序内部错误日志, 不需要翻译
+    if ('Could not load' in source
             or source.startswith('Failed to load')
             or source.startswith('Failed at')):
         return True
@@ -108,8 +108,6 @@ def main():
                 cat = '序列化标记'
             elif re.match(r'^\d{8,}#', src):
                 cat = 'ID结构化消息'
-            elif re.match(r'^[\d#\-.:\s]+$', src):
-                cat = '纯数字符号'
             elif re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', src):
                 cat = '组件路径'
             elif re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', src):
@@ -120,13 +118,17 @@ def main():
                 cat = '多段点路径'
             elif re.match(r'^\d+(\.\d+)?\s*[a-zA-Z/°²³²]+$', src):
                 cat = '数字+单位'
-            elif not re.search(r'[a-zA-Z]', src) and re.search(r'\d', src):
-                cat = '纯数字/符号无英文'
-            elif src.startswith('Could not load') or src.startswith('Failed to load') or src.startswith('Failed at'):
+            elif not re.search(r'[a-zA-Z]', src):
+                cat = '无英文字母'
+            elif re.search(r'\{\d[\d,.:%a-zA-Z-]*\}', src):
+                cat = '调试日志模板'
+            elif 'Could not load' in src or src.startswith('Failed to load') or src.startswith('Failed at'):
                 cat = '内部错误日志'
             else:
                 cat = '其他'
             removed_categories[cat] = removed_categories.get(cat, 0) + 1
+        elif re.search(r'[\u4e00-\u9fff]', r['target']):
+            removed_categories['已有中文翻译'] = removed_categories.get('已有中文翻译', 0) + 1
         else:
             kept.append(r)
 
