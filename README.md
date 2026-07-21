@@ -50,12 +50,14 @@ python build.py --xlf ... --game ...            # 两个参数可同时使用
 
 导出为 CSV，用 Excel / WPS / LibreOffice 直接编辑 target 列即可。最直观，适合批量翻译。
 
-```bash
-# 1. 合并 + 导出为 CSV
-python asg_bin\batch_extract\xlf_to_csv.py asg_bin\batch_extract\xlf_merged_single.xlf
-# 输出: xlf_merged_single.csv
+`xlf_to_csv.py` 会自动过滤掉 hex 数据、组件路径、序列化标记等非可翻译内容（约 600 条）。
 
-# 2. 用 Excel/WPS 打开 xlf_merged_single.csv，编辑 target 列
+```bash
+# 1. 合并 + 导出为干净 CSV（自动过滤非翻译内容）
+python asg_bin\batch_extract\xlf_to_csv.py asg_bin\batch_extract\xlf_merged_single.xlf
+# 输出: xlf_merged_single.csv（~15,200 条可翻译段）
+
+# 2. 用 Excel/WPS 打开 CSV，编辑 target 列
 #    不要改动 source / source_file / unit_id / segment_id 列
 
 # 3. 导回 XLF 并拆分
@@ -143,7 +145,7 @@ xlf_merged/
 xlf_clean/ (15.8K 可翻译段, 824 文件)
     ↓ [merge_xlf.py] 合并为单文件
 xlf_merged_single.xlf
-    ├── [xlf_to_csv.py] → CSV → Excel/WPS 翻译 → csv_to_xlf.py ─┐
+    ├── [xlf_to_csv.py] → CSV（自动过滤非翻译内容）→ Excel/WPS 翻译 → csv_to_xlf.py ─┐
     └── [OmegaT + Okapi Filters] 翻译 → [split_translated_xlf.py] ─┤
                                                                   ↓
 xlf_clean/target/ (译文)
@@ -175,8 +177,9 @@ asg_bin/
     clean_xlf.py            # 非 UI 文本过滤
     merge_xlf.py            # 合并 clean/ 为单文件
     split_translated_xlf.py # 翻译后拆分回 target/
-    xlf_to_csv.py           # XLF → CSV（Excel/WPS 翻译）
+    xlf_to_csv.py           # XLF → CSV（自动过滤非翻译内容）
     csv_to_xlf.py           # CSV → XLF 并拆分到 target/
+    clean_csv.py            # 对已有 CSV 执行过滤清理
 ILocalizer2-master/         # ILocalizer2 工具集（参考）
 ```
 

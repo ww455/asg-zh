@@ -1,8 +1,14 @@
-"""将合并 XLF 导出为 CSV，可直接用 Excel/WPS 打开翻译。"""
+"""将合并 XLF 导出为 CSV，自动过滤非可翻译内容，可直接用 Excel/WPS 打开翻译。
+
+用法:
+  python xlf_to_csv.py <合并XLF> [输出CSV]
+  python xlf_to_csv.py xlf_merged_single.xlf
+"""
 
 import os
 import sys
 import csv
+import re
 from xml.etree import ElementTree as ET
 
 NS = 'urn:oasis:names:tc:xliff:document:2.0'
@@ -19,6 +25,50 @@ def xpath(el, path):
         result = new_result
     return result
 
+
+# ── 非可翻译过滤器 ─────────────────────────────
+
+def is_junk(source: str) -> bool:
+    """返回 True = 这条不用翻译，从 CSV 移除"""
+
+    # hex 序列化: XX-XX-XX-XX-XX-XX-XX-XX (8组以上)
+    if re.search(r'(?:[0-9A-Fa-f]{2}-){7,}[0-9A-Fa-f]{2}', source):
+        return True
+
+    # Unity 颜色常量
+    if re.match(r'^Solid\.\w+$', source) or re.match(r'^Color\.\w+$', source):
+        return True
+
+    # 序列化布尔标记
+    if re.match(r'^(?:True|False)#(?:True|False)', source):
+        return True
+
+    # 数字ID#NAME 结构化消息
+    if re.match(r'^\d{8,}#[A-Z]', source):
+        return True
+
+    # 纯数字/符号 无意义行
+    if re.match(r'^[\d#\-.:\s]+$', source):
+        return True
+
+    # 组件/设备路径: 大写缩写开头含点, 如 CMES.CB  PartModel.params
+    # 但保留 Could not load / Failed / Try / Check 等开头 (模板字符串)
+    if (re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', source)
+            and not source.startswith('Could not load')
+            and not source.startswith('Failed')
+            and not source.startswith('Try')
+            and not source.startswith('Check')
+            and not source.startswith('Cannot')):
+        return True
+
+    # 纯系统短名
+    if re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', source):
+        return True
+
+    return False
+
+
+# ── 导出 ───────────────────────────────────────
 
 def export():
     if len(sys.argv) < 2:
@@ -41,8 +91,10 @@ def export():
         return 1
 
     rows = []
+    filtered_count = 0
+    filter_categories = {}
+
     for unit in units:
-        # 提取来源文件和上下文
         notes = xpath(unit, 'notes')
         source_file = ''
         method_name = ''
@@ -58,7 +110,7 @@ def export():
         for seg in xpath(unit, 'segment'):
             seg_id = seg.get('id', '')
 
-            # 跳过方法边界标记（不是实际翻译内容）
+            # 跳过方法边界标记
             if seg_id == '__IGNORABLE_method_begin_mark':
                 continue
 
@@ -66,6 +118,29 @@ def export():
             source = src_el[0].text or '' if src_el else ''
             tgt_el = xpath(seg, 'target')
             target = tgt_el[0].text or '' if tgt_el else ''
+
+            # 过滤非可翻译内容
+            if is_junk(source):
+                filtered_count += 1
+                # 归类统计
+                if re.search(r'(?:[0-9A-Fa-f]{2}-){7,}[0-9A-Fa-f]{2}', source):
+                    cat = 'hex数据'
+                elif re.match(r'^Solid\.', source):
+                    cat = 'Unity常量'
+                elif re.match(r'^(?:True|False)#', source):
+                    cat = '序列化标记'
+                elif re.match(r'^\d{8,}#', source):
+                    cat = 'ID结构化消息'
+                elif re.match(r'^[\d#\-.:\s]+$', source):
+                    cat = '纯数字符号'
+                elif re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', source):
+                    cat = '组件路径'
+                elif re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', source):
+                    cat = '系统短名'
+                else:
+                    cat = '其他'
+                filter_categories[cat] = filter_categories.get(cat, 0) + 1
+                continue
 
             rows.append({
                 'source_file': source_file,
@@ -86,7 +161,13 @@ def export():
         writer.writerows(rows)
 
     print(f'  导出完成: {len(rows)} 条 segment → {csv_path}')
-    print(f'  提示: 在 Excel/WPS 中编辑 target 列即可，source 列不要改动')
+    if filtered_count:
+        print(f'  已自动过滤 {filtered_count} 条非可翻译内容:')
+        for cat, cnt in sorted(filter_categories.items(), key=lambda x: -x[1]):
+            print(f'    {cat}: {cnt}')
+    print()
+    print(f'  下一步: 用 Excel/WPS 打开 {os.path.basename(csv_path)}，编辑 target 列')
+    print(f'  完成后: python csv_to_xlf.py {os.path.basename(csv_path)}')
     return 0
 
 

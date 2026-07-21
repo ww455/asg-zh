@@ -1,0 +1,124 @@
+"""从翻译 CSV 中过滤非可翻译内容（hex数据、组件路径、序列化等）。"""
+
+import os
+import sys
+import csv
+import re
+from xml.etree import ElementTree as ET
+
+
+# ── 非可翻译规则 ──────────────────────────────────
+
+def is_junk(source: str) -> bool:
+    """返回 True 表示这条不用翻译，应从 CSV 移除。"""
+
+    # 1. hex 序列化数据: XX-XX-XX-XX-XX-XX-XX-XX (8组以上)
+    if re.search(r'(?:[0-9A-Fa-f]{2}-){7,}[0-9A-Fa-f]{2}', source):
+        return True
+
+    # 2. Unity 颜色常量
+    if re.match(r'^Solid\.\w+$', source):
+        return True
+    if re.match(r'^Color\.\w+$', source):
+        return True
+
+    # 3. 序列化布尔标记
+    if re.match(r'^(?:True|False)#(?:True|False)', source):
+        return True
+
+    # 4. 数字ID#NAME 结构化消息 (如 57767310131202#CMES CB TRIPPED#...)
+    if re.match(r'^\d{8,}#[A-Z]', source):
+        return True
+
+    # 5. 纯数字 / 符号 / hex字符 无意义行
+    if re.match(r'^[\d#\-.:\s]+$', source):
+        return True
+
+    # 6. 组件/设备路径: 大写缩写开头, 含点分隔路径
+    #    如 CMES.CB  CMPSMU A.ecCpnStaticLoad  PartModel.params
+    #    但保留 Could not load / Failed / Try / Check 等开头 (模板字符串)
+    if (re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', source)
+            and not source.startswith('Could not load')
+            and not source.startswith('Failed')
+            and not source.startswith('Try')
+            and not source.startswith('Check')
+            and not source.startswith('Cannot')):
+        return True
+
+    # 7. 纯系统短名: 大写缩写 + 空格 + 数字 (如 ESCU 1, EDU 2)
+    if re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', source):
+        return True
+
+    return False
+
+
+def main():
+    if len(sys.argv) < 2:
+        print('用法: python clean_csv.py <输入CSV> [输出CSV]')
+        print('  不指定输出则覆盖原文件')
+        return 1
+
+    in_path = sys.argv[1]
+    out_path = sys.argv[2] if len(sys.argv) > 2 else in_path
+
+    if not os.path.exists(in_path):
+        print(f'[ERROR] 文件不存在: {in_path}')
+        return 1
+
+    # 读取
+    with open(in_path, 'r', encoding='utf-8-sig') as f:
+        reader = csv.DictReader(f)
+        rows = list(reader)
+
+    total = len(rows)
+    fieldnames = reader.fieldnames
+
+    # 过滤
+    kept = []
+    removed_categories = {}  # reason -> count
+    for r in rows:
+        src = r['source']
+        if is_junk(src):
+            # 归类
+            if re.search(r'(?:[0-9A-Fa-f]{2}-){7,}[0-9A-Fa-f]{2}', src):
+                cat = 'hex数据'
+            elif re.match(r'^Solid\.', src):
+                cat = 'Unity常量'
+            elif re.match(r'^(?:True|False)#', src):
+                cat = '序列化标记'
+            elif re.match(r'^\d{8,}#', src):
+                cat = 'ID结构化消息'
+            elif re.match(r'^[\d#\-.:\s]+$', src):
+                cat = '纯数字符号'
+            elif re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', src):
+                cat = '组件路径'
+            elif re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', src):
+                cat = '系统短名'
+            else:
+                cat = '其他'
+            removed_categories[cat] = removed_categories.get(cat, 0) + 1
+        else:
+            kept.append(r)
+
+    # 写出
+    with open(out_path, 'w', newline='', encoding='utf-8-sig') as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(kept)
+
+    # 报告
+    removed = total - len(kept)
+    print(f'  原始: {total} 条')
+    print(f'  过滤: {removed} 条 ({removed/total*100:.1f}%)')
+    print(f'  剩余: {len(kept)} 条')
+    print()
+    print('  分类:')
+    for cat, cnt in sorted(removed_categories.items(), key=lambda x: -x[1]):
+        print(f'    {cat}: {cnt}')
+    print()
+    print(f'  输出: {out_path}')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
