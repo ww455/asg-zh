@@ -44,26 +44,53 @@ python build.py --xlf ... --game ...            # 两个参数可同时使用
 
 约 **15,800 条** UI 字符串需要翻译（已自动过滤掉 ~55K 代码标识符、路径、格式字符串等无用内容）。
 
-`xlf_clean/` 下有 **824 个 XLF 文件**（按程序集类型划分），直接在 OmegaT 中打开过多。建议**先合并为单个文件**翻译，翻译完再拆分：
+翻译方式二选一：
+
+### 方式 A：CSV 表格翻译（推荐）
+
+导出为 CSV，用 Excel / WPS / LibreOffice 直接编辑 target 列即可。最直观，适合批量翻译。
 
 ```bash
-# 合并所有 XLF 为单个文件（方便翻译）
+# 1. 合并 + 导出为 CSV
+python asg_bin\batch_extract\xlf_to_csv.py asg_bin\batch_extract\xlf_merged_single.xlf
+# 输出: xlf_merged_single.csv
+
+# 2. 用 Excel/WPS 打开 xlf_merged_single.csv，编辑 target 列
+#    不要改动 source / source_file / unit_id / segment_id 列
+
+# 3. 导回 XLF 并拆分
+python asg_bin\batch_extract\csv_to_xlf.py asg_bin\batch_extract\xlf_merged_single.csv
+# 输出: asg_bin\batch_extract\xlf_clean\target\
+
+# 4. 构建
+python build.py --xlf xlf_clean\target
+```
+
+### 方式 B：OmegaT（XLF 文件）
+
+适合用 OmegaT + Okapi Filters Plugin 的场景。`xlf_clean/` 下有 **824 个 XLF 文件**（按程序集类型划分），建议先合并为单个文件再翻：
+
+```bash
+# 合并所有 XLF 为单个文件
 python asg_bin\batch_extract\merge_xlf.py
 # 输出: asg_bin\batch_extract\xlf_merged_single.xlf
 
-# 翻译完成后的拆分
+# 翻译完成后拆分
 python asg_bin\batch_extract\split_translated_xlf.py asg_bin\batch_extract\xlf_merged_single.xlf
 # 输出: asg_bin\batch_extract\xlf_clean\target\
+
+# 构建
+python build.py --xlf xlf_clean\target
 ```
 
-**工作流：**
+**工作流总览：**
 
 1. **提取** — `BatchExtract.exe ASG_Slayed.exe asg_bin\batch_extract\xlf_new`
 2. **合并旧翻译** — `python asg_bin\batch_extract\merge_tmx.py`
 3. **过滤** — `python asg_bin\batch_extract\clean_xlf.py`
-4. **合并**（可选）— `python asg_bin\batch_extract\merge_xlf.py` → 得到单个 XLF 文件
-5. **翻译** — 用 **OmegaT**（需 **Okapi Filters Plugin**）打开 `xlf_merged_single.xlf` 或 `xlf_clean\`
-6. **拆分**（如第4步合并了）— `python asg_bin\batch_extract\split_translated_xlf.py xlf_merged_single.xlf`
+4. **合并** — `python asg_bin\batch_extract\merge_xlf.py`（再执行一次，生成 `xlf_merged_single.xlf`）
+5. **翻译** — 方式 A（CSV 表格）或方式 B（OmegaT）
+6. **导回** — 方式 A 用 `csv_to_xlf.py`，方式 B 用 `split_translated_xlf.py`
 7. **构建** — `python build.py --xlf xlf_clean\target`
 
 翻译记忆可从旧版 `asg-zh-omegat` 项目（未包含在本仓库中）获取。
@@ -90,7 +117,7 @@ python asg_bin\batch_extract\split_translated_xlf.py asg_bin\batch_extract\xlf_m
 | `zh-cn.json` | 运行时翻译数据（Units 1-7, ~2,500 条） |
 | `asg_bin/asm_tool/` | **核心工具**（C#, dnlib）。`replace-strings` 执行静态字符串替换，`patch-csm` 注入 GetLoc 运行时补丁 |
 | `asg_bin/rtlocalizer/` | **RtLocalizer.dll** 源码（C#）。运行时加载 `zh-cn.json`，通过 `GetLoc` 方法动态返回中文 |
-| `asg_bin/batch_extract/` | BatchExtract 源码 + 提取结果，含 `merge_tmx.py` / `clean_xlf.py` / `merge_xlf.py` / `split_translated_xlf.py` |
+| `asg_bin/batch_extract/` | BatchExtract 源码 + 提取结果 + 翻译工具。`merge_tmx.py` / `clean_xlf.py` / `merge_xlf.py` / `split_translated_xlf.py` / `xlf_to_csv.py` / `csv_to_xlf.py` |
 | `ILocalizer2-master/` | **ILocalizer2** 工具集源码（参考用，本流水线未使用）。含 ILStringExtractor2（从程序集提取文本）和 ILocalizer2（替换文本） |
 
 ### 需自行获取
@@ -114,10 +141,11 @@ xlf_new/ (76K 原始段)
 xlf_merged/
     ↓ [clean_xlf.py] 过滤非 UI 文本
 xlf_clean/ (15.8K 可翻译段, 824 文件)
-    ↓ [merge_xlf.py] 合并为单文件 (可选)
+    ↓ [merge_xlf.py] 合并为单文件
 xlf_merged_single.xlf
-    ↓ [OmegaT + Okapi Filters] 翻译
-    ↓ [split_translated_xlf.py] 拆分 (如合并)
+    ├── [xlf_to_csv.py] → CSV → Excel/WPS 翻译 → csv_to_xlf.py ─┐
+    └── [OmegaT + Okapi Filters] 翻译 → [split_translated_xlf.py] ─┤
+                                                                  ↓
 xlf_clean/target/ (译文)
     ↓ [build.py → replace-strings + patch-csm]
 ASG_zh.exe (汉化版)
@@ -145,8 +173,10 @@ asg_bin/
     xlf_clean/              # 过滤后的可翻译文件 (~15.8K 段)
     merge_tmx.py            # 旧 TMX 匹配合并
     clean_xlf.py            # 非 UI 文本过滤
-    merge_xlf.py            # 合并 clean/ 为单文件（方便 OmegaT 翻译）
-    split_translated_xlf.py # 翻译后的单文件拆分回 target/
+    merge_xlf.py            # 合并 clean/ 为单文件
+    split_translated_xlf.py # 翻译后拆分回 target/
+    xlf_to_csv.py           # XLF → CSV（Excel/WPS 翻译）
+    csv_to_xlf.py           # CSV → XLF 并拆分到 target/
 ILocalizer2-master/         # ILocalizer2 工具集（参考）
 ```
 

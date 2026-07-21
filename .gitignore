@@ -21,8 +21,9 @@ path.json
 **/bin/
 **/obj/
 
-# 合并 XLF（生成物）
+# 翻译中间产物
 asg_bin/batch_extract/xlf_merged_single.xlf
+asg_bin/batch_extract/xlf_merged_single.csv
 asg_bin/batch_extract/xlf_clean/target/
 
 # 旧打包 / 输出
