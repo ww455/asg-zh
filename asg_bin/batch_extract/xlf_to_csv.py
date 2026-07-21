@@ -71,8 +71,12 @@ def is_junk(source: str) -> bool:
     if re.match(r'^\d+(\.\d+)?\s*[a-zA-Z/°²³²]+$', source):
         return True
 
-    # 无英文字母: 纯数字/符号/emoji (🔧 ┴ 🔃, 6 👥, 100%, 12345)
+    # 无英文字母: 纯数字/符号/emoji (🔧 ┴ 🔃, 6 👥, 100%)
     if source and not re.search(r'[a-zA-Z]', source):
+        return True
+
+    # 仅有缩写无完整单词 (≤2字母): =-- t, [🔧↦] ΔV, -888.88 V, CB ○
+    if re.search(r'[a-zA-Z]', source) and not re.search(r'[a-zA-Z]{3,}', source):
         return True
 
     # 调试日志模板: 含 {0:g3} {1:%h} 等格式占位符 (数字开头的大括号)
@@ -164,6 +168,8 @@ def export():
                     cat = '数字+单位'
                 elif not re.search(r'[a-zA-Z]', source):
                     cat = '无英文字母'
+                elif re.search(r'[a-zA-Z]', source) and not re.search(r'[a-zA-Z]{3,}', source):
+                    cat = '仅缩写无单词'
                 elif re.search(r'\{\d[\d,.:%a-zA-Z-]*\}', source):
                     cat = '调试日志模板'
                 elif 'Could not load' in source or source.startswith('Failed to load') or source.startswith('Failed at'):

@@ -55,11 +55,15 @@ def is_junk(source: str) -> bool:
     if re.match(r'^\d+(\.\d+)?\s*[a-zA-Z/°²³²]+$', source):
         return True
 
-    # 11. 无英文字母: 纯数字/符号/emoji (🔧 ┴ 🔃, 6 👥, 100%, 12345)
+    # 11. 无英文字母: 纯数字/符号/emoji (🔧 ┴ 🔃, 6 👥, 100%)
     if source and not re.search(r'[a-zA-Z]', source):
         return True
 
-    # 12. 调试日志模板: 含 {0:g3} {1:%h} 等格式占位符
+    # 12. 仅有缩写无完整单词 (≤2字母): =-- t, [🔧↦] ΔV, -888.88 V
+    if re.search(r'[a-zA-Z]', source) and not re.search(r'[a-zA-Z]{3,}', source):
+        return True
+
+    # 13. 调试日志模板: 含 {0:g3} {1:%h} 等格式占位符
     if re.search(r'\{\d[\d,.:%a-zA-Z-]*\}', source):
         return True
 
@@ -120,6 +124,8 @@ def main():
                 cat = '数字+单位'
             elif not re.search(r'[a-zA-Z]', src):
                 cat = '无英文字母'
+            elif re.search(r'[a-zA-Z]', src) and not re.search(r'[a-zA-Z]{3,}', src):
+                cat = '仅缩写无单词'
             elif re.search(r'\{\d[\d,.:%a-zA-Z-]*\}', src):
                 cat = '调试日志模板'
             elif 'Could not load' in src or src.startswith('Failed to load') or src.startswith('Failed at'):
