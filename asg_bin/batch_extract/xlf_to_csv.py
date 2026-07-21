@@ -52,9 +52,7 @@ def is_junk(source: str) -> bool:
         return True
 
     # 组件/设备路径: 大写缩写开头含点, 如 CMES.CB  PartModel.params
-    # 但保留 Could not load / Failed / Try / Check 等开头 (模板字符串)
     if (re.match(r'^[A-Z][A-Z0-9 .]+\.\w+', source)
-            and not source.startswith('Could not load')
             and not source.startswith('Failed')
             and not source.startswith('Try')
             and not source.startswith('Check')
@@ -70,8 +68,21 @@ def is_junk(source: str) -> bool:
         return True
 
     # 多段点路径(4+段, 无空格): 如 Color.BasaltAndDust.Layer.1
-    # 代码路径/着色器路径, 非 UI 文本
     if re.match(r'^[\w.]+\.\w+\.\w+\.\w+$', source) and ' ' not in source:
+        return True
+
+    # 测量值: 数字+单位 (20.0 kW, 12 V, 100 m/s, 45°C)
+    if re.match(r'^\d+(\.\d+)?\s*[a-zA-Z/°²³²]+$', source):
+        return True
+
+    # 纯数字/emoji/符号, 无英文字母 (6 👥, 100%, #1)
+    if not re.search(r'[a-zA-Z]', source) and re.search(r'\d', source):
+        return True
+
+    # 程序内部错误日志, 不需要翻译
+    if (source.startswith('Could not load')
+            or source.startswith('Failed to load')
+            or source.startswith('Failed at')):
         return True
 
     return False
@@ -146,6 +157,16 @@ def export():
                     cat = '组件路径'
                 elif re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', source):
                     cat = '系统短名'
+                elif re.match(r'^[A-Z][a-zA-Z]*\.[A-Z]\w*\.?\d*$', source):
+                    cat = '字体路径'
+                elif re.match(r'^[\w.]+\.\w+\.\w+\.\w+$', source):
+                    cat = '多段点路径'
+                elif re.match(r'^\d+(\.\d+)?\s*[a-zA-Z/°²³²]+$', source):
+                    cat = '数字+单位'
+                elif not re.search(r'[a-zA-Z]', source) and re.search(r'\d', source):
+                    cat = '纯数字/符号无英文'
+                elif source.startswith('Could not load') or source.startswith('Failed to load') or source.startswith('Failed at'):
+                    cat = '内部错误日志'
                 else:
                     cat = '其他'
                 filter_categories[cat] = filter_categories.get(cat, 0) + 1
@@ -163,6 +184,20 @@ def export():
     if not rows:
         print('[ERROR] 没有可翻译的 segment')
         return 1
+
+    # 按 source 去重，只保留第一次出现的
+    before_dedup = len(rows)
+    seen = set()
+    deduped = []
+    for r in rows:
+        s = r['source']
+        if s not in seen:
+            seen.add(s)
+            deduped.append(r)
+    rows = deduped
+    dup_count = before_dedup - len(rows)
+    if dup_count:
+        print(f'  已去重: 移除 {dup_count} 条重复')
 
     with open(csv_path, 'w', newline='', encoding='utf-8-sig') as f:
         writer = csv.DictWriter(f, fieldnames=['source_file', 'unit_id', 'segment_id', 'source', 'target', 'context'])
