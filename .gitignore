@@ -1,0 +1,27 @@
+# 工具索引
+.codegraph/
+.omo/
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# 构建产物
+ASG_Slayed_static.exe
+ASG_Slayed_static_mod.exe
+ASG_Slayed_zh.exe
+
+# 运行时/配置
+*.log
+ilstrex_hist.json
+path.json
+
+# .NET 构建产物
+**/bin/
+**/obj/
+
+# 旧打包 / 输出
+release/
+输出位置/
+打包参考/

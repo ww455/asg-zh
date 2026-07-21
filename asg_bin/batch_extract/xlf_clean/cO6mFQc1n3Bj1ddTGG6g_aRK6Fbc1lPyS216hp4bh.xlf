@@ -1,0 +1,3 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:xliff xmlns:ns0="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><ns0:file id="cO6mFQc1n3Bj1ddTGG6g_aRK6Fbc1lPyS216hp4bh"><ns0:unit id="CDCF038E0A2C165F" xml:space="preserve"><ns0:notes><ns0:note id="methodName">SetTravel</ns0:note></ns0:notes><ns0:segment id="__IGNORABLE_method_begin_mark"><ns0:source>— ¶ —————————————————————
+— SetTravel</ns0:source></ns0:segment><ns0:segment id="1"><ns0:source>rise time can't be &lt;= 0.0</ns0:source><ns0:target>rise time can't be &lt;= 0.0</ns0:target></ns0:segment><ns0:segment id="3"><ns0:source>fall time can't be &lt;= 0.0</ns0:source><ns0:target>fall time can't be &lt;= 0.0</ns0:target></ns0:segment></ns0:unit></ns0:file></ns0:xliff>

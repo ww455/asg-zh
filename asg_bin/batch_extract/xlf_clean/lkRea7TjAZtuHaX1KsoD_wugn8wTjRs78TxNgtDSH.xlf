@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:xliff xmlns:ns0="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><ns0:file id="lkRea7TjAZtuHaX1KsoD_wugn8wTjRs78TxNgtDSH"><ns0:unit id="654627A9B2C0627A" xml:space="preserve"><ns0:segment id="__IGNORABLE_method_begin_mark"><ns0:source>— ¶ —————————————————————
+— 654627A9B2C0627A</ns0:source></ns0:segment><ns0:segment id="0"><ns0:source>UI.Blue</ns0:source><ns0:target>UI.Blue</ns0:target></ns0:segment><ns0:segment id="1"><ns0:source>UI.Green</ns0:source><ns0:target>UI.Green</ns0:target></ns0:segment><ns0:segment id="4"><ns0:source>SegoeUISymbol.Regular.12</ns0:source><ns0:target>SegoeUISymbol.Regular.12</ns0:target></ns0:segment><ns0:segment id="5"><ns0:source>Solid.White</ns0:source><ns0:target>Solid.White</ns0:target></ns0:segment><ns0:segment id="8"><ns0:source>warp
+= 1</ns0:source><ns0:target>warp
+= 1</ns0:target></ns0:segment><ns0:segment id="9"><ns0:source>SegoeUISymbol.Regular.12</ns0:source><ns0:target>SegoeUISymbol.Regular.12</ns0:target></ns0:segment><ns0:segment id="10"><ns0:source>set time warp = 1</ns0:source><ns0:target>调定 time warp = 1</ns0:target></ns0:segment><ns0:segment id="12"><ns0:source>warp
+×10</ns0:source><ns0:target>warp
+×10</ns0:target></ns0:segment><ns0:segment id="13"><ns0:source>SegoeUISymbol.Regular.12</ns0:source><ns0:target>SegoeUISymbol.Regular.12</ns0:target></ns0:segment><ns0:segment id="14"><ns0:source>time warp = time warp ×10</ns0:source><ns0:target>time warp = time warp ×10</ns0:target></ns0:segment><ns0:segment id="16"><ns0:source>warp
+÷10</ns0:source><ns0:target>warp
+÷10</ns0:target></ns0:segment><ns0:segment id="17"><ns0:source>SegoeUISymbol.Regular.12</ns0:source><ns0:target>SegoeUISymbol.Regular.12</ns0:target></ns0:segment><ns0:segment id="18"><ns0:source>time warp = time warp ÷10</ns0:source><ns0:target>time warp = time warp ÷10</ns0:target></ns0:segment><ns0:segment id="20"><ns0:source>△ track
+parent object</ns0:source><ns0:target>△ track
+parent object</ns0:target></ns0:segment><ns0:segment id="21"><ns0:source>SegoeUISymbol.Regular.12</ns0:source><ns0:target>SegoeUISymbol.Regular.12</ns0:target></ns0:segment><ns0:segment id="22"><ns0:source>change camera tracking to parent object in system</ns0:source><ns0:target>change camera tracking to parent object in system</ns0:target></ns0:segment></ns0:unit><ns0:unit id="CA7BC779B9172344" xml:space="preserve"><ns0:segment id="__IGNORABLE_method_begin_mark"><ns0:source>— ¶ —————————————————————
+— CA7BC779B9172344</ns0:source></ns0:segment><ns0:segment id="0"><ns0:source>simTime = {0:%h}h {0:%m}m {0:%s}s
+time warp = x {1}</ns0:source><ns0:target>simTime = {0:%h}h {0:%m}m {0:%s}s
+time warp = x {1}</ns0:target></ns0:segment><ns0:segment id="1"><ns0:source>simTime = {0:%d}d {0:%h}h {0:%m}m {0:%s}s
+time warp = x {1}</ns0:source><ns0:target>simTime = {0:%d}d {0:%h}h {0:%m}m {0:%s}s
+time warp = x {1}</ns0:target></ns0:segment><ns0:segment id="2"><ns0:source>simTime = {0:f0}y {1:%d}d {1:%h}h {1:%m}m {1:%s}s
+time warp = x {2}</ns0:source><ns0:target>simTime = {0:f0}y {1:%d}d {1:%h}h {1:%m}m {1:%s}s
+time warp = x {2}</ns0:target></ns0:segment></ns0:unit></ns0:file></ns0:xliff>

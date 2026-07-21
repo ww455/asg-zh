@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?><xliff srcLang="en-us" trgLang="zh-cn" version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0"><file id="KQdcRnEUONVACGsgWxrF_Vb60I3EUJdhUldm70YMQ"><unit id="D2782ED3BE03E5DF" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D2782ED3BE03E5DF</source></segment><segment id="0"><source>⚠ unknown type</source><target>⚠ unknown type</target></segment><segment id="1"><source>Refuel</source>
+        <target>加注</target></segment><segment id="2"><source>Passenger</source>
+        <target>乘客</target></segment><segment id="3"><source>Mil/Cargo</source>
+        <target>军用/货运</target></segment><segment id="4"><source>Shipyard</source>
+        <target>船坞</target></segment></unit><unit id="A1D30B984A86F93C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A1D30B984A86F93C</source></segment><segment id="0"><source>State??</source><target>State??</target></segment><segment id="1"><source>Armed ○</source>
+        <target>预位 ○</target></segment><segment id="2"><source>Arming...</source>
+        <target>预位中...</target></segment><segment id="3"><source>Locking...</source>
+        <target>锁定中...</target></segment><segment id="4"><source>Locked ●</source>
+        <target>锁定 ●</target></segment><segment id="5"><source>Releasing...</source>
+        <target>解锁中...</target></segment><segment id="6"><source>Releasing...</source>
+        <target>解锁中...</target></segment><segment id="7"><source>Closing...</source>
+        <target>关闭中...</target></segment><segment id="8"><source>Closed ⛔</source>
+        <target>关闭 ⛔</target></segment></unit></file></xliff>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="LibILocalizer2" HintPath="..\..\ILocalizer2-master\out\LibILocalizer2.dll" />
+    <Reference Include="dnlib" HintPath="..\..\ILocalizer2-master\out\dnlib.dll" />
+    <Reference Include="Xliff.OM" HintPath="..\..\ILocalizer2-master\out\Xliff.OM.dll" />
+  </ItemGroup>
+</Project>
