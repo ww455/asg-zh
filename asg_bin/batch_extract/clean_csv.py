@@ -49,6 +49,14 @@ def is_junk(source: str) -> bool:
     if re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', source):
         return True
 
+    # 8. 字体路径: FontName.Style.Size (如 SegoeUISymbol.Regular.8)
+    if re.match(r'^[A-Z][a-zA-Z]*\.[A-Z]\w*\.?\d*$', source):
+        return True
+
+    # 9. 多段点路径(4+段,无空格): Color.BasaltAndDust.Layer.1
+    if re.match(r'^[\w.]+\.\w+\.\w+\.\w+$', source) and ' ' not in source:
+        return True
+
     return False
 
 
@@ -94,6 +102,10 @@ def main():
                 cat = '组件路径'
             elif re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', src):
                 cat = '系统短名'
+            elif re.match(r'^[A-Z][a-zA-Z]*\.[A-Z]\w*\.?\d*$', src):
+                cat = '字体路径'
+            elif re.match(r'^[\w.]+\.\w+\.\w+\.\w+$', src):
+                cat = '多段点路径'
             else:
                 cat = '其他'
             removed_categories[cat] = removed_categories.get(cat, 0) + 1

@@ -65,6 +65,15 @@ def is_junk(source: str) -> bool:
     if re.match(r'^(?:CMES|ESCU|EDU|CMPSMU|CMPCU|COMMSU|EMAN|EMI|EPCU|CPV|DEC|DWR|APU)\s*\d*$', source):
         return True
 
+    # 字体路径: FontName.Style.Size  (如 SegoeUISymbol.Regular.8)
+    if re.match(r'^[A-Z][a-zA-Z]*\.[A-Z]\w*\.?\d*$', source):
+        return True
+
+    # 多段点路径(4+段, 无空格): 如 Color.BasaltAndDust.Layer.1
+    # 代码路径/着色器路径, 非 UI 文本
+    if re.match(r'^[\w.]+\.\w+\.\w+\.\w+$', source) and ' ' not in source:
+        return True
+
     return False
 
 
