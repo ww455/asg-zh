@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="cwgoOVT4IlOkjnWikwIC_EwPWxIT40Xl69B9GhHpU">
+    <unit id="81ED3B94A30E563E" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 81ED3B94A30E563E</source>
+      </segment>
+      <segment id="0">
+        <source>nfz.</source>
+        <target>nfz.</target>
+      </segment>
+    </unit>
+    <unit id="81ED3B94A30E563E_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 81ED3B94A30E563E</source>
+      </segment>
+      <segment id="0">
+        <source>nfz.</source>
+        <target>nfz.</target>
+      </segment>
+    </unit>
+    <unit id="B1DD60E60F5F05B3" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B1DD60E60F5F05B3</source>
+      </segment>
+      <segment id="0">
+        <source>msc</source>
+        <target>msc</target>
+      </segment>
+    </unit>
+    <unit id="B1DD60E60F5F05B3_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B1DD60E60F5F05B3</source>
+      </segment>
+      <segment id="0">
+        <source>msc</source>
+        <target>msc</target>
+      </segment>
+    </unit>
+    <unit id="09C08D96EE5E8758" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 09C08D96EE5E8758</source>
+      </segment>
+      <segment id="0">
+        <source>otcState.</source>
+        <target>otcState.</target>
+      </segment>
+    </unit>
+    <unit id="09C08D96EE5E8758_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 09C08D96EE5E8758</source>
+      </segment>
+      <segment id="0">
+        <source>otcState.</source>
+        <target>otcState.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

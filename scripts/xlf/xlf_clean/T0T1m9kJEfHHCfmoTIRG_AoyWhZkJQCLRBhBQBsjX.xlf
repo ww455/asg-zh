@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="T0T1m9kJEfHHCfmoTIRG_AoyWhZkJQCLRBhBQBsjX"><unit id="0E7062E58F06A673" xml:space="preserve"><notes><note id="methodName">Render3D</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Render3D</source></segment><segment id="1"><source>Not implemented</source>
+        <target>未实现</target></segment></unit><unit id="4B43B5256E499A9F" xml:space="preserve"><notes><note id="methodName">ConvertGeosphereData</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— ConvertGeosphereData</source></segment><segment id="1"><source>Problem converting the geosphere data</source><target>Problem converting the geosphere data</target></segment></unit><unit id="757ECF06622F7362" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 757ECF06622F7362</source></segment><segment id="0"><source>CreateVertexData.()=&gt;{return call back}</source><target>CreateVertexData.()=&gt;{return call back}</target></segment></unit></file></xliff>

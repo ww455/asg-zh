@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="cqgDU20XQLRpeYdGWPpR_YU2Q7G0XT0ILPOLo2Cdh"><unit id="76B5E742F4FC510C" xml:space="preserve"><notes><note id="methodName">ComputePlot</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— ComputePlot</source></segment><segment id="1"><source>time interval not bounded</source><target>time interval not bounded</target></segment></unit><unit id="644D20425BFECC6C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 644D20425BFECC6C</source></segment><segment id="1"><source>sma = {0:f2} Mkm</source>
+        <target>半长轴 = {0:f2} Mkm</target></segment><segment id="2"><source>sma = {0:f3} au</source>
+        <target>半长轴 = {0:f3} au</target></segment><segment id="3"><source>sma = {0:f3} ly</source>
+        <target>半长轴 = {0:f3} ly</target></segment><segment id="4"><source>ecc = {0:f3}</source>
+        <target>离心率 = {0:f3}</target></segment><segment id="5"><source>peD = {0:f1} km</source>
+        <target>近拱点距 = {0:f1} km</target></segment><segment id="6"><source>peD = {0:f2} Mkm</source>
+        <target>近拱点距 = {0:f2} Mkm</target></segment><segment id="7"><source>peD = {0:f3} au</source>
+        <target>近拱点距 = {0:f3} au</target></segment><segment id="8"><source>peD = {0:f3} ly</source>
+        <target>近拱点距 = {0:f3} ly</target></segment><segment id="9"><source>apD = {0:f1} km</source>
+        <target>远拱点距 = {0:f1} km</target></segment><segment id="10"><source>apD = {0:f2} Mkm</source>
+        <target>远拱点距 = {0:f2} Mkm</target></segment><segment id="11"><source>apD = {0:f3} au</source>
+        <target>远拱点距 = {0:f3} au</target></segment><segment id="12"><source>apD = {0:f3} ly</source>
+        <target>远拱点距 = {0:f3} ly</target></segment><segment id="13"><source>inc = {0:f2}°</source>
+        <target>倾角 = {0:f2}°</target></segment><segment id="14"><source>Orbital period = {0:%h}h {0:%m}m {0:%s}s</source>
+        <target>轨道周期 = {0:%h}h {0:%m}m {0:%s}s</target></segment><segment id="15"><source>Orbital period = {0:%d}d {0:%h}h {0:%m}m {0:%s}s</source>
+        <target>轨道周期 = {0:%d}d {0:%h}h {0:%m}m {0:%s}s</target></segment><segment id="16"><source>Orbital period = {0:f0}y {1:%d}d {1:%h}h {1:%m}m {1:%s}s</source>
+        <target>轨道周期 = {0:f0}y {1:%d}d {1:%h}h {1:%m}m {1:%s}s</target></segment><segment id="17"><source>Orbital period = {0:f0}y {1:%d}d {1:%h}h</source>
+        <target>轨道周期 = {0:f0}y {1:%d}d {1:%h}h</target></segment><segment id="18"><source>Orbital period = {0:f3}y</source>
+        <target>轨道周期 = {0:f3}y</target></segment><segment id="19"><source>Orbital period = {0:f3} My</source>
+        <target>轨道周期 = {0:f3} My</target></segment><segment id="20"><source>Avg. velocity = {0:f1} m/s</source>
+        <target>平均速度 = {0:f1} m/s</target></segment><segment id="21"><source>Avg. velocity = {0:f2} km/s</source>
+        <target>平均速度 = {0:f2} km/s</target></segment></unit></file></xliff>

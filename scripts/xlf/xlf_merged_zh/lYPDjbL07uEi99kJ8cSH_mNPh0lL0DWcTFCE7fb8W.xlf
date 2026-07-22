@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="lYPDjbL07uEi99kJ8cSH_mNPh0lL0DWcTFCE7fb8W">
+    <unit id="34E88DF5660B02EE" xml:space="preserve">
+      <notes>
+        <note id="methodName">TrySave</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TrySave</source>
+      </segment>
+      <segment id="2">
+        <source>cmdSlotA.</source>
+        <target>cmdSlotA.</target>
+      </segment>
+      <segment id="3">
+        <source>cmdSlotB.</source>
+        <target>cmdSlotB.</target>
+      </segment>
+      <segment id="4">
+        <source>cmdSlotC.</source>
+        <target>cmdSlotC.</target>
+      </segment>
+      <segment id="5">
+        <source>cmdSlotD.</source>
+        <target>cmdSlotD.</target>
+      </segment>
+    </unit>
+    <unit id="34E88DF5660B02EE_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="2">
+        <source>cmdSlotA.</source>
+        <target>cmdSlotA.</target>
+      </segment>
+      <segment id="3">
+        <source>cmdSlotB.</source>
+        <target>cmdSlotB.</target>
+      </segment>
+      <segment id="4">
+        <source>cmdSlotC.</source>
+        <target>cmdSlotC.</target>
+      </segment>
+      <segment id="5">
+        <source>cmdSlotD.</source>
+        <target>cmdSlotD.</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="pFj8aNGvEvnYBUarbj3O_Q7xF0DGvQkf9LNTqRy9X"><unit id="01F0C26AE0AF060D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 01F0C26AE0AF060D</source></segment><segment id="1"><source>LEAK</source>
+        <target>泄漏</target></segment><segment id="2"><source>LEAK</source>
+        <target>泄漏</target></segment><segment id="3"><source>LEAK</source>
+        <target>泄漏</target></segment></unit><unit id="86BDA2498695A918" xml:space="preserve"><notes><note id="methodName">RegisterAnalogNodes</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— RegisterAnalogNodes</source></segment><segment id="1"><source>[kPa]</source><target>[kPa]</target></segment></unit></file></xliff>

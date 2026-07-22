@@ -1,0 +1,544 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="RU0xN4sD4HuQ6YnGJtGS_xZJ7S9sD1Inmmqo2u0YO">
+    <unit id="E47C1FB576B84FA0" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— E47C1FB576B84FA0</source>
+      </segment>
+      <segment id="2">
+        <source>[NOIA]</source>
+        <target>[NOIA]</target>
+      </segment>
+      <segment id="3">
+        <source>[NOIA]</source>
+        <target>[NOIA]</target>
+      </segment>
+      <segment id="5">
+        <source>OPOD </source>
+        <target>OPOD </target>
+      </segment>
+      <segment id="6">
+        <source>OPOD </source>
+        <target>OPOD </target>
+      </segment>
+      <segment id="8">
+        <source>Pwr</source>
+        <target>功率</target>
+      </segment>
+      <segment id="9">
+        <source>○ OFF </source>
+        <target>○ 关</target>
+      </segment>
+      <segment id="10">
+        <source>● ON</source>
+        <target>● 开</target>
+      </segment>
+      <segment id="11">
+        <source>Video Feed</source>
+        <target>视频源</target>
+      </segment>
+      <segment id="12">
+        <source>○ OFF </source>
+        <target>○ 关</target>
+      </segment>
+      <segment id="13">
+        <source>● ON</source>
+        <target>● 开</target>
+      </segment>
+      <segment id="14">
+        <source>Low light mode</source>
+        <target>Low 浅 mode</target>
+      </segment>
+      <segment id="15">
+        <source>○ OFF </source>
+        <target>○ 关</target>
+      </segment>
+      <segment id="16">
+        <source>● ON</source>
+        <target>● 开</target>
+      </segment>
+      <segment id="20">
+        <source>[OPOD </source>
+        <target>[OPOD </target>
+      </segment>
+      <segment id="22">
+        <source>[OPOD </source>
+        <target>[OPOD </target>
+      </segment>
+      <segment id="25">
+        <source>OPOD </source>
+        <target>OPOD </target>
+      </segment>
+      <segment id="26">
+        <source>OPOD </source>
+        <target>OPOD </target>
+      </segment>
+      <segment id="28">
+        <source>Pwr</source>
+        <target>功率</target>
+      </segment>
+      <segment id="33">
+        <source>HRP ❫⭅</source>
+        <target>HRP ❫⭅</target>
+      </segment>
+      <segment id="35">
+        <source>🌡♺ IRV</source>
+        <target>🌡♺ IRV（红外）</target>
+      </segment>
+      <segment id="39">
+        <source>🌡♺ UVX</source>
+        <target>🌡♺ UVX（紫外）</target>
+      </segment>
+      <segment id="43">
+        <source>Pwr</source>
+        <target>功率</target>
+      </segment>
+      <segment id="44">
+        <source>○ OFF </source>
+        <target>○ 关</target>
+      </segment>
+      <segment id="45">
+        <source>● ON</source>
+        <target>● 开</target>
+      </segment>
+      <segment id="49">
+        <source>HRP ❫⭅</source>
+        <target>HRP ❫⭅</target>
+      </segment>
+      <segment id="50">
+        <source>○ OFF</source>
+        <target>○ 关</target>
+      </segment>
+      <segment id="53">
+        <source>🌡♺ IRV</source>
+        <target>🌡♺ IRV（红外）</target>
+      </segment>
+      <segment id="54">
+        <source>○ OFF</source>
+        <target>○ 关</target>
+      </segment>
+      <segment id="60">
+        <source>🌡♺ UVX</source>
+        <target>🌡♺ UVX（紫外）</target>
+      </segment>
+      <segment id="61">
+        <source>○ OFF</source>
+        <target>○ 关</target>
+      </segment>
+    </unit>
+    <unit id="9DE23F6450F16157" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 9DE23F6450F16157</source>
+      </segment>
+      <segment id="0">
+        <source>3 Opod Setup</source>
+        <target>3 号光学舱设置</target>
+      </segment>
+    </unit>
+    <unit id="E5E429FF49E5ECA7" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— E5E429FF49E5ECA7</source>
+      </segment>
+      <segment id="0">
+        <source>Description</source>
+        <target>Description</target>
+      </segment>
+      <segment id="2">
+        <source>Aim</source>
+        <target>瞄准</target>
+      </segment>
+      <segment id="5">
+        <source>Exposure</source>
+        <target>曝光</target>
+      </segment>
+      <segment id="8">
+        <source>??</source>
+        <target>??</target>
+      </segment>
+    </unit>
+    <unit id="6E5E2333FC64DBB9" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 6E5E2333FC64DBB9</source>
+      </segment>
+      <segment id="1">
+        <source>Aim</source>
+        <target>瞄准</target>
+      </segment>
+      <segment id="4">
+        <source>Exposure</source>
+        <target>曝光</target>
+      </segment>
+      <segment id="23">
+        <source> min</source>
+        <target> min</target>
+      </segment>
+      <segment id="29">
+        <source>OFF</source>
+        <target>关闭</target>
+      </segment>
+    </unit>
+    <unit id="40CC3C52A90F996A" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 40CC3C52A90F996A</source>
+      </segment>
+      <segment id="13">
+        <source>⯐ TRACK</source>
+        <target>⯐ 跟踪</target>
+      </segment>
+    </unit>
+    <unit id="544D0425C07E0614" xml:space="preserve">
+      <notes>
+        <note id="methodName">Save</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Save</source>
+      </segment>
+      <segment id="0">
+        <source>opacity</source>
+        <target>opacity</target>
+      </segment>
+      <segment id="2">
+        <source>sSlotEdit.</source>
+        <target>sSlotEdit.</target>
+      </segment>
+    </unit>
+    <unit id="544D0425C07E0614_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="0">
+        <source>opacity</source>
+        <target>opacity</target>
+      </segment>
+      <segment id="2">
+        <source>sSlotEdit.</source>
+        <target>sSlotEdit.</target>
+      </segment>
+    </unit>
+    <unit id="7E7F6C2632C1AEDB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7E7F6C2632C1AEDB</source>
+      </segment>
+      <segment id="1">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="2">
+        <source>Error</source>
+        <target>错误</target>
+      </segment>
+      <segment id="3">
+        <source>Information</source>
+        <target>Information</target>
+      </segment>
+      <segment id="4">
+        <source>Thermal</source>
+        <target>热控制</target>
+      </segment>
+      <segment id="5">
+        <source>Electrical</source>
+        <target>电气</target>
+      </segment>
+      <segment id="6">
+        <source>Deuterium</source>
+        <target>Deuterium</target>
+      </segment>
+      <segment id="7">
+        <source>Helium</source>
+        <target>Helium</target>
+      </segment>
+      <segment id="8">
+        <source>Cryogenic</source>
+        <target>Cryogenic</target>
+      </segment>
+      <segment id="9">
+        <source>Hydrogen</source>
+        <target>Hydrogen</target>
+      </segment>
+      <segment id="10">
+        <source>Oxygen</source>
+        <target>Oxygen</target>
+      </segment>
+    </unit>
+    <unit id="7ECFEF70E2621ACB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source>
+      </segment>
+      <segment id="0">
+        <source>Shutter</source>
+        <target>Shutter</target>
+      </segment>
+    </unit>
+    <unit id="AA681AC0E68AE45D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— AA681AC0E68AE45D</source>
+      </segment>
+      <segment id="11">
+        <source>OPOD </source>
+        <target>OPOD </target>
+      </segment>
+      <segment id="12">
+        <source>OPOD </source>
+        <target>OPOD </target>
+      </segment>
+      <segment id="18">
+        <source>Set ⇶</source>
+        <target>设置 ⇶</target>
+      </segment>
+      <segment id="20">
+        <source>Install the selected global setup into the opods' sequencers</source>
+        <target>安装 the selected global setup into the opods' sequencers</target>
+      </segment>
+      <segment id="24">
+        <source>Store the current global setup (into the indicated memory slot)</source>
+        <target>存储当前全局设置（到指定存储槽位）</target>
+      </segment>
+      <segment id="26">
+        <source>DEL🖫</source>
+        <target>删除🖫</target>
+      </segment>
+      <segment id="29">
+        <source>Delete the selected setup (user defined slots only)</source>
+        <target>删除 the selected setup (user defined slots only)</target>
+      </segment>
+      <segment id="33">
+        <source>Add slot to the most fitting pod</source>
+        <target>添加槽位到最合适的光学舱</target>
+      </segment>
+      <segment id="35">
+        <source>↕ Select a slot preset (second line)
+◭ Install the slot preset (2nd → 1st line)</source>
+        <target>↕ 选择 a slot preset (second line) ◭ 安装 the slot preset (2nd → 1st line)</target>
+      </segment>
+      <segment id="39">
+        <source>Store the current slot setup</source>
+        <target>存储当前槽位设置</target>
+      </segment>
+      <segment id="41">
+        <source>DEL🖫</source>
+        <target>删除🖫</target>
+      </segment>
+      <segment id="44">
+        <source>Delete the selected slot setup (user defined slots only)</source>
+        <target>删除 the selected slot setup (user defined slots only)</target>
+      </segment>
+      <segment id="51">
+        <source>[no selection] appends a new slot with the defined settings
+[selected slot] updates the selected slot</source>
+        <target>[no selection] appends a new slot with the defined 设置 [selected slot] updates the selected slot</target>
+      </segment>
+      <segment id="56">
+        <source>Move the selected slot up</source>
+        <target>Move the selected slot 上</target>
+      </segment>
+      <segment id="61">
+        <source>Move the selected slot down</source>
+        <target>Move the selected slot 下</target>
+      </segment>
+      <segment id="66">
+        <source>Link the selected slot for edition</source>
+        <target>链接所选槽位以进行编辑</target>
+      </segment>
+      <segment id="71">
+        <source>Copy the selected slot for edition</source>
+        <target>复制 the selected slot for edition</target>
+      </segment>
+      <segment id="78">
+        <source>Delete the selected slot</source>
+        <target>删除 the selected slot</target>
+      </segment>
+      <segment id="81">
+        <source>CLR</source>
+        <target>清空</target>
+      </segment>
+      <segment id="85">
+        <source>Clear all slots</source>
+        <target>清除 全部 slots</target>
+      </segment>
+      <segment id="92">
+        <source>Display the hud marker for TRACK slots</source>
+        <target>显示 the 平视显示器 marker for TRACK slots</target>
+      </segment>
+      <segment id="97">
+        <source>Display the hud marker for SCAN slots</source>
+        <target>显示 the 平视显示器 marker for SCAN slots</target>
+      </segment>
+      <segment id="103">
+        <source>Set Az|Elv to opod #</source>
+        <target>设置方位角|仰角到光学舱 #</target>
+      </segment>
+      <segment id="104">
+        <source>'s default</source>
+        <target>'s 默认</target>
+      </segment>
+      <segment id="108">
+        <source>Set Az|Elv to 0°|0° (ship front)</source>
+        <target>设置方位角|仰角为 0°|0°（舰船前方）</target>
+      </segment>
+      <segment id="112">
+        <source>Activate the dynamic pod selection for the slot (track modes only ⯐)</source>
+        <target>为槽位激活动态光学舱选择（仅跟踪模式 ⯐）</target>
+      </segment>
+      <segment id="116">
+        <source>Aim at an Azimuth | Elevation direction (relative to ship)</source>
+        <target>Aim at an 方位角 | 仰角 direction (relative to ship)</target>
+      </segment>
+      <segment id="120">
+        <source>Display the manual aiming HUD</source>
+        <target>显示 the 手动 aiming 平视显示器</target>
+      </segment>
+      <segment id="124">
+        <source>Track selected OrbINT contact</source>
+        <target>跟踪选定的轨道情报目标</target>
+      </segment>
+      <segment id="128">
+        <source>Track selected map object
+⨺↕ bring history list | ◭ select current (indicated above '⌖')</source>
+        <target>Track selected 地图 object ⨺↕ bring history list | ◭ 选择 current (indicated above '⌖')</target>
+      </segment>
+      <segment id="130">
+        <source>◭ + drag = adjust aim direction</source>
+        <target>◭ + 拖动 = 调整瞄准方向</target>
+      </segment>
+      <segment id="135">
+        <source>High Resolution optical configuration, Field of View = 0.3°</source>
+        <target>High 分辨率 optical configuration, Field of View = 0.3°</target>
+      </segment>
+      <segment id="139">
+        <source>Wide Angle #1 optical configuration, Field of View = 2.0°</source>
+        <target>Wide 角度 #1 optical configuration, Field of View = 2.0°</target>
+      </segment>
+      <segment id="143">
+        <source>Wide Angle #2 optical configuration, Field of View = 8.0°</source>
+        <target>Wide 角度 #2 optical configuration, Field of View = 8.0°</target>
+      </segment>
+      <segment id="147">
+        <source>Set the number of observations to run during one pass</source>
+        <target>设置单次过境观测次数</target>
+      </segment>
+      <segment id="149">
+        <source>Set the delay between observations in the background cancellation mode
+◭ to reset to 0 s = single observation</source>
+        <target>Set the delay between observations in the background cancellation mode ◭ to 重置 to 0 s = single observation</target>
+      </segment>
+      <segment id="151">
+        <source>Set the lower cutoff T° for the IR band-pass filter</source>
+        <target>Set the 下部 cutoff T° for the IR band-pass 筛选</target>
+      </segment>
+      <segment id="153">
+        <source>Set the Higher cutoff T° for the IR band-pass filter</source>
+        <target>Set the Higher cutoff T° for the IR band-pass 筛选</target>
+      </segment>
+      <segment id="157">
+        <source>Runs the Automatic Exposure Control in the IR sub-band</source>
+        <target>运行红外子波段自动曝光控制</target>
+      </segment>
+      <segment id="161">
+        <source>Runs the Automatic Exposure Control in the Visible sub-band</source>
+        <target>Runs the Automatic Exposure Control in the 可见 sub-band</target>
+      </segment>
+      <segment id="165">
+        <source>Runs the Automatic Exposure Control in the UV sub-band</source>
+        <target>运行紫外子波段自动曝光控制</target>
+      </segment>
+      <segment id="169">
+        <source>Runs the Automatic Exposure Control in the X sub-band</source>
+        <target>运行 X 子波段自动曝光控制</target>
+      </segment>
+      <segment id="173">
+        <source>[Picture Peak] Automatic Exposure Control mode
+Stops the integration at the picture's first saturating pixel</source>
+        <target>[Picture Peak] Automatic Exposure Control mode Stops the integration at the picture's first saturating pixel</target>
+      </segment>
+      <segment id="177">
+        <source>[Picture HDR] Automatic Exposure Control mode
+Adjusts the average saturation level of the picture's dark pixels</source>
+        <target>[Picture HDR] Automatic Exposure Control mode Adjusts the 平均 saturation level of the picture's 深 pixels</target>
+      </segment>
+      <segment id="187">
+        <source>⨺↕ Set the maximum exposure time (upper bound on the AEC process)
+◭ Toggle between 0.1s and 1s steps</source>
+        <target>⨺↕ Set the 最大值 exposure time (upper bound 开 the AEC process) ◭ Toggle between 0.1s and 1s steps</target>
+      </segment>
+      <segment id="189">
+        <source>Set the average saturation level for the dark pixels in the HDR AEC modes (▢⬓, ⯐⬓)</source>
+        <target>Set the 平均 saturation level for the 深 pixels in the HDR AEC modes (▢⬓, ⯐⬓)</target>
+      </segment>
+    </unit>
+    <unit id="5A8F5CD7891D7682" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 5A8F5CD7891D7682</source>
+      </segment>
+      <segment id="0">
+        <source>Optical Sensors</source>
+        <target>光学传感器</target>
+      </segment>
+      <segment id="2">
+        <source>Pod Aim</source>
+        <target>光学舱瞄准</target>
+      </segment>
+      <segment id="3">
+        <source>Exposure Control (AEC)</source>
+        <target>曝光控制（AEC）</target>
+      </segment>
+      <segment id="4">
+        <source>Angle of View</source>
+        <target>角度 of View</target>
+      </segment>
+      <segment id="5">
+        <source>Scan / Track</source>
+        <target>扫描 / 跟踪</target>
+      </segment>
+      <segment id="6">
+        <source>Background</source>
+        <target>背景</target>
+      </segment>
+      <segment id="7">
+        <source>Cancellation</source>
+        <target>抵消</target>
+      </segment>
+      <segment id="8">
+        <source>IR band-pass filter</source>
+        <target>IR band-pass 筛选</target>
+      </segment>
+      <segment id="9">
+        <source>Presets</source>
+        <target>预设</target>
+      </segment>
+      <segment id="10">
+        <source>🞜 No selected contact</source>
+        <target>🞜 否 selected contact</target>
+      </segment>
+      <segment id="11">
+        <source>⌖ No selected target</source>
+        <target>⌖ 否 selected target</target>
+      </segment>
+      <segment id="14">
+        <source>Aft</source>
+        <target>艉</target>
+      </segment>
+      <segment id="15">
+        <source>Max ∫dt</source>
+        <target>最大积分时间</target>
+      </segment>
+      <segment id="33">
+        <source>§#88 | 8888 µµ | 888 ppp | 88888.3 s | ⚠️ out of arc errors and others§</source>
+        <target>§#88 | 8888 µµ | 888 ppp | 88888.3 s | ⚠️ 弧外误差及其他§</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

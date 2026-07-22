@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="eH2IF90rieyjhtcwlKbn_eObSYt0r2B7dJ1YXZwWv">
+    <unit id="1B0550A9FE49C5C0" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoadString</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoadString</source>
+      </segment>
+      <segment id="1">
+        <source>Unknown item: &lt;</source>
+        <target>未知 item: &lt;</target>
+      </segment>
+    </unit>
+    <unit id="EF91FCA461A5D62F" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoadDataFromFile</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoadDataFromFile</source>
+      </segment>
+      <segment id="6">
+        <source>Error while trying to load </source>
+        <target>错误 while trying to 加载</target>
+      </segment>
+    </unit>
+    <unit id="38438CAD004EC854" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoadSectionFromFile</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoadSectionFromFile</source>
+      </segment>
+      <segment id="6">
+        <source>Error while trying to load </source>
+        <target>错误 while trying to 加载</target>
+      </segment>
+    </unit>
+    <unit id="A75D0EE216EC9021" xml:space="preserve">
+      <notes>
+        <note id="methodName">SaveDataToFile</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— SaveDataToFile</source>
+      </segment>
+      <segment id="0">
+        <source>// Version: </source>
+        <target>// Version: </target>
+      </segment>
+      <segment id="6">
+        <source>Error while trying to save </source>
+        <target>错误 while trying to 保存</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="UPMV4k3i5eFQYgI4EsW8_F9Uq053iAbQgtiG7goLS"><unit id="837EA1E1D8A98D44" xml:space="preserve"><notes><note id="methodName">QueryFrom</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— QueryFrom</source></segment><segment id="0"><source>StaticLocator [key=</source><target>StaticLocator [key=</target></segment></unit><unit id="837EA1E1D8A98D44_1" xml:space="preserve"><notes><note id="methodName">TryQueryFrom</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryQueryFrom</source></segment><segment id="0"><source>StaticLocator [key=</source><target>StaticLocator [key=</target></segment></unit></file></xliff>

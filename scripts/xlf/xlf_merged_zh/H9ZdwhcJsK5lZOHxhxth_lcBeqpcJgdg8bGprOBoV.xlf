@@ -1,0 +1,659 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="H9ZdwhcJsK5lZOHxhxth_lcBeqpcJgdg8bGprOBoV">
+    <unit id="B8450559B6AD913F" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B8450559B6AD913F</source>
+      </segment>
+      <segment id="1">
+        <source>Crew</source>
+        <target>乘员</target>
+      </segment>
+      <segment id="4">
+        <source>Crew</source>
+        <target>乘员</target>
+      </segment>
+      <segment id="5">
+        <source>descs</source>
+        <target>descs</target>
+      </segment>
+      <segment id="7">
+        <source>Crew</source>
+        <target>乘员</target>
+      </segment>
+      <segment id="8">
+        <source>masses</source>
+        <target>masses</target>
+      </segment>
+      <segment id="11">
+        <source>Movement</source>
+        <target>移动</target>
+      </segment>
+      <segment id="14">
+        <source>Movement</source>
+        <target>移动</target>
+      </segment>
+      <segment id="17">
+        <source>Gear</source>
+        <target>乘员装备</target>
+      </segment>
+      <segment id="18">
+        <source>Respirator</source>
+        <target>呼吸器</target>
+      </segment>
+      <segment id="20">
+        <source>Gear</source>
+        <target>乘员装备</target>
+      </segment>
+      <segment id="23">
+        <source>Gear</source>
+        <target>乘员装备</target>
+      </segment>
+      <segment id="26">
+        <source>Gear</source>
+        <target>乘员装备</target>
+      </segment>
+      <segment id="29">
+        <source>Gear</source>
+        <target>乘员装备</target>
+      </segment>
+      <segment id="32">
+        <source>Stress</source>
+        <target>应力</target>
+      </segment>
+      <segment id="35">
+        <source>Stress</source>
+        <target>应力</target>
+      </segment>
+      <segment id="38">
+        <source>Stress</source>
+        <target>应力</target>
+      </segment>
+      <segment id="41">
+        <source>Stress</source>
+        <target>应力</target>
+      </segment>
+      <segment id="44">
+        <source>Stress</source>
+        <target>应力</target>
+      </segment>
+      <segment id="47">
+        <source>Stress</source>
+        <target>应力</target>
+      </segment>
+      <segment id="50">
+        <source>Stress</source>
+        <target>应力</target>
+      </segment>
+      <segment id="53">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="56">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="59">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="62">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="65">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="68">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="71">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="74">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="77">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="80">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="83">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="86">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="89">
+        <source>Atm</source>
+        <target>大气</target>
+      </segment>
+      <segment id="92">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="95">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="98">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="101">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="104">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="107">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="110">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="113">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="116">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="119">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="122">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="125">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="134">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="137">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="140">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="143">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="146">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="149">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="152">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="155">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="158">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="161">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="164">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="167">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="170">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="173">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="176">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="179">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="182">
+        <source>Skills</source>
+        <target>技能</target>
+      </segment>
+      <segment id="185">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="188">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="191">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="194">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="197">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="200">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="203">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="206">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="209">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="212">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="215">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="218">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="221">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="224">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="227">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="230">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="233">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="236">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="239">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="242">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="245">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="248">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="251">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="254">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="257">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="260">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="263">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="266">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="269">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="272">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="275">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="278">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="281">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="284">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="287">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="290">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="293">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="296">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="299">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="302">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="305">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="308">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="311">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="314">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="317">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="320">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="323">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="326">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="329">
+        <source>Hygiene</source>
+        <target>卫生用品</target>
+      </segment>
+      <segment id="341">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="344">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="347">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="350">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="353">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="356">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="359">
+        <source>Metabolism</source>
+        <target>Metabolism</target>
+      </segment>
+      <segment id="362">
+        <source>Stamina</source>
+        <target>耐力</target>
+      </segment>
+      <segment id="365">
+        <source>Missions</source>
+        <target>任务</target>
+      </segment>
+      <segment id="368">
+        <source>Missions</source>
+        <target>任务</target>
+      </segment>
+      <segment id="371">
+        <source>Missions</source>
+        <target>任务</target>
+      </segment>
+      <segment id="374">
+        <source>Missions</source>
+        <target>任务</target>
+      </segment>
+    </unit>
+    <unit id="B873FA5C24462F36" xml:space="preserve">
+      <notes>
+        <note id="methodName">SaveState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— SaveState</source>
+      </segment>
+      <segment id="0">
+        <source>cmbrs</source>
+        <target>cmbrs</target>
+      </segment>
+      <segment id="1">
+        <source>cmbr_</source>
+        <target>cmbr_</target>
+      </segment>
+      <segment id="2">
+        <source>psgrs</source>
+        <target>psgrs</target>
+      </segment>
+      <segment id="3">
+        <source>psgr_</source>
+        <target>psgr_</target>
+      </segment>
+    </unit>
+    <unit id="B873FA5C24462F36_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">LoadState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— LoadState</source>
+      </segment>
+      <segment id="0">
+        <source>cmbrs</source>
+        <target>cmbrs</target>
+      </segment>
+      <segment id="1">
+        <source>cmbr_</source>
+        <target>cmbr_</target>
+      </segment>
+      <segment id="2">
+        <source>psgrs</source>
+        <target>psgrs</target>
+      </segment>
+      <segment id="3">
+        <source>psgr_</source>
+        <target>psgr_</target>
+      </segment>
+    </unit>
+    <unit id="B02B130FECB368BB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B02B130FECB368BB</source>
+      </segment>
+      <segment id="0">
+        <source>location</source>
+        <target>位置</target>
+      </segment>
+      <segment id="1">
+        <source>destination</source>
+        <target>目的地</target>
+      </segment>
+    </unit>
+    <unit id="B02B130FECB368BB_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B02B130FECB368BB</source>
+      </segment>
+      <segment id="0">
+        <source>location</source>
+        <target>位置</target>
+      </segment>
+      <segment id="1">
+        <source>destination</source>
+        <target>目的地</target>
+      </segment>
+    </unit>
+    <unit id="0BCB6AA3B61C3344" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 0BCB6AA3B61C3344</source>
+      </segment>
+      <segment id="1">
+        <source>🍇 Food</source>
+        <target>🍇 食物</target>
+      </segment>
+      <segment id="2">
+        <source>🚰 Water</source>
+        <target>🚰 饮水</target>
+      </segment>
+      <segment id="3">
+        <source>💫 Flight Time</source>
+        <target>💫 飞行时间</target>
+      </segment>
+      <segment id="4">
+        <source>↯ Stress</source>
+        <target>↯ 压力</target>
+      </segment>
+      <segment id="5">
+        <source>⛆👃 Hab Air</source>
+        <target>⛆👃 住舱空气</target>
+      </segment>
+      <segment id="6">
+        <source>🌣 T° High</source>
+        <target>🌣 高温</target>
+      </segment>
+      <segment id="7">
+        <source>❄ T° Low</source>
+        <target>❄ 低温</target>
+      </segment>
+      <segment id="8">
+        <source>🔒 Location</source>
+        <target>🔒 乘员位置</target>
+      </segment>
+      <segment id="9">
+        <source>🔒 Gear</source>
+        <target>🔒 乘员装备</target>
+      </segment>
+      <segment id="10">
+        <source>☣👤 Hygiene</source>
+        <target>☣👤 个人卫生</target>
+      </segment>
+      <segment id="11">
+        <source>☣▢ Hygiene</source>
+        <target>☣▢ 环境卫生</target>
+      </segment>
+      <segment id="12">
+        <source>☣👕 Hygiene</source>
+        <target>☣👕 衣物卫生</target>
+      </segment>
+      <segment id="13">
+        <source>☤ Health</source>
+        <target>☤ 健康</target>
+      </segment>
+    </unit>
+    <unit id="A2F97809F30D5CEB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— A2F97809F30D5CEB</source>
+      </segment>
+      <segment id="0">
+        <source>flags</source>
+        <target>flags</target>
+      </segment>
+    </unit>
+    <unit id="A2F97809F30D5CEB_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— A2F97809F30D5CEB</source>
+      </segment>
+      <segment id="0">
+        <source>flags</source>
+        <target>flags</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

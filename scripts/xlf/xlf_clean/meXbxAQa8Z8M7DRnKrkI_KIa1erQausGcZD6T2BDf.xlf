@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="meXbxAQa8Z8M7DRnKrkI_KIa1erQausGcZD6T2BDf"><unit id="D32D946436592A9E" xml:space="preserve"><notes><note id="methodName">TrySave</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TrySave</source></segment><segment id="1"><source>a</source>
+        <target>半长轴</target></segment><segment id="5"><source>e</source>
+        <target>离心率</target></segment></unit><unit id="D32D946436592A9E_1" xml:space="preserve"><notes><note id="methodName">TryLoad</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryLoad</source></segment><segment id="1"><source>a</source>
+        <target>半长轴</target></segment><segment id="5"><source>e</source>
+        <target>离心率</target></segment></unit></file></xliff>

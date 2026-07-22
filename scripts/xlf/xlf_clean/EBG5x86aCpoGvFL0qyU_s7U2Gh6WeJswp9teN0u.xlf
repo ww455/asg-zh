@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="EBG5x86aCpoGvFL0qyU_s7U2Gh6WeJswp9teN0u"><unit id="133350B58208F5AB" xml:space="preserve"><notes><note id="methodName">FrameUpdate</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FrameUpdate</source></segment><segment id="3"><source>🏹 No selected mission</source><target>🏹 No selected mission</target></segment></unit><unit id="4C51F7B4AAE74547" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 4C51F7B4AAE74547</source></segment><segment id="1"><source>Warning</source><target>Warning</target></segment><segment id="2"><source>Error</source>
+        <target>错误</target></segment><segment id="3"><source>Information</source><target>Information</target></segment><segment id="4"><source>Electrical</source>
+        <target>电气</target></segment><segment id="5"><source>Deuterium</source><target>Deuterium</target></segment><segment id="6"><source>Oxygen</source><target>Oxygen</target></segment><segment id="7"><source>Cryogenic</source><target>Cryogenic</target></segment></unit><unit id="7ECFEF70E2621ACB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source></segment><segment id="0"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="6458D747AECEDA09" xml:space="preserve"><notes><note id="methodName">Display</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Display</source></segment><segment id="2"><source>Display</source>
+        <target>显示</target></segment></unit><unit id="84787295023470BC" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 84787295023470BC</source></segment><segment id="2"><source>Display</source>
+        <target>显示</target></segment></unit><unit id="C5FBE81863101278" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— C5FBE81863101278</source></segment><segment id="0"><source>🏹 AGV-N-280-080 | A-Gov §§§§§§§§§§</source><target>🏹 AGV-N-280-080 | A-Gov §§§§§§§§§§</target></segment></unit></file></xliff>

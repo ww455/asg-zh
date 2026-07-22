@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="J4jLZW0HnuK6AmDI4b5o_fKwdCf0HlBJ1VsqoCst4">
+    <unit id="7A1207CDD2D5FD97" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7A1207CDD2D5FD97</source>
+      </segment>
+      <segment id="0">
+        <source>: undefined scope</source>
+        <target>: 未定义 scope</target>
+      </segment>
+    </unit>
+    <unit id="864B1EF1F5C74F61" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 864B1EF1F5C74F61</source>
+      </segment>
+      <segment id="1">
+        <source>??</source>
+        <target>??</target>
+      </segment>
+    </unit>
+    <unit id="02B10A130A009D16" xml:space="preserve">
+      <notes>
+        <note id="methodName">Assign</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Assign</source>
+      </segment>
+      <segment id="1">
+        <source>Assign</source>
+        <target>赋值</target>
+      </segment>
+    </unit>
+    <unit id="CC740F841550C434" xml:space="preserve">
+      <notes>
+        <note id="methodName">Assign</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Assign</source>
+      </segment>
+      <segment id="1">
+        <source>Assign</source>
+        <target>赋值</target>
+      </segment>
+    </unit>
+    <unit id="CC740F841550C434_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">Assign</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Assign</source>
+      </segment>
+      <segment id="1">
+        <source>Assign</source>
+        <target>赋值</target>
+      </segment>
+    </unit>
+    <unit id="157BED8A61B52CEC" xml:space="preserve">
+      <notes>
+        <note id="methodName">Add</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Add</source>
+      </segment>
+      <segment id="1">
+        <source>Add</source>
+        <target>Add</target>
+      </segment>
+    </unit>
+    <unit id="157BED8A61B52CEC_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">Add</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Add</source>
+      </segment>
+      <segment id="1">
+        <source>Add</source>
+        <target>Add</target>
+      </segment>
+    </unit>
+    <unit id="F0E09E1E9F76FE41" xml:space="preserve">
+      <notes>
+        <note id="methodName">Sub</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Sub</source>
+      </segment>
+      <segment id="1">
+        <source>Sub</source>
+        <target>减法</target>
+      </segment>
+    </unit>
+    <unit id="F0E09E1E9F76FE41_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">Sub</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Sub</source>
+      </segment>
+      <segment id="1">
+        <source>Sub</source>
+        <target>减法</target>
+      </segment>
+    </unit>
+    <unit id="34CB05F7575425B8" xml:space="preserve">
+      <notes>
+        <note id="methodName">Mult</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Mult</source>
+      </segment>
+      <segment id="1">
+        <source>Mult</source>
+        <target>乘法</target>
+      </segment>
+    </unit>
+    <unit id="34CB05F7575425B8_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">Mult</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Mult</source>
+      </segment>
+      <segment id="1">
+        <source>Mult</source>
+        <target>乘法</target>
+      </segment>
+    </unit>
+    <unit id="300176D5F8167A3E" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 300176D5F8167A3E</source>
+      </segment>
+      <segment id="1">
+        <source>Div</source>
+        <target>Div</target>
+      </segment>
+    </unit>
+    <unit id="300176D5F8167A3E_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 300176D5F8167A3E</source>
+      </segment>
+      <segment id="1">
+        <source>Div</source>
+        <target>Div</target>
+      </segment>
+    </unit>
+    <unit id="8992AA08124D757C" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 8992AA08124D757C</source>
+      </segment>
+      <segment id="8">
+        <source>Concat</source>
+        <target>Concat</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

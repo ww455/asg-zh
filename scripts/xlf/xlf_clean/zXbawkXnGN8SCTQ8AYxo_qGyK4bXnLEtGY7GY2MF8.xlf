@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="zXbawkXnGN8SCTQ8AYxo_qGyK4bXnLEtGY7GY2MF8"><unit id="58FE4081EAB1F746" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 58FE4081EAB1F746</source></segment><segment id="1"><source>Fusion Δ⏰</source>
+        <target>聚变功率 Δ⏰</target></segment><segment id="2"><source>Add an alarm for the reactor's power-up</source>
+        <target>新建反应堆升功率闹钟</target></segment><segment id="4"><source>→[Mvr 📋</source>
+        <target>→【机动 📋</target></segment><segment id="5"><source>Invoke the Before Maneuver checklist</source>
+        <target>打开机动前检查单</target></segment><segment id="7"><source>Mvr]→ 📋</source>
+        <target>机动】→ 📋</target></segment><segment id="8"><source>Invoke the After Maneuver checklist</source>
+        <target>打开机动后检查单</target></segment><segment id="10"><source>→[Jump] 📋</source>
+        <target>→【跳跃】📋</target></segment><segment id="11"><source>Invoke the Jump checklist</source>
+        <target>打开跳跃检查单</target></segment><segment id="12"><source>📋strt☢</source><target>📋strt☢</target></segment><segment id="13"><source>Start ☢ 📋</source>
+        <target>起动 ☢ 📋</target></segment><segment id="14"><source>Invoke the Start Reactor checklist</source>
+        <target>打开反应堆起动检查单</target></segment><segment id="15"><source>📋glide</source><target>📋glide</target></segment><segment id="16"><source>Glide 📋</source>
+        <target>滑行 📋</target></segment><segment id="17"><source>Invoke the Approach Glide checklist</source>
+        <target>打开进近滑行检查单</target></segment><segment id="18"><source>📋dock</source><target>📋dock</target></segment><segment id="19"><source>Docking 📋</source>
+        <target>对接 📋</target></segment><segment id="20"><source>Invoke the Docking checklist</source>
+        <target>打开对接检查单</target></segment><segment id="21"><source>📋_Ap20_prms</source><target>📋_Ap20_prms</target></segment><segment id="22"><source>→ APP rαz</source>
+        <target>→ 进近 rαz</target></segment><segment id="23"><source>Send the planned approach (r,α,z) coordinates to the flight controller</source>
+        <target>将计划进近 (r,α,z) 坐标发送至飞行控制器</target></segment><segment id="25"><source>Sel [🞜]</source><target>Sel [🞜]</target></segment><segment id="26"><source>Select the corresponding orbInt contact</source><target>Select the corresponding orbInt contact</target></segment></unit><unit id="D93BA3B8182D275A" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D93BA3B8182D275A</source></segment><segment id="0"><source>Display log messages:</source><target>Display log messages:</target></segment><segment id="1"><source>[☸] Flight control</source>
+        <target>【☸】飞行控制</target></segment><segment id="2"><source>[📡] Comms</source>
+        <target>【📡】通信</target></segment><segment id="3"><source>[⚔] Tactical</source>
+        <target>【⚔】战术</target></segment><segment id="4"><source>[🔧] Engineering</source>
+        <target>【🔧】工程</target></segment><segment id="5"><source>[📏] Navigation</source>
+        <target>【📏】导航</target></segment><segment id="6"><source>[📚] Ship log</source>
+        <target>【📚】航行日志</target></segment><segment id="8"><source>ACK</source>
+        <target>确认</target></segment><segment id="10"><source>CLR</source>
+        <target>清空</target></segment></unit><unit id="3927FC2ED4953D4B" xml:space="preserve"><notes><note id="methodName">SaveState</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— SaveState</source></segment><segment id="2"><source>helmFltButton.</source><target>helmFltButton.</target></segment><segment id="3"><source>commsFltButton.</source><target>commsFltButton.</target></segment><segment id="4"><source>tacFltButton.</source><target>tacFltButton.</target></segment><segment id="5"><source>engFltButton.</source><target>engFltButton.</target></segment><segment id="6"><source>navFltButton.</source><target>navFltButton.</target></segment><segment id="7"><source>logFltButton.</source><target>logFltButton.</target></segment></unit><unit id="3927FC2ED4953D4B_1" xml:space="preserve"><notes><note id="methodName">LoadState</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— LoadState</source></segment><segment id="2"><source>helmFltButton.</source><target>helmFltButton.</target></segment><segment id="3"><source>commsFltButton.</source><target>commsFltButton.</target></segment><segment id="4"><source>tacFltButton.</source><target>tacFltButton.</target></segment><segment id="5"><source>engFltButton.</source><target>engFltButton.</target></segment><segment id="6"><source>navFltButton.</source><target>navFltButton.</target></segment><segment id="7"><source>logFltButton.</source><target>logFltButton.</target></segment></unit><unit id="C382B080735BBF17" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— C382B080735BBF17</source></segment><segment id="0"><source>Helium</source><target>Helium</target></segment><segment id="1"><source>Information</source><target>Information</target></segment><segment id="3"><source>Warning</source><target>Warning</target></segment><segment id="4"><source>Error</source>
+        <target>错误</target></segment><segment id="5"><source>Electrical</source>
+        <target>电气</target></segment><segment id="6"><source>Thermal</source>
+        <target>热控制</target></segment><segment id="7"><source>Cryogenic</source><target>Cryogenic</target></segment><segment id="8"><source>Hydrogen</source><target>Hydrogen</target></segment><segment id="9"><source>Deuterium</source><target>Deuterium</target></segment></unit><unit id="7ECFEF70E2621ACB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source></segment><segment id="0"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="EBA1ABE0A5E55C2A" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— EBA1ABE0A5E55C2A</source></segment><segment id="12"><source>Flight control messages filter ON/OFF</source>
+        <target>显示 / 隐藏飞行控制消息</target></segment><segment id="16"><source>Comms messages filter ON/OFF</source>
+        <target>显示 / 隐藏通信消息</target></segment><segment id="20"><source>Tactical messages filter ON/OFF</source>
+        <target>显示 / 隐藏战术消息</target></segment><segment id="24"><source>Engineering messages filter ON/OFF</source>
+        <target>显示 / 隐藏工程消息</target></segment><segment id="28"><source>Navigation messages filter ON/OFF</source>
+        <target>显示 / 隐藏导航消息</target></segment><segment id="32"><source>Ship log messages filter ON/OFF</source>
+        <target>显示 / 隐藏航行日志消息</target></segment><segment id="36"><source>Add manual log alarm (use selector to set the delay)
+Reference time = selected item / current time if no selected item</source>
+        <target>新建手动闹钟（旋钮设定延迟时间）
+若已选定某条日志消息，则延迟以所选消息的时间为基准，否则，延迟以当前时间为基准。</target></segment><segment id="39"><source>§§Fusion Δ⏰§§</source><target>§§Fusion Δ⏰§§</target></segment><segment id="41"><source>Invoke the related checklist and call-outs</source>
+        <target>打开相关检查单</target></segment><segment id="43"><source>⏰ delay</source>
+        <target>⏰ 延迟</target></segment><segment id="49"><source>Center: ⨺ to change value, ◭ reset (0 s)
+Ring: ⨺ to change increment value</source>
+        <target>内圈：⨺ 调整时间，◭ 重置为 0 s
+外圈：⨺ 设定调节步长</target></segment></unit><unit id="9D899D49E65D7674" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9D899D49E65D7674</source></segment><segment id="0"><source>Before Maneuver ⭯</source><target>Before Maneuver ⭯</target></segment><segment id="1"><source>After Maneuver ⭯</source>
+        <target>机动后 ⭯</target></segment><segment id="2"><source>Jump ⭯</source>
+        <target>跳跃 ⭯</target></segment><segment id="3"><source>Reactor Start</source>
+        <target>反应堆起动</target></segment><segment id="4"><source>Approach Glide</source>
+        <target>进近滑行</target></segment><segment id="5"><source>Docking</source>
+        <target>对接</target></segment></unit><unit id="30C02E9182665100" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 30C02E9182665100</source></segment><segment id="1"><source>⏰_RPwr</source><target>⏰_RPwr</target></segment><segment id="2"><source>Reactor power-up cue (from </source><target>Reactor power-up cue (from </target></segment><segment id="5"><source>Check reactor power</source>
+        <target>检查反应堆功率</target></segment><segment id="6"><source>Reactor power-up cue (</source>
+        <target>反应堆升功率提示（</target></segment><segment id="7"><source>, from </source><target>, from </target></segment><segment id="10"><source>Check reactor power (</source>
+        <target>检查反应堆功率（</target></segment><segment id="12"><source>⏰_RPwr</source><target>⏰_RPwr</target></segment><segment id="13"><source>⚠ Check reactor power ASAP</source>
+        <target>⚠ 立即检查反应堆功率</target></segment><segment id="14"><source>⚠ Check reactor power ASAP (</source>
+        <target>⚠ 立即检查反应堆功率（</target></segment></unit><unit id="D544C9C57F22E1DC" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D544C9C57F22E1DC</source></segment><segment id="4"><source>⚠ user alarm clamped to current time (check ⏰ delay w.r.t reference)</source>
+        <target>⚠ 用户闹钟已被限定至当前时间（检查 ⏰ 相对于基准时间的延迟）</target></segment></unit><unit id="70E5F83FCB2D04F6" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 70E5F83FCB2D04F6</source></segment><segment id="0"><source>Advisory log</source><target>Advisory log</target></segment></unit><unit id="BF8117298B48D487" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— BF8117298B48D487</source></segment><segment id="2"><source>± 1 min</source><target>± 1 min</target></segment><segment id="3"><source>± 5 min</source><target>± 5 min</target></segment><segment id="7"><source>undef</source>
+        <target>未定义</target></segment></unit></file></xliff>

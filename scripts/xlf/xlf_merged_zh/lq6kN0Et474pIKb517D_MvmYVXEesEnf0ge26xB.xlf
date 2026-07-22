@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="lq6kN0Et474pIKb517D_MvmYVXEesEnf0ge26xB">
+    <unit id="29D45438A9B42C1D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 29D45438A9B42C1D</source>
+      </segment>
+      <segment id="9">
+        <source>Reset</source>
+        <target>重置</target>
+      </segment>
+      <segment id="10">
+        <source>Reset</source>
+        <target>重置</target>
+      </segment>
+      <segment id="15">
+        <source>Auto</source>
+        <target>自动</target>
+      </segment>
+      <segment id="16">
+        <source>Auto</source>
+        <target>自动</target>
+      </segment>
+      <segment id="17">
+        <source>Waive</source>
+        <target>放弃</target>
+      </segment>
+      <segment id="18">
+        <source>Waive</source>
+        <target>放弃</target>
+      </segment>
+    </unit>
+    <unit id="FD1F0B66828B1540" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— FD1F0B66828B1540</source>
+      </segment>
+      <segment id="1">
+        <source>⚠</source>
+        <target>后被记为不合作 ⚠</target>
+      </segment>
+      <segment id="3">
+        <source>⚠</source>
+        <target>后被记为不合作 ⚠</target>
+      </segment>
+      <segment id="6">
+        <source>☑ Auto</source>
+        <target>☑ 自动</target>
+      </segment>
+      <segment id="7">
+        <source>☑ Auto</source>
+        <target>☑ 自动</target>
+      </segment>
+      <segment id="8">
+        <source>☐ Auto</source>
+        <target>☐ 自动</target>
+      </segment>
+      <segment id="9">
+        <source>☐ Auto</source>
+        <target>☐ 自动</target>
+      </segment>
+      <segment id="19">
+        <source>⚠ no checklist</source>
+        <target>⚠ 无检查单</target>
+      </segment>
+    </unit>
+    <unit id="45E632DC6F818357" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 45E632DC6F818357</source>
+      </segment>
+      <segment id="1">
+        <source>⚠</source>
+        <target>后被记为不合作 ⚠</target>
+      </segment>
+      <segment id="3">
+        <source>⚠</source>
+        <target>后被记为不合作 ⚠</target>
+      </segment>
+      <segment id="5">
+        <source>⚠ no checklist</source>
+        <target>⚠ 无检查单</target>
+      </segment>
+    </unit>
+    <unit id="9F4DD9C0EA43AB50" xml:space="preserve">
+      <notes>
+        <note id="methodName">TrySave</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TrySave</source>
+      </segment>
+      <segment id="0">
+        <source>checklist</source>
+        <target>checklist</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

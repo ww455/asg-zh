@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="G819ULEfUMi0kEsdcSYU_gLmf1wEfXjERfqI2MwCx"><unit id="4567C009B6B6426D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 4567C009B6B6426D</source></segment><segment id="1"><source>⚠ flying restrictions (start)</source>
+        <target>⚠ 飞行限制（起始点）</target></segment><segment id="2"><source>⚠ flying restrictions (target)</source>
+        <target>⚠ 飞行限制（目标点）</target></segment><segment id="3"><source>⚠ flying restrictions (ring crossing)</source>
+        <target>⚠ 飞行限制（跨星环）</target></segment><segment id="4"><source>⚠ enable to compute path (cannotClearRestrictions)</source>
+        <target>⚠ 无法计算路径（无法绕过限飞）</target></segment><segment id="5"><source>⚠ enable to compute path (maxPointsInsertions)</source>
+        <target>⚠ 无法计算路径（途经点过多）</target></segment><segment id="6"><source>‣rαz path loaded</source>
+        <target>‣rαz 路径已载入</target></segment></unit><unit id="42518D1E96BDE4DD" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 42518D1E96BDE4DD</source></segment><segment id="1"><source>⚠ flying restrictions (start)</source>
+        <target>⚠ 飞行限制（起始点）</target></segment><segment id="2"><source>⚠ flying restrictions (mid-point)</source>
+        <target>⚠ 飞行限制（途经点）</target></segment><segment id="3"><source>⚠ flying restrictions (target)</source>
+        <target>⚠ 飞行限制（目标点）</target></segment><segment id="4"><source>⚠ flying restrictions (ring crossing)</source>
+        <target>⚠ 飞行限制（跨星环）</target></segment><segment id="5"><source>⚠ enable to compute path (cannotClearRestrictions)</source>
+        <target>⚠ 无法计算路径（无法绕过限飞）</target></segment><segment id="6"><source>⚠ enable to compute path (maxPointsInsertions)</source>
+        <target>⚠ 无法计算路径（途经点过多）</target></segment><segment id="7"><source>z‣rα path loaded</source>
+        <target>z‣rα 路径已载入</target></segment></unit></file></xliff>

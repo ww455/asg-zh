@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="bo4kmBL82sS49VY1u8HO_kqfbfmL8pgMWsfRM9c7f"><unit id="A2F2C887A55837E1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A2F2C887A55837E1</source></segment><segment id="1"><source>POWER OUTPUT</source>
+        <target>电源输出</target></segment><segment id="2"><source>POWER OUTPUT</source>
+        <target>电源输出</target></segment><segment id="3"><source>POWER OUTPUT</source>
+        <target>电源输出</target></segment><segment id="5"><source>POWER OUTPUT</source>
+        <target>电源输出</target></segment><segment id="6"><source>POWER OUTPUT</source>
+        <target>电源输出</target></segment><segment id="8"><source>FUEL CELL</source>
+        <target>燃料电池</target></segment><segment id="9"><source>FUEL CELL</source>
+        <target>燃料电池</target></segment><segment id="10"><source>FUEL CELL</source>
+        <target>燃料电池</target></segment><segment id="12"><source>O2 INLET</source>
+        <target>氧气入口</target></segment><segment id="13"><source>O2 INLET</source>
+        <target>氧气入口</target></segment><segment id="14"><source>O2 INLET</source>
+        <target>氧气入口</target></segment><segment id="16"><source>H2 INLET</source>
+        <target>氢气入口</target></segment><segment id="17"><source>H2 INLET</source>
+        <target>氢气入口</target></segment><segment id="18"><source>H2 INLET</source>
+        <target>氢气入口</target></segment><segment id="20"><source>H2O OUTLET</source>
+        <target>排水口</target></segment><segment id="21"><source>H2O OUTLET</source>
+        <target>排水口</target></segment><segment id="22"><source>H2O OUTLET</source>
+        <target>排水口</target></segment></unit><unit id="0FCAC7D1CB6B8367" xml:space="preserve"><notes><note id="methodName">RegisterAnalogNodes</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— RegisterAnalogNodes</source></segment><segment id="3"><source>[kPa]</source><target>[kPa]</target></segment><segment id="5"><source>[kPa]</source><target>[kPa]</target></segment></unit></file></xliff>

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="fewtdNUsn95nIj4XrJox_QvyrDPUslJaj6tQmUtty">
+    <unit id="8DDA96E30A18BB14" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 8DDA96E30A18BB14</source>
+      </segment>
+      <segment id="5">
+        <source>Incoming [{0}..{1}] / {2}</source>
+        <target>新状况 [{0}..{1}] / {2}</target>
+      </segment>
+      <segment id="6">
+        <source>Ongoing [{0}..{1}] / {2}</source>
+        <target>当前状况 [{0}..{1}] / {2}</target>
+      </segment>
+      <segment id="7">
+        <source>Incoming: CLEAR</source>
+        <target>新状况：无</target>
+      </segment>
+      <segment id="8">
+        <source>Ongoing: CLEAR</source>
+        <target>当前状况：无</target>
+      </segment>
+    </unit>
+    <unit id="8A55C31E0CAE86B8" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 8A55C31E0CAE86B8</source>
+      </segment>
+      <segment id="0">
+        <source>Information</source>
+        <target>Information</target>
+      </segment>
+      <segment id="1">
+        <source>Electrical</source>
+        <target>电气</target>
+      </segment>
+      <segment id="3">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="4">
+        <source>Error</source>
+        <target>错误</target>
+      </segment>
+    </unit>
+    <unit id="7ECFEF70E2621ACB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source>
+      </segment>
+      <segment id="0">
+        <source>Shutter</source>
+        <target>Shutter</target>
+      </segment>
+    </unit>
+    <unit id="E9AE385D7242617B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— E9AE385D7242617B</source>
+      </segment>
+      <segment id="6">
+        <source>WARNING</source>
+        <target>主 警 告</target>
+      </segment>
+      <segment id="8">
+        <source>Reset the Master Warning notification</source>
+        <target>重置主警告通知</target>
+      </segment>
+      <segment id="10">
+        <source>CAUTION</source>
+        <target>主 警 诫</target>
+      </segment>
+      <segment id="12">
+        <source>Reset the Master Caution notification</source>
+        <target>重置主警诫通知</target>
+      </segment>
+      <segment id="17">
+        <source>Docked Inhibit
+⚠ places the monitoring system into the DOCKED configuration ⚠</source>
+        <target>停靠抑制
+⚠ 将监控系统设为【停靠】配置 ⚠</target>
+      </segment>
+    </unit>
+    <unit id="61BE88DB66B2AE54" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 61BE88DB66B2AE54</source>
+      </segment>
+      <segment id="0">
+        <source>Systems Monitoring</source>
+        <target>系统监控</target>
+      </segment>
+      <segment id="2">
+        <source>§§ Incoming [888..888] / 888 §§</source>
+        <target>§§ 传入 [888..888] / 888 §§</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

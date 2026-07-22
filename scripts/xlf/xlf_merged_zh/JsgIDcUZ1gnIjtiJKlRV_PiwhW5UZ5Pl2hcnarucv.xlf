@@ -1,0 +1,564 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="JsgIDcUZ1gnIjtiJKlRV_PiwhW5UZ5Pl2hcnarucv">
+    <unit id="DC74A3E834BDDCBA" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— DC74A3E834BDDCBA</source>
+      </segment>
+      <segment id="7">
+        <source>bp_param_</source>
+        <target>bp_param_</target>
+      </segment>
+      <segment id="8">
+        <source>bps</source>
+        <target>bps</target>
+      </segment>
+    </unit>
+    <unit id="CC9BA858502CBF8E" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— CC9BA858502CBF8E</source>
+      </segment>
+      <segment id="1">
+        <source>◭ to select an item for interaction, ◭ 🛈 for description, &amp;lt;ctrl + Z&amp;gt; to undo a previous operation</source>
+        <target>◭ 选择要交互的项目，◭ 🛈 查看描述，&amp;lt;Ctrl + Z&amp;gt; 撤销先前操作</target>
+      </segment>
+      <segment id="5">
+        <source>Acquire the selected blueprint</source>
+        <target>获取选定的蓝图</target>
+      </segment>
+    </unit>
+    <unit id="9D5B7AA08C9B5A00" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 9D5B7AA08C9B5A00</source>
+      </segment>
+      <segment id="1">
+        <source>Please validate Ops to enable transactions</source>
+        <target>请先完成行动认证以解锁升级</target>
+      </segment>
+      <segment id="2">
+        <source>Blueprint</source>
+        <target>蓝图</target>
+      </segment>
+      <segment id="3">
+        <source>OpHours</source>
+        <target>行动时数</target>
+      </segment>
+      <segment id="14">
+        <source>Parameter</source>
+        <target>参数</target>
+      </segment>
+      <segment id="16">
+        <source>Requirements:</source>
+        <target>需求：</target>
+      </segment>
+    </unit>
+    <unit id="3BADF5CFB019C05F" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 3BADF5CFB019C05F</source>
+      </segment>
+      <segment id="4">
+        <source>§Validate Ops 888.8h$</source>
+        <target>§验证操作 888.8小时$</target>
+      </segment>
+      <segment id="6">
+        <source>Ops reporting</source>
+        <target>行动报告中</target>
+      </segment>
+    </unit>
+    <unit id="747EBFB57242241B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 747EBFB57242241B</source>
+      </segment>
+      <segment id="0">
+        <source>Alliance Fleet HQ ⚓</source>
+        <target>联盟舰队总部 ⚓</target>
+      </segment>
+      <segment id="1">
+        <source>No Alliance Fleet HQ on ⚓</source>
+        <target>此 ⚓ 无联盟舰队总部</target>
+      </segment>
+      <segment id="3">
+        <source>Submit Report</source>
+        <target>提交行动报告</target>
+      </segment>
+      <segment id="4">
+        <source>Submit the past operations' report for review</source>
+        <target>提交先前的行动报告以供审阅</target>
+      </segment>
+      <segment id="5">
+        <source>Reviewing ⌛ </source>
+        <target>Reviewing ⌛ </target>
+      </segment>
+      <segment id="7">
+        <source>Operations' review in progress</source>
+        <target>正在审阅行动报告</target>
+      </segment>
+      <segment id="8">
+        <source>Validate Ops</source>
+        <target>核实行动时数</target>
+      </segment>
+      <segment id="9">
+        <source>Validate the past operations</source>
+        <target>核实先前的行动</target>
+      </segment>
+      <segment id="10">
+        <source>Ops Review ⊘</source>
+        <target>无法审阅行动报告 ⊘</target>
+      </segment>
+      <segment id="11">
+        <source>The crew must report in person to an Alliance Fleet HQ</source>
+        <target>乘员必须亲自前往联盟舰队总部报到</target>
+      </segment>
+      <segment id="12">
+        <source>Alliance </source>
+        <target>Alliance </target>
+      </segment>
+    </unit>
+    <unit id="E2D1CE38A85E7029" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— E2D1CE38A85E7029</source>
+      </segment>
+      <segment id="0">
+        <source>Date: </source>
+        <target>Date: </target>
+      </segment>
+      <segment id="1">
+        <source>Date: </source>
+        <target>Date: </target>
+      </segment>
+    </unit>
+    <unit id="69DAC8BC4107E99B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 69DAC8BC4107E99B</source>
+      </segment>
+      <segment id="1">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="2">
+        <source>Information</source>
+        <target>Information</target>
+      </segment>
+      <segment id="3">
+        <source>Electrical</source>
+        <target>电气</target>
+      </segment>
+      <segment id="4">
+        <source>Deuterium</source>
+        <target>Deuterium</target>
+      </segment>
+      <segment id="5">
+        <source>Cryogenic</source>
+        <target>Cryogenic</target>
+      </segment>
+      <segment id="6">
+        <source>Thermal</source>
+        <target>热控制</target>
+      </segment>
+      <segment id="7">
+        <source>Oxygen</source>
+        <target>Oxygen</target>
+      </segment>
+      <segment id="8">
+        <source>Hydrogen</source>
+        <target>Hydrogen</target>
+      </segment>
+      <segment id="9">
+        <source>Helium</source>
+        <target>Helium</target>
+      </segment>
+    </unit>
+    <unit id="7ECFEF70E2621ACB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source>
+      </segment>
+      <segment id="0">
+        <source>Shutter</source>
+        <target>Shutter</target>
+      </segment>
+    </unit>
+    <unit id="15A7AC9E98AA65B2" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 15A7AC9E98AA65B2</source>
+      </segment>
+      <segment id="5">
+        <source>ui_beep_jingle1</source>
+        <target>ui_beep_jingle1</target>
+      </segment>
+      <segment id="6">
+        <source>ui_beep_jingle2</source>
+        <target>ui_beep_jingle2</target>
+      </segment>
+      <segment id="8">
+        <source>Guard ⛉</source>
+        <target>天警 ⛉</target>
+      </segment>
+      <segment id="10">
+        <source>ASG Status information</source>
+        <target>联盟天警状态信息</target>
+      </segment>
+      <segment id="12">
+        <source>Ops ⊄/h</source>
+        <target>开支 ⊄/h</target>
+      </segment>
+      <segment id="14">
+        <source>Operating costs</source>
+        <target>行动开支</target>
+      </segment>
+      <segment id="16">
+        <source>Ops 🡅</source>
+        <target>认证 🡅</target>
+      </segment>
+      <segment id="18">
+        <source>Certifications</source>
+        <target>资质认证</target>
+      </segment>
+      <segment id="20">
+        <source>BPs 🔃 🡅</source>
+        <target>蓝图 🔃 🡅</target>
+      </segment>
+      <segment id="22">
+        <source>Blueprint Upgrades</source>
+        <target>部件升级蓝图</target>
+      </segment>
+    </unit>
+    <unit id="95156250B0B9F5BD" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 95156250B0B9F5BD</source>
+      </segment>
+      <segment id="1">
+        <source>§Negotiate Ops 888.8h$</source>
+        <target>§协商操作 888.8小时$</target>
+      </segment>
+      <segment id="3">
+        <source>Negotiate the ship's operation costs to set the [Flight to OpHours] factor</source>
+        <target>协商本舰的行动开支，以获取【飞行时数折算行动时数】比例</target>
+      </segment>
+      <segment id="5">
+        <source>⨺ Negotiation effort (crew Training hours)</source>
+        <target>⨺ 协商工作量（消耗乘员训练时数）</target>
+      </segment>
+    </unit>
+    <unit id="28C5B14163564DD8" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 28C5B14163564DD8</source>
+      </segment>
+      <segment id="20">
+        <source>Submit Report</source>
+        <target>提交行动报告</target>
+      </segment>
+      <segment id="21">
+        <source>Submit the past operations' report for review</source>
+        <target>提交先前的行动报告以供审阅</target>
+      </segment>
+      <segment id="25">
+        <source>Reviewing ⌛ </source>
+        <target>Reviewing ⌛ </target>
+      </segment>
+      <segment id="27">
+        <source>Operations' review in progress</source>
+        <target>正在审阅行动报告</target>
+      </segment>
+      <segment id="31">
+        <source>Negotiate</source>
+        <target>协商行动开支</target>
+      </segment>
+      <segment id="32">
+        <source>Negotiates the operating costs with the selected effort
+(crew training points)</source>
+        <target>投入一定的工作量（乘员训练时数）来协商行动开支</target>
+      </segment>
+      <segment id="36">
+        <source>Ops Review ⊘</source>
+        <target>无法审阅行动报告 ⊘</target>
+      </segment>
+      <segment id="37">
+        <source>The crew must report in person to an Alliance Fleet HQ</source>
+        <target>乘员必须亲自前往联盟舰队总部报到</target>
+      </segment>
+    </unit>
+    <unit id="B054DFFB4CDB0432" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B054DFFB4CDB0432</source>
+      </segment>
+      <segment id="0">
+        <source>Operations</source>
+        <target>操作</target>
+      </segment>
+      <segment id="2">
+        <source>∑ OpHrs</source>
+        <target>∑ 行动时数</target>
+      </segment>
+      <segment id="6">
+        <source>Validated</source>
+        <target>已核实时数</target>
+      </segment>
+      <segment id="10">
+        <source>Ops 🡅</source>
+        <target>认证 🡅</target>
+      </segment>
+      <segment id="14">
+        <source>§No Alliance Fleet HQ on ⚓§</source>
+        <target>§No Alliance Fleet HQ 开 ⚓§</target>
+      </segment>
+      <segment id="16">
+        <source>§Alliance Star Warden 1st Class§</source>
+        <target>§联盟星际看守者 一等§</target>
+      </segment>
+      <segment id="18">
+        <source>Date</source>
+        <target>日期</target>
+      </segment>
+      <segment id="22">
+        <source>ASGS</source>
+        <target>天警                              舰</target>
+      </segment>
+      <segment id="24">
+        <source>§--- some ship name ----§</source>
+        <target>§--- 舰船名称 ----§</target>
+      </segment>
+      <segment id="26">
+        <source>Reg</source>
+        <target>注册</target>
+      </segment>
+      <segment id="28">
+        <source>§§XX-8XXX§§</source>
+        <target>§§XX-8XXX§§</target>
+      </segment>
+      <segment id="32">
+        <source>§-- [######## some ### system ### name ########] some station name  --§</source>
+        <target>§-- [######## some ### system ### name ########] some station name --§</target>
+      </segment>
+      <segment id="35">
+        <source>OpHrs →</source>
+        <target>行动时数 →</target>
+      </segment>
+      <segment id="38">
+        <source>Commendations</source>
+        <target>嘉奖</target>
+      </segment>
+    </unit>
+    <unit id="BC8EB71AB4F9F247" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— BC8EB71AB4F9F247</source>
+      </segment>
+      <segment id="0">
+        <source>Operations</source>
+        <target>操作</target>
+      </segment>
+      <segment id="2">
+        <source>∑ OpHrs</source>
+        <target>∑ 行动时数</target>
+      </segment>
+      <segment id="6">
+        <source>Validated</source>
+        <target>已核实时数</target>
+      </segment>
+      <segment id="10">
+        <source>Ops 🡅</source>
+        <target>认证 🡅</target>
+      </segment>
+      <segment id="14">
+        <source>Location</source>
+        <target>位于</target>
+      </segment>
+      <segment id="18">
+        <source>Multiplier</source>
+        <target>开支乘数</target>
+      </segment>
+      <segment id="22">
+        <source>Negotiated OpCosts</source>
+        <target>协商行动开支</target>
+      </segment>
+      <segment id="26">
+        <source>Multiplier</source>
+        <target>开支乘数</target>
+      </segment>
+      <segment id="30">
+        <source>Date</source>
+        <target>日期</target>
+      </segment>
+      <segment id="34">
+        <source>Rem</source>
+        <target>有效期剩余</target>
+      </segment>
+      <segment id="38">
+        <source>Flight to OpHours</source>
+        <target>飞行时数折算行动时数</target>
+      </segment>
+      <segment id="42">
+        <source>Current Operating Costs</source>
+        <target>当前行动开支</target>
+      </segment>
+      <segment id="44">
+        <source>(updated upon undocking)</source>
+        <target>（脱离对接后更新）</target>
+      </segment>
+      <segment id="46">
+        <source>Refueling 🌢</source>
+        <target>加注 🌢</target>
+      </segment>
+      <segment id="54">
+        <source>Supplies 🛒</source>
+        <target>物资 🛒</target>
+      </segment>
+      <segment id="62">
+        <source>Maintenance 🔧</source>
+        <target>维修 🔧</target>
+      </segment>
+      <segment id="70">
+        <source>IDN 📩</source>
+        <target>数据网 📩</target>
+      </segment>
+      <segment id="78">
+        <source>Total</source>
+        <target>总计</target>
+      </segment>
+      <segment id="82">
+        <source>Effort</source>
+        <target>协商工作量</target>
+      </segment>
+      <segment id="86">
+        <source>Proposal</source>
+        <target>提议的开支乘数</target>
+      </segment>
+      <segment id="90">
+        <source>Duration</source>
+        <target>有效时长</target>
+      </segment>
+    </unit>
+    <unit id="98E58664D7C33711" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 98E58664D7C33711</source>
+      </segment>
+      <segment id="0">
+        <source>Operations</source>
+        <target>操作</target>
+      </segment>
+      <segment id="2">
+        <source>∑ OpHrs</source>
+        <target>∑ 行动时数</target>
+      </segment>
+      <segment id="6">
+        <source>Validated</source>
+        <target>已核实时数</target>
+      </segment>
+      <segment id="10">
+        <source>Ops 🡅</source>
+        <target>认证 🡅</target>
+      </segment>
+      <segment id="14">
+        <source>§Please validate Ops to enable transactions§</source>
+        <target>§请验证操作以启用交易§</target>
+      </segment>
+    </unit>
+    <unit id="98E58664D7C33711_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 98E58664D7C33711</source>
+      </segment>
+      <segment id="0">
+        <source>Operations</source>
+        <target>操作</target>
+      </segment>
+      <segment id="2">
+        <source>∑ OpHrs</source>
+        <target>∑ 行动时数</target>
+      </segment>
+      <segment id="6">
+        <source>Validated</source>
+        <target>已核实时数</target>
+      </segment>
+      <segment id="10">
+        <source>Ops 🡅</source>
+        <target>认证 🡅</target>
+      </segment>
+      <segment id="14">
+        <source>§Please validate Ops to enable transactions§</source>
+        <target>§请验证操作以启用交易§</target>
+      </segment>
+    </unit>
+    <unit id="14ECDD2B98896C76" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 14ECDD2B98896C76</source>
+      </segment>
+      <segment id="1">
+        <source>◭ to select an item for interaction, ◭ 🛈 for description, &amp;lt;ctrl + Z&amp;gt; to undo a previous operation</source>
+        <target>◭ 选择要交互的项目，◭ 🛈 查看描述，&amp;lt;Ctrl + Z&amp;gt; 撤销先前操作</target>
+      </segment>
+      <segment id="5">
+        <source>Acquire the selected certification</source>
+        <target>获取选定的认证</target>
+      </segment>
+      <segment id="6">
+        <source>Guard Prerogatives</source>
+        <target>天警职权</target>
+      </segment>
+      <segment id="7">
+        <source>Rules of Engagement</source>
+        <target>交战规则</target>
+      </segment>
+      <segment id="8">
+        <source>Security</source>
+        <target>安保</target>
+      </segment>
+      <segment id="9">
+        <source>Foreign Operations</source>
+        <target>境外行动</target>
+      </segment>
+      <segment id="10">
+        <source>Equipment</source>
+        <target>装备</target>
+      </segment>
+      <segment id="11">
+        <source>Flight</source>
+        <target>飞行</target>
+      </segment>
+      <segment id="12">
+        <source>Systems Upgrade</source>
+        <target>系统升级</target>
+      </segment>
+    </unit>
+    <unit id="0DBB8A4F09049EC5" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 0DBB8A4F09049EC5</source>
+      </segment>
+      <segment id="1">
+        <source>Please validate Ops to enable transactions</source>
+        <target>请先完成行动认证以解锁升级</target>
+      </segment>
+      <segment id="2">
+        <source>Certification</source>
+        <target>资质认证</target>
+      </segment>
+      <segment id="3">
+        <source>OpHours</source>
+        <target>行动时数</target>
+      </segment>
+      <segment id="4">
+        <source>Training</source>
+        <target>训练时数</target>
+      </segment>
+      <segment id="16">
+        <source>Requirements:</source>
+        <target>需求：</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

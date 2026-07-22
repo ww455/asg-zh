@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="DP9D0AURkoeVtm5QWQiX_HmSngRURG5HSt7ComMmq"><unit id="CC15098CF63668A0" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— CC15098CF63668A0</source></segment><segment id="0"><source> analysis for </source><target> analysis for </target></segment><segment id="1"><source>no warning</source>
+        <target>无警告</target></segment><segment id="2"><source>1 warning</source>
+        <target>1 个警告</target></segment><segment id="3"><source> warnings</source><target> warnings</target></segment><segment id="4"><source>Can comply (</source>
+        <target>可以执行（</target></segment><segment id="6"><source>1 error</source>
+        <target>1 个错误</target></segment><segment id="7"><source> errors / warnings</source><target> errors / warnings</target></segment><segment id="8"><source>Unable: </source><target>Unable: </target></segment><segment id="9"><source>No docking port type restriction</source>
+        <target>对接口类型不限</target></segment><segment id="10"><source>Cargo or Shipyard docking port required</source>
+        <target>需到【货运】或【船坞】对接口</target></segment><segment id="11"><source>Shipyard docking port required</source>
+        <target>需到【船坞】对接口</target></segment><segment id="14"><source> h, Part access synergy factor </source><target> h, Part access synergy factor </target></segment><segment id="15"><source>Cost </source><target>Cost </target></segment></unit><unit id="146EE0ED4AA07BCC" xml:space="preserve"><notes><note id="methodName">FrameUpdate</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FrameUpdate</source></segment><segment id="1"><source>🔧 {0}▸{1} h | 🔃 {2}▸{3} h | High</source>
+        <target>🔧 {0}▸{1} h | 🔃 {2}▸{3} h | 高</target></segment><segment id="2"><source>🔧 {0}▸{1} h | 🔃 {2}▸{3} h | Emergency</source>
+        <target>🔧 {0}▸{1} h | 🔃 {2}▸{3} h | 紧急</target></segment><segment id="3"><source>No data</source>
+        <target>无数据</target></segment><segment id="6"><source>Idle</source>
+        <target>空闲</target></segment><segment id="7"><source>Receiving </source><target>Receiving </target></segment><segment id="8"><source>Processing </source><target>Processing </target></segment><segment id="9"><source>Ready </source><target>Ready </target></segment><segment id="12"><source>No [OS] link</source>
+        <target>无【轨勤】链路</target></segment><segment id="13"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="14"><source>Docked at </source><target>Docked at </target></segment><segment id="15"><source> (no 🔧 data)</source><target> (no 🔧 data)</target></segment><segment id="16"><source>Docked at </source><target>Docked at </target></segment><segment id="17"><source>, 🔧 Ops ready</source>
+        <target>，🔧 作业准备就绪</target></segment><segment id="18"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="19"><source>Docked at </source><target>Docked at </target></segment><segment id="20"><source>, 🔧 Ops ready</source>
+        <target>，🔧 作业准备就绪</target></segment><segment id="21"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="22"><source> 🔧 Ops in progress</source><target> 🔧 Ops in progress</target></segment><segment id="23"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="24"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="25"><source> 🔧 Ops complete</source><target> 🔧 Ops complete</target></segment><segment id="26"><source>Docked at </source><target>Docked at </target></segment><segment id="27"><source>, no link</source>
+        <target>，未连接</target></segment><segment id="28"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="29"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="30"><source> 🔧 Ops complete</source><target> 🔧 Ops complete</target></segment><segment id="31"><source> 🔧 Ops in progress</source><target> 🔧 Ops in progress</target></segment><segment id="32"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="33"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="34"><source> 📡 Link, no BoM</source><target> 📡 Link, no BoM</target></segment><segment id="35"><source> 📡 Link, manufacturing 🔃</source><target> 📡 Link, manufacturing 🔃</target></segment><segment id="36"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="37"><source> 📡 Link, ready for manufacturing 🔃</source><target> 📡 Link, ready for manufacturing 🔃</target></segment><segment id="38"><source>Start 🔃</source>
+        <target>开始 🔃</target></segment><segment id="39"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="40"><source> 📡 No Link</source><target> 📡 No Link</target></segment><segment id="41"><source>No Facility</source>
+        <target>无设施</target></segment><segment id="42"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment></unit><unit id="8D69B24F1A7A55D8" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 8D69B24F1A7A55D8</source></segment><segment id="1"><source>🔧 idle</source>
+        <target>🔧 空闲</target></segment><segment id="3"><source>🔃 no manufacturing</source>
+        <target>🔃 未在制造</target></segment></unit><unit id="DA7AD2B404B43E3D" xml:space="preserve"><notes><note id="methodName">Save</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Save</source></segment><segment id="4"><source>sMntLogBox.</source><target>sMntLogBox.</target></segment></unit><unit id="DA7AD2B404B43E3D_1" xml:space="preserve"><notes><note id="methodName">TryLoad</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryLoad</source></segment><segment id="4"><source>sMntLogBox.</source><target>sMntLogBox.</target></segment></unit><unit id="CFEDCBA0C7B21D88" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— CFEDCBA0C7B21D88</source></segment><segment id="1"><source>Information</source><target>Information</target></segment><segment id="2"><source>Electrical</source>
+        <target>电气</target></segment><segment id="3"><source>Warning</source><target>Warning</target></segment><segment id="4"><source>Error</source>
+        <target>错误</target></segment></unit><unit id="7ECFEF70E2621ACB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source></segment><segment id="0"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="68C54569E2EA09E5" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 68C54569E2EA09E5</source></segment><segment id="7"><source>Generate a Bill Of Maintenance (BoM) from the current diagnostic state</source>
+        <target>根据当前诊断结果，生成一份维修单（BoM）</target></segment><segment id="9"><source>Std</source>
+        <target>标准</target></segment><segment id="11"><source>Request a standard priority level for the maintenance operations</source>
+        <target>以标准优先级执行维修作业</target></segment><segment id="13"><source>High</source>
+        <target>高</target></segment><segment id="15"><source>Request a high priority level for the maintenance operations</source>
+        <target>以高优先级执行维修作业</target></segment><segment id="17"><source>Emer</source>
+        <target>紧急</target></segment><segment id="19"><source>Request an emergency priority level for the maintenance operations</source>
+        <target>以紧急优先级执行维修作业</target></segment><segment id="21"><source>Submit</source>
+        <target>提交</target></segment><segment id="23"><source>Submit the BoM for quotation</source>
+        <target>提交维修单并询价。</target></segment><segment id="25"><source>CLR</source>
+        <target>清空</target></segment><segment id="27"><source>Clear the quotation results' log</source>
+        <target>清空询价结果日志</target></segment><segment id="29"><source>Select the signaled part in the Maintenance engineering panel</source>
+        <target>在工程站【维修】面板上选中所涉部件</target></segment><segment id="31"><source>§Start 🔧</source><target>§Start 🔧</target></segment><segment id="33"><source>Start 🔧</source>
+        <target>开始 🔧</target></segment><segment id="35"><source>Start the maintenance operations (guard)</source>
+        <target>开始维修作业（护盖）</target></segment><segment id="37"><source>§Cancel</source><target>§Cancel</target></segment><segment id="39"><source>Cancel</source>
+        <target>取消</target></segment><segment id="41"><source>Cancel the maintenance operations (guard)</source>
+        <target>取消维修作业（护盖）</target></segment><segment id="44"><source>CLR</source>
+        <target>清空</target></segment><segment id="46"><source>Clear the maintenance log</source>
+        <target>清空维修日志</target></segment></unit><unit id="AB529FEB1FE85B48" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— AB529FEB1FE85B48</source></segment><segment id="2"><source>§BoM-####-888-888-888§</source>
+        <target>§维修单-####-888-888-888§</target></segment><segment id="4"><source>Priority</source>
+        <target>优先级</target></segment><segment id="6"><source>§Srv 888 &gt; 8888 h | Rpc 888 &gt; 8888 h | Emergency§</source><target>§Srv 888 &gt; 8888 h | Rpc 888 &gt; 8888 h | Emergency§</target></segment><segment id="8"><source>§### OS Status Docked Port 888 ##$</source><target>§### OS Status Docked Port 888 ##$</target></segment><segment id="10"><source>§### Quotation Status #############§</source><target>§### Quotation Status #############§</target></segment><segment id="12"><source>Quotation Results</source>
+        <target>询价结果</target></segment><segment id="14"><source>§### OS Status Docked Port 888 ready for manufacturing ##$</source><target>§### OS Status Docked Port 888 ready for manufacturing ##$</target></segment><segment id="20"><source>Maintenance Log</source>
+        <target>维修日志</target></segment></unit></file></xliff>

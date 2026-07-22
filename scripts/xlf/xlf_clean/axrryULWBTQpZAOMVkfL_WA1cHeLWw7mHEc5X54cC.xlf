@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="axrryULWBTQpZAOMVkfL_WA1cHeLWw7mHEc5X54cC"><unit id="A2F351780494D89C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A2F351780494D89C</source></segment><segment id="1"><source>LEAK</source>
+        <target>泄漏</target></segment><segment id="2"><source>LEAK</source>
+        <target>泄漏</target></segment><segment id="3"><source>LEAK</source>
+        <target>泄漏</target></segment><segment id="5"><source>TEMP CONTROL</source><target>TEMP CONTROL</target></segment><segment id="6"><source>TEMP CONTROL</source><target>TEMP CONTROL</target></segment><segment id="8"><source>TEMP CONTROL</source><target>TEMP CONTROL</target></segment><segment id="9"><source>TEMP CONTROL</source><target>TEMP CONTROL</target></segment><segment id="11"><source>INSULATION</source>
+        <target>绝热</target></segment><segment id="12"><source>INSULATION</source>
+        <target>绝热</target></segment></unit></file></xliff>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="KSMO150jknwkyW5Lbd50_gwx4rW0jGAL85BPKbBNr"><unit id="E4BEEA10E112AD7E" xml:space="preserve"><notes><note id="methodName">Define</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Define</source></segment><segment id="2"><source>Define</source><target>Define</target></segment><segment id="4"><source>Define</source><target>Define</target></segment><segment id="6"><source>Define</source><target>Define</target></segment><segment id="8"><source>Define</source><target>Define</target></segment><segment id="10"><source>Define</source><target>Define</target></segment></unit><unit id="CBF44701C6709CD4" xml:space="preserve"><notes><note id="methodName">Define</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Define</source></segment><segment id="2"><source>Define</source><target>Define</target></segment><segment id="4"><source>Define</source><target>Define</target></segment><segment id="6"><source>Define</source><target>Define</target></segment><segment id="8"><source>Define</source><target>Define</target></segment><segment id="10"><source>Define</source><target>Define</target></segment></unit><unit id="E321FFF160FCCEB5" xml:space="preserve"><notes><note id="methodName">Save</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Save</source></segment><segment id="0"><source>txt</source><target>txt</target></segment><segment id="1"><source>lst</source><target>lst</target></segment></unit><unit id="E321FFF160FCCEB5_1" xml:space="preserve"><notes><note id="methodName">TryLoad</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryLoad</source></segment><segment id="0"><source>txt</source><target>txt</target></segment><segment id="1"><source>lst</source><target>lst</target></segment></unit><unit id="DD5790F5F31773D7" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— DD5790F5F31773D7</source></segment><segment id="1"><source>Display</source>
+        <target>显示</target></segment><segment id="2"><source>Display</source>
+        <target>显示</target></segment><segment id="3"><source>Display</source>
+        <target>显示</target></segment><segment id="4"><source>Display</source>
+        <target>显示</target></segment><segment id="6"><source>Display</source>
+        <target>显示</target></segment><segment id="8"><source>Display</source>
+        <target>显示</target></segment></unit></file></xliff>

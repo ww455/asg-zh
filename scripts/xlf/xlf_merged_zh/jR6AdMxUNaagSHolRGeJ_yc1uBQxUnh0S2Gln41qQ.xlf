@@ -1,0 +1,948 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="jR6AdMxUNaagSHolRGeJ_yc1uBQxUnh0S2Gln41qQ">
+    <unit id="30A45C74F92CA6E0" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 30A45C74F92CA6E0</source>
+      </segment>
+      <segment id="1">
+        <source>Alliance Facilities</source>
+        <target>联盟设施</target>
+      </segment>
+      <segment id="3">
+        <source>AGV Facilities</source>
+        <target>联盟政府设施</target>
+      </segment>
+      <segment id="5">
+        <source>ANV facilities</source>
+        <target>联盟海军设施</target>
+      </segment>
+      <segment id="7">
+        <source>ASG facilities</source>
+        <target>联盟天警设施</target>
+      </segment>
+      <segment id="8">
+        <source>ASG</source>
+        <target>ASG</target>
+      </segment>
+      <segment id="9">
+        <source>Non-Alliance Shipyards</source>
+        <target>非联盟船坞</target>
+      </segment>
+      <segment id="11">
+        <source>Shipyards TL &amp;gt; 5.5</source>
+        <target>船坞，技术水平 &amp;gt; 5.5</target>
+      </segment>
+      <segment id="12">
+        <source>Ring Space Stations</source>
+        <target>星环空间站</target>
+      </segment>
+      <segment id="13">
+        <source>Ring Refueling Depots</source>
+        <target>星环加注站</target>
+      </segment>
+      <segment id="14">
+        <source>Space Elevators</source>
+        <target>太空电梯</target>
+      </segment>
+      <segment id="15">
+        <source>Orbital Ring Stations</source>
+        <target>轨道环空间站</target>
+      </segment>
+      <segment id="16">
+        <source>Orbital Space Stations</source>
+        <target>轨道空间站</target>
+      </segment>
+      <segment id="17">
+        <source>Non-refueling Stations</source>
+        <target>不可加注空间站</target>
+      </segment>
+      <segment id="18">
+        <source>Manned Stations</source>
+        <target>载人空间站</target>
+      </segment>
+      <segment id="19">
+        <source>Gas giants per Van Allen flux</source>
+        <target>气巨星，按范艾伦带辐射通量</target>
+      </segment>
+      <segment id="20">
+        <source>Terrestrial planets per Van Allen flux</source>
+        <target>类地行星，按范艾伦带辐射通量</target>
+      </segment>
+      <segment id="21">
+        <source>Scorched gas giants</source>
+        <target>炽热气巨星</target>
+      </segment>
+      <segment id="22">
+        <source>Aurora gas giants</source>
+        <target>极光气态巨行星</target>
+      </segment>
+      <segment id="23">
+        <source>Scorched cloudy planets</source>
+        <target>炽热云雾行星</target>
+      </segment>
+      <segment id="24">
+        <source>Scorched cloudy moons</source>
+        <target>炽热云雾卫星</target>
+      </segment>
+      <segment id="25">
+        <source>Scorched barren planets</source>
+        <target>炽热荒芜行星</target>
+      </segment>
+      <segment id="26">
+        <source>Scorched barren moons</source>
+        <target>炽热荒芜卫星</target>
+      </segment>
+    </unit>
+    <unit id="059675025FEF7F68" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 059675025FEF7F68</source>
+      </segment>
+      <segment id="0">
+        <source>Dep. time = ↓⍈ + 30 min</source>
+        <target>出发时间 = ↓⍈ + 30分钟</target>
+      </segment>
+    </unit>
+    <unit id="2571C541402AEF62" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 2571C541402AEF62</source>
+      </segment>
+      <segment id="0">
+        <source>Error: plan is not valid</source>
+        <target>错误: 飞行计划无效</target>
+      </segment>
+    </unit>
+    <unit id="162A97984B2BB6BC" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 162A97984B2BB6BC</source>
+      </segment>
+      <segment id="0">
+        <source>Error: plan is not valid</source>
+        <target>错误: 飞行计划无效</target>
+      </segment>
+      <segment id="1">
+        <source>Error: plan is not valid</source>
+        <target>错误: 飞行计划无效</target>
+      </segment>
+      <segment id="2">
+        <source>Error: plan is not valid</source>
+        <target>错误: 飞行计划无效</target>
+      </segment>
+      <segment id="3">
+        <source>Error: plan is not valid</source>
+        <target>错误: 飞行计划无效</target>
+      </segment>
+    </unit>
+    <unit id="CD20D7788518FB2D" xml:space="preserve">
+      <notes>
+        <note id="methodName">UiNavFlightPlanPanel_OnZoomToLeg</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— UiNavFlightPlanPanel_OnZoomToLeg</source>
+      </segment>
+      <segment id="2">
+        <source>SOI entry</source>
+        <target>影响球入口</target>
+      </segment>
+      <segment id="4">
+        <source>⦽</source>
+        <target>跳跃 ⦽</target>
+      </segment>
+      <segment id="5">
+        <source> out</source>
+        <target> out</target>
+      </segment>
+      <segment id="6">
+        <source>SOI exit</source>
+        <target>影响球出口</target>
+      </segment>
+      <segment id="8">
+        <source>Error trying to zoom on leg: </source>
+        <target>错误 trying to zoom 开 leg:</target>
+      </segment>
+    </unit>
+    <unit id="1C4FC108254C3298" xml:space="preserve">
+      <notes>
+        <note id="methodName">UiNavFlightPlanPanel_OnZoomToManeuver</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— UiNavFlightPlanPanel_OnZoomToManeuver</source>
+      </segment>
+      <segment id="2">
+        <source>Error trying to zoom on maneuver: </source>
+        <target>错误 trying to zoom 开 maneuver:</target>
+      </segment>
+    </unit>
+    <unit id="2FA60819733BD858" xml:space="preserve">
+      <notes>
+        <note id="methodName">OnZoomToCursor</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— OnZoomToCursor</source>
+      </segment>
+      <segment id="1">
+        <source>Error trying to zoom to cursor: </source>
+        <target>错误 trying to zoom to cursor:</target>
+      </segment>
+    </unit>
+    <unit id="7C6B324D6CFCF62D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7C6B324D6CFCF62D</source>
+      </segment>
+      <segment id="2">
+        <source>SOI entry</source>
+        <target>影响球入口</target>
+      </segment>
+      <segment id="3">
+        <source>⦽</source>
+        <target>跳跃 ⦽</target>
+      </segment>
+      <segment id="4">
+        <source> out</source>
+        <target> out</target>
+      </segment>
+      <segment id="5">
+        <source>SOI exit</source>
+        <target>影响球出口</target>
+      </segment>
+    </unit>
+    <unit id="B086159DBDC0D121" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B086159DBDC0D121</source>
+      </segment>
+      <segment id="0">
+        <source>Error: source data unavailable (check the Navigation Error Level - Helm station)</source>
+        <target>Error: source data unavailable (check the Navigation 错误 Level - Helm station)</target>
+      </segment>
+    </unit>
+    <unit id="1049C01C6E8ABD05" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 1049C01C6E8ABD05</source>
+      </segment>
+      <segment id="0">
+        <source>Error: no corresponding stored flight plan</source>
+        <target>Error: 否 corresponding stored flight plan</target>
+      </segment>
+    </unit>
+    <unit id="9A40279E980E5408" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 9A40279E980E5408</source>
+      </segment>
+      <segment id="0">
+        <source>Error: no active flight plan</source>
+        <target>Error: 否 激活 flight plan</target>
+      </segment>
+      <segment id="1">
+        <source>Error: no active flight plan</source>
+        <target>Error: 否 激活 flight plan</target>
+      </segment>
+      <segment id="2">
+        <source>Error: no active flight plan</source>
+        <target>Error: 否 激活 flight plan</target>
+      </segment>
+    </unit>
+    <unit id="0FF98ECA7B158D39" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 0FF98ECA7B158D39</source>
+      </segment>
+      <segment id="0">
+        <source>Error: cannot insert maneuver, not enough time separation</source>
+        <target>错误: 无法插入机动, 时间间隔不足</target>
+      </segment>
+      <segment id="1">
+        <source>Error: cannot insert maneuver, ship model data not available</source>
+        <target>错误: 无法插入机动, 飞船模型数据不可用</target>
+      </segment>
+    </unit>
+    <unit id="157C5033566B9A6D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 157C5033566B9A6D</source>
+      </segment>
+      <segment id="0">
+        <source>Sorry unable to zoom to intercept</source>
+        <target>抱歉, 无法缩放至拦截点</target>
+      </segment>
+      <segment id="2">
+        <source>Error trying to zoom on intercept: </source>
+        <target>错误 trying to zoom 开 intercept:</target>
+      </segment>
+    </unit>
+    <unit id="2571C541402AEF62_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 2571C541402AEF62</source>
+      </segment>
+      <segment id="0">
+        <source>Error: plan is not valid</source>
+        <target>错误: 飞行计划无效</target>
+      </segment>
+    </unit>
+    <unit id="168C12349EC9257A" xml:space="preserve">
+      <notes>
+        <note id="methodName">UiJumpPointExplorer_OnZoomToJumpPoint</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— UiJumpPointExplorer_OnZoomToJumpPoint</source>
+      </segment>
+      <segment id="1">
+        <source>Error trying to zoom on jump-point: </source>
+        <target>错误 trying to zoom 开 jump-point:</target>
+      </segment>
+    </unit>
+    <unit id="207360FE4ED703C7" xml:space="preserve">
+      <notes>
+        <note id="methodName">JumpSolutionsSearchVisualizer_OnJumpPointDblClicked</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— JumpSolutionsSearchVisualizer_OnJumpPointDblClicked</source>
+      </segment>
+      <segment id="1">
+        <source>Error trying to zoom on jump-point: </source>
+        <target>错误 trying to zoom 开 jump-point:</target>
+      </segment>
+    </unit>
+    <unit id="7E75B104F3033D2A" xml:space="preserve">
+      <notes>
+        <note id="methodName">Init</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Init</source>
+      </segment>
+      <segment id="3">
+        <source>Propagation</source>
+        <target>轨道推演</target>
+      </segment>
+      <segment id="5">
+        <source>⥀ Circularize</source>
+        <target>⥀ 圆化轨道</target>
+      </segment>
+      <segment id="7">
+        <source>⚓↗ Insert departure</source>
+        <target>⚓↗ 插入离港</target>
+      </segment>
+      <segment id="9">
+        <source>⌖ Transfer to target</source>
+        <target>⌖ 转移到目标</target>
+      </segment>
+      <segment id="11">
+        <source>↘⚓ Approach target</source>
+        <target>↘⚓ 进近目标</target>
+      </segment>
+      <segment id="14">
+        <source>⦽ Maneuver to jump</source>
+        <target>⦽ 机动至跳跃</target>
+      </segment>
+      <segment id="16">
+        <source>Flight Router</source>
+        <target>航路规划</target>
+      </segment>
+      <segment id="19">
+        <source>Flight Analyzer</source>
+        <target>飞行分析器</target>
+      </segment>
+      <segment id="21">
+        <source>Route Finder</source>
+        <target>航路查询器</target>
+      </segment>
+    </unit>
+    <unit id="36D4CAB58EA0FC99" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 36D4CAB58EA0FC99</source>
+      </segment>
+      <segment id="9">
+        <source>Undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="13">
+        <source>Undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="14">
+        <source>uiGalaxyCtrlBar.</source>
+        <target>uiGalaxyCtrlBar.</target>
+      </segment>
+      <segment id="15">
+        <source>uiSystemCtrlBar.</source>
+        <target>uiSystemCtrlBar.</target>
+      </segment>
+      <segment id="34">
+        <source>Undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="37">
+        <source>Undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="39">
+        <source>Undefined</source>
+        <target>未定义</target>
+      </segment>
+    </unit>
+    <unit id="39F739ABF9A44503" xml:space="preserve">
+      <notes>
+        <note id="methodName">OnGameLoadB</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— OnGameLoadB</source>
+      </segment>
+      <segment id="19">
+        <source>uiGalaxyCtrlBar.</source>
+        <target>uiGalaxyCtrlBar.</target>
+      </segment>
+      <segment id="20">
+        <source>uiSystemCtrlBar.</source>
+        <target>uiSystemCtrlBar.</target>
+      </segment>
+    </unit>
+    <unit id="64DA082C1006A0BF" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 64DA082C1006A0BF</source>
+      </segment>
+      <segment id="0">
+        <source>Electrical</source>
+        <target>Electrical</target>
+      </segment>
+      <segment id="1">
+        <source>Deuterium</source>
+        <target>Deuterium</target>
+      </segment>
+      <segment id="2">
+        <source>Helium</source>
+        <target>Helium</target>
+      </segment>
+      <segment id="3">
+        <source>Cryogenic</source>
+        <target>Cryogenic</target>
+      </segment>
+      <segment id="4">
+        <source>Thermal</source>
+        <target>热控制</target>
+      </segment>
+      <segment id="7">
+        <source>Information</source>
+        <target>Information</target>
+      </segment>
+      <segment id="8">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="10">
+        <source>Confinement</source>
+        <target>Confinement</target>
+      </segment>
+      <segment id="11">
+        <source>Error</source>
+        <target>错误</target>
+      </segment>
+    </unit>
+    <unit id="7F68A9C4637137D3" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7F68A9C4637137D3</source>
+      </segment>
+      <segment id="0">
+        <source>EMT </source>
+        <target>EMT </target>
+      </segment>
+      <segment id="2">
+        <source>EMT </source>
+        <target>EMT </target>
+      </segment>
+      <segment id="6">
+        <source>No mission data</source>
+        <target>无任务数据</target>
+      </segment>
+    </unit>
+    <unit id="FE45DC2FAD755078" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— FE45DC2FAD755078</source>
+      </segment>
+      <segment id="0">
+        <source>Recent systems</source>
+        <target>最近访问星系</target>
+      </segment>
+    </unit>
+    <unit id="353067C2B9CD2D3E" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 353067C2B9CD2D3E</source>
+      </segment>
+      <segment id="0">
+        <source>Map mode</source>
+        <target>地图 mode</target>
+      </segment>
+      <segment id="1">
+        <source>🌀 Physical</source>
+        <target>🌀 物理</target>
+      </segment>
+      <segment id="2">
+        <source>🌐 Political</source>
+        <target>🌐 政治</target>
+      </segment>
+      <segment id="3">
+        <source>📩 IDN</source>
+        <target>📩 星际数据网</target>
+      </segment>
+    </unit>
+    <unit id="FEB0E1E782D252C6" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— FEB0E1E782D252C6</source>
+      </segment>
+      <segment id="9">
+        <source>Is busy</source>
+        <target>繁忙中</target>
+      </segment>
+      <segment id="10">
+        <source>☰ Nav Toolbox</source>
+        <target>☰ 导航工具箱</target>
+      </segment>
+      <segment id="11">
+        <source>⪧ Add Maneuver</source>
+        <target>⪧ 新建机动</target>
+      </segment>
+      <segment id="12">
+        <source>✂ Del after cursor</source>
+        <target>✂ 删除光标后部分</target>
+      </segment>
+      <segment id="13">
+        <source>⤸{⚓} at ⌖ from cursor</source>
+        <target>⤸{⚓} 光标后 ⌖ 处 ⤸{⚓} 表</target>
+      </segment>
+      <segment id="14">
+        <source>⏰ Add alarm at cursor</source>
+        <target>⏰ 在光标处新建闹钟</target>
+      </segment>
+      <segment id="15">
+        <source>Close</source>
+        <target>关闭</target>
+      </segment>
+      <segment id="16">
+        <source>Back</source>
+        <target>返回</target>
+      </segment>
+    </unit>
+    <unit id="7280AB137D0E4934" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7280AB137D0E4934</source>
+      </segment>
+      <segment id="0">
+        <source>εpNav </source>
+        <target>εpNav </target>
+      </segment>
+    </unit>
+    <unit id="A8B599BC8021B39D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— A8B599BC8021B39D</source>
+      </segment>
+      <segment id="0">
+        <source>Error: no docked station data</source>
+        <target>Error: 否 已对接 station data</target>
+      </segment>
+      <segment id="1">
+        <source>Error: no docked station data</source>
+        <target>Error: 否 已对接 station data</target>
+      </segment>
+    </unit>
+    <unit id="766AB4AB5AAD589B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 766AB4AB5AAD589B</source>
+      </segment>
+      <segment id="0">
+        <source>No selected object</source>
+        <target>否 selected object</target>
+      </segment>
+      <segment id="1">
+        <source>Unknown object</source>
+        <target>未知对象</target>
+      </segment>
+    </unit>
+    <unit id="C1289FD4644EBDF3" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— C1289FD4644EBDF3</source>
+      </segment>
+      <segment id="0">
+        <source> attached objects</source>
+        <target>已附加 objects</target>
+      </segment>
+      <segment id="1">
+        <source> attached object</source>
+        <target>已附加 object</target>
+      </segment>
+    </unit>
+    <unit id="7F68A9C4637137D3_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7F68A9C4637137D3</source>
+      </segment>
+      <segment id="0">
+        <source>EMT </source>
+        <target>EMT </target>
+      </segment>
+      <segment id="2">
+        <source>EMT </source>
+        <target>EMT </target>
+      </segment>
+      <segment id="6">
+        <source>No mission data</source>
+        <target>无任务数据</target>
+      </segment>
+    </unit>
+    <unit id="7A5FAB12CD3AB30D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7A5FAB12CD3AB30D</source>
+      </segment>
+      <segment id="0">
+        <source>No selected object</source>
+        <target>否 selected object</target>
+      </segment>
+      <segment id="1">
+        <source>Single star system</source>
+        <target>单星系统</target>
+      </segment>
+      <segment id="2">
+        <source>Binary star system</source>
+        <target>双星系统</target>
+      </segment>
+      <segment id="3">
+        <source>Triple star system</source>
+        <target>三合星系统</target>
+      </segment>
+      <segment id="4">
+        <source>Quadruple star system</source>
+        <target>四合星系统</target>
+      </segment>
+      <segment id="5">
+        <source>Quintuple star system</source>
+        <target>五合星系统</target>
+      </segment>
+      <segment id="6">
+        <source>Sextuple star system</source>
+        <target>六合星系统</target>
+      </segment>
+      <segment id="7">
+        <source>Heptuple star system</source>
+        <target>七合星系统</target>
+      </segment>
+      <segment id="8">
+        <source>Octuple star system</source>
+        <target>八合星系统</target>
+      </segment>
+      <segment id="9">
+        <source>Multiple star system</source>
+        <target>多恒星系统</target>
+      </segment>
+    </unit>
+    <unit id="E2595F426A7664EB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— E2595F426A7664EB</source>
+      </segment>
+      <segment id="0">
+        <source> Outward ⭸⚓</source>
+        <target> Outward ⭸⚓</target>
+      </segment>
+      <segment id="1">
+        <source> Outward ↗⚓</source>
+        <target> Outward ↗⚓</target>
+      </segment>
+      <segment id="2">
+        <source> Outward ⭷⚓</source>
+        <target> Outward ⭷⚓</target>
+      </segment>
+      <segment id="3">
+        <source> Inward ⭸⚓</source>
+        <target> Inward ⭸⚓</target>
+      </segment>
+      <segment id="4">
+        <source> Inward ↗⚓</source>
+        <target> Inward ↗⚓</target>
+      </segment>
+      <segment id="5">
+        <source> Inward ⭷⚓</source>
+        <target> Inward ⭷⚓</target>
+      </segment>
+    </unit>
+    <unit id="74A60F78DB521526" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 74A60F78DB521526</source>
+      </segment>
+      <segment id="0">
+        <source>Sovereignty</source>
+        <target>主权</target>
+      </segment>
+      <segment id="1">
+        <source>Unknown</source>
+        <target>未知</target>
+      </segment>
+      <segment id="2">
+        <source>Restricted system</source>
+        <target>限制星系</target>
+      </segment>
+      <segment id="3">
+        <source>Unknown population</source>
+        <target>未知人口</target>
+      </segment>
+      <segment id="4">
+        <source>Class 1 - Orbital facilities</source>
+        <target>1 级 - 轨道设施</target>
+      </segment>
+      <segment id="5">
+        <source>Class 2 - Large orbital facilities</source>
+        <target>2 级 - 大型轨道设施</target>
+      </segment>
+      <segment id="6">
+        <source>Class 3 - Small population center</source>
+        <target>3 级 - 小型人口中心</target>
+      </segment>
+      <segment id="7">
+        <source>Class 4 - Medium population center</source>
+        <target>4 级 - 中型人口中心</target>
+      </segment>
+      <segment id="8">
+        <source>Class 5 - Large population center</source>
+        <target>5 级 - 大型人口中心</target>
+      </segment>
+      <segment id="9">
+        <source>Unclaimed system</source>
+        <target>未宣称星系</target>
+      </segment>
+    </unit>
+    <unit id="013D3FFCF5C978B3" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 013D3FFCF5C978B3</source>
+      </segment>
+      <segment id="0">
+        <source>Celestial bodies</source>
+        <target>天体</target>
+      </segment>
+      <segment id="1">
+        <source> star</source>
+        <target> star</target>
+      </segment>
+      <segment id="2">
+        <source> stars</source>
+        <target> stars</target>
+      </segment>
+      <segment id="3">
+        <source> planet</source>
+        <target> planet</target>
+      </segment>
+      <segment id="4">
+        <source> planets</source>
+        <target> planets</target>
+      </segment>
+      <segment id="5">
+        <source> moon</source>
+        <target> moon</target>
+      </segment>
+      <segment id="6">
+        <source> moons</source>
+        <target> moons</target>
+      </segment>
+      <segment id="7">
+        <source> major asteroid</source>
+        <target> major asteroid</target>
+      </segment>
+      <segment id="8">
+        <source> major asteroids</source>
+        <target> major asteroids</target>
+      </segment>
+    </unit>
+    <unit id="E609299D39AF2C25" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— E609299D39AF2C25</source>
+      </segment>
+      <segment id="0">
+        <source>Facilities</source>
+        <target>设施</target>
+      </segment>
+      <segment id="1">
+        <source>No information</source>
+        <target>无信息</target>
+      </segment>
+      <segment id="2">
+        <source> stations</source>
+        <target> stations</target>
+      </segment>
+      <segment id="3">
+        <source> stations</source>
+        <target> stations</target>
+      </segment>
+      <segment id="4">
+        <source>Public refueling available</source>
+        <target>有公共加注服务</target>
+      </segment>
+      <segment id="5">
+        <source>No public refueling available</source>
+        <target>无公共加注服务</target>
+      </segment>
+      <segment id="6">
+        <source> AOD</source>
+        <target> AOD</target>
+      </segment>
+      <segment id="7">
+        <source> AODs</source>
+        <target> AODs</target>
+      </segment>
+    </unit>
+    <unit id="A1D26B85BF203C6C" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— A1D26B85BF203C6C</source>
+      </segment>
+      <segment id="0">
+        <source>Cancel task</source>
+        <target>取消 task</target>
+      </segment>
+    </unit>
+    <unit id="7D9EB7ACB13E2462" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7D9EB7ACB13E2462</source>
+      </segment>
+      <segment id="0">
+        <source>Close</source>
+        <target>Close</target>
+      </segment>
+    </unit>
+    <unit id="0410896D474F9C89" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 0410896D474F9C89</source>
+      </segment>
+      <segment id="0">
+        <source>cursor + delay in past time</source>
+        <target>光标 + 过去时间延迟</target>
+      </segment>
+      <segment id="1">
+        <source>cursor not displayed</source>
+        <target>未显示光标</target>
+      </segment>
+    </unit>
+    <unit id="3B1165576283AF88" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 3B1165576283AF88</source>
+      </segment>
+      <segment id="0">
+        <source>Note: dep. &gt; plan start time + 2 days</source>
+        <target>注意: 出发时间 &gt; 计划开始时间 + 2天</target>
+      </segment>
+      <segment id="1">
+        <source>invalid departure data</source>
+        <target>非法出发数据</target>
+      </segment>
+    </unit>
+    <unit id="80B7CE1447541D3C" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 80B7CE1447541D3C</source>
+      </segment>
+      <segment id="0">
+        <source>NB: Dep. time &gt; Plan start + 2 days</source>
+        <target>注意: 出发时间 &gt; 计划开始 + 2天</target>
+      </segment>
+      <segment id="1">
+        <source>invalid departure data</source>
+        <target>非法出发数据</target>
+      </segment>
+    </unit>
+    <unit id="27EAAB213848EB0A" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 27EAAB213848EB0A</source>
+      </segment>
+      <segment id="0">
+        <source>no selected object</source>
+        <target>否 selected object</target>
+      </segment>
+      <segment id="1">
+        <source>created parking orbit</source>
+        <target>已自动创建停泊轨道</target>
+      </segment>
+      <segment id="2">
+        <source>invalid object</source>
+        <target>非法对象</target>
+      </segment>
+    </unit>
+    <unit id="059675025FEF7F68_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 059675025FEF7F68</source>
+      </segment>
+      <segment id="0">
+        <source>Dep. time = ↓⍈ + 30 min</source>
+        <target>出发时间 = ↓⍈ + 30分钟</target>
+      </segment>
+    </unit>
+    <unit id="637FF07979D51A56" xml:space="preserve">
+      <notes>
+        <note id="methodName">OnCircularizeAtCursorComplete</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— OnCircularizeAtCursorComplete</source>
+      </segment>
+      <segment id="4">
+        <source> evals)</source>
+        <target> evals)</target>
+      </segment>
+    </unit>
+    <unit id="3BC681B926372BB8" xml:space="preserve">
+      <notes>
+        <note id="methodName">InvokePathFinderTask</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— InvokePathFinderTask</source>
+      </segment>
+      <segment id="6">
+        <source>Error: source data unavailable (check the Navigation Error Level - Helm station)</source>
+        <target>Error: source data unavailable (check the Navigation 错误 Level - Helm station)</target>
+      </segment>
+    </unit>
+    <unit id="914FCB5C97079211" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 914FCB5C97079211</source>
+      </segment>
+      <segment id="2">
+        <source>Route OK (~</source>
+        <target>寻路成功（~</target>
+      </segment>
+      <segment id="4">
+        <source>Routing failed (~</source>
+        <target>寻路失败（~</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

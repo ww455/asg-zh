@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="MJbRQHVInWHiATceMl3_VANECaV0du0Wqc2YLmn">
+    <unit id="2F789F160BD2A343" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 2F789F160BD2A343</source>
+      </segment>
+      <segment id="1">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="4">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="7">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="10">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="13">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="16">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="19">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="22">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="25">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="31">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="34">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="37">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="40">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+    </unit>
+    <unit id="9C4001672461CB81" xml:space="preserve">
+      <notes>
+        <note id="methodName">Save</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Save</source>
+      </segment>
+      <segment id="4">
+        <source>ctrlr</source>
+        <target>ctrlr</target>
+      </segment>
+      <segment id="5">
+        <source>ctrlr_</source>
+        <target>ctrlr_</target>
+      </segment>
+    </unit>
+    <unit id="A665AFEED0E58A41" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="0">
+        <source>ctrlr</source>
+        <target>ctrlr</target>
+      </segment>
+      <segment id="2">
+        <source>ctrlr_</source>
+        <target>ctrlr_</target>
+      </segment>
+    </unit>
+    <unit id="3E068267B0D1F2AC" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 3E068267B0D1F2AC</source>
+      </segment>
+      <segment id="0">
+        <source>: scanning </source>
+        <target>: scanning </target>
+      </segment>
+      <segment id="1">
+        <source> for OTC service</source>
+        <target> for OTC service</target>
+      </segment>
+      <segment id="2">
+        <source>: starting OTC service in </source>
+        <target>: starting OTC service in </target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

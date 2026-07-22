@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="dId6WPcbVYYwqFrnfByR_Aqqrf4cbBV0Fw5aknX7A">
+    <unit id="7D188B30A2CE5421" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7D188B30A2CE5421</source>
+      </segment>
+      <segment id="5">
+        <source>-88 Reset current system view 88-
+-88 Reset current system view 88-</source>
+        <target>-88 重置 current system view 88- -88 重置 current system view 88-</target>
+      </segment>
+      <segment id="7">
+        <source>Re-select current system</source>
+        <target>重新选择当前星系</target>
+      </segment>
+      <segment id="16">
+        <source>previous object category</source>
+        <target>上一个对象类别</target>
+      </segment>
+      <segment id="20">
+        <source>next object category</source>
+        <target>下一个对象类别</target>
+      </segment>
+      <segment id="24">
+        <source>to selected object</source>
+        <target>到选定对象</target>
+      </segment>
+      <segment id="28">
+        <source>previous object in category</source>
+        <target>类别中上一个对象</target>
+      </segment>
+      <segment id="32">
+        <source>next object in category</source>
+        <target>类别中下一个对象</target>
+      </segment>
+      <segment id="34">
+        <source>To galaxy
+🌀</source>
+        <target>To galaxy 🌀</target>
+      </segment>
+      <segment id="36">
+        <source>back to galaxy map</source>
+        <target>后面 to galaxy 地图</target>
+      </segment>
+      <segment id="38">
+        <source>To parent
+⌕</source>
+        <target>To parent ⌕</target>
+      </segment>
+      <segment id="40">
+        <source>up the system tree to the object's parent</source>
+        <target>上 the system tree to the object's parent</target>
+      </segment>
+      <segment id="42">
+        <source>Auto
+⌕</source>
+        <target>自动 ⌕</target>
+      </segment>
+      <segment id="44">
+        <source>Auto zoom to selected object</source>
+        <target>自动 zoom to selected object</target>
+      </segment>
+      <segment id="46">
+        <source>-88 jump to cached system view 88-
+-88 jump to cached system view 88-</source>
+        <target>-88 jump to cached system view 88- -88 jump to cached system view 88-</target>
+      </segment>
+      <segment id="48">
+        <source>jump to cached system</source>
+        <target>跳转至缓存星系</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

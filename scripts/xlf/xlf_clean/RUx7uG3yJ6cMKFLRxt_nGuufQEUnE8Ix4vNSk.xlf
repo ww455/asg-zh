@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="RUx7uG3yJ6cMKFLRxt_nGuufQEUnE8Ix4vNSk"><unit id="5B29F327A1109A1D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 5B29F327A1109A1D</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment><segment id="2"><source>Graphics</source>
+        <target>图形</target></segment><segment id="4"><source>System OK: .NET Framework 4.8, D3D 11 or better</source>
+        <target>系统检查通过：.NET Framework 4.8，D3D 11 或更高</target></segment><segment id="5"><source>ERROR: system requirements not met:</source><target>ERROR: system requirements not met:</target></segment><segment id="7"><source>Error: .NET framework &amp;lt; 4.8 (install link in README.txt)</source>
+        <target>错误：.NET framework &amp;lt; 4.8（可参阅 README.txt 获取安装链接）</target></segment><segment id="10"><source>Error: .NET framework &amp;lt; 4.8 and D3D &amp;lt; 11 (please check README.txt and the selected GPU if applicable)</source>
+        <target>错误：.NET framework &amp;lt; 4.8 且 D3D &amp;lt; 11（请参阅 README.txt，并检查所选显卡是否适用）</target></segment><segment id="12"><source>Error: D3D &amp;lt; 11 (please check the selected GPU if applicable)</source>
+        <target>错误：D3D &amp;lt; 11（请检查所选显卡是否适用）</target></segment><segment id="13"><source>Graphics</source>
+        <target>图形</target></segment><segment id="15"><source>Graphics</source>
+        <target>图形</target></segment><segment id="17"><source>Graphics</source>
+        <target>图形</target></segment><segment id="20"><source>Graphics</source>
+        <target>图形</target></segment><segment id="23"><source>Graphics</source>
+        <target>图形</target></segment></unit><unit id="CB6C4BDFAD9C2393" xml:space="preserve"><notes><note id="methodName">InitializeMiscSettings</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— InitializeMiscSettings</source></segment><segment id="0"><source>System</source><target>System</target></segment><segment id="2"><source>System</source><target>System</target></segment><segment id="4"><source>System</source><target>System</target></segment><segment id="6"><source>System</source><target>System</target></segment><segment id="8"><source>System</source><target>System</target></segment><segment id="10"><source>Graphics</source>
+        <target>图形</target></segment><segment id="12"><source>Graphics</source>
+        <target>图形</target></segment><segment id="14"><source>Graphics</source>
+        <target>图形</target></segment><segment id="15"><source>VSync</source>
+        <target>垂直同步</target></segment><segment id="16"><source>Graphics</source>
+        <target>图形</target></segment><segment id="18"><source>Graphics</source>
+        <target>图形</target></segment><segment id="21"><source>Graphics</source>
+        <target>图形</target></segment><segment id="23"><source>Graphics</source>
+        <target>图形</target></segment><segment id="24"><source>D2DOverlay</source><target>D2DOverlay</target></segment><segment id="25"><source>Graphics</source>
+        <target>图形</target></segment><segment id="27"><source>Graphics</source>
+        <target>图形</target></segment><segment id="29"><source>Graphics</source>
+        <target>图形</target></segment><segment id="31"><source>Graphics</source>
+        <target>图形</target></segment><segment id="33"><source>Graphics</source>
+        <target>图形</target></segment><segment id="35"><source>Graphics</source>
+        <target>图形</target></segment><segment id="37"><source>Graphics</source>
+        <target>图形</target></segment><segment id="40"><source>Graphics</source>
+        <target>图形</target></segment><segment id="74"><source>Graphics</source>
+        <target>图形</target></segment><segment id="75"><source>Luminosity</source><target>Luminosity</target></segment><segment id="76"><source>Graphics</source>
+        <target>图形</target></segment><segment id="78"><source>Graphics</source>
+        <target>图形</target></segment><segment id="80"><source>Graphics</source>
+        <target>图形</target></segment><segment id="82"><source>Graphics</source>
+        <target>图形</target></segment><segment id="88"><source>Graphics</source>
+        <target>图形</target></segment><segment id="96"><source>Game UI size modifier </source><target>Game UI size modifier </target></segment><segment id="99"><source>Fixed panels depth = </source><target>Fixed panels depth = </target></segment><segment id="102"><source>Fixed panels rotation = </source><target>Fixed panels rotation = </target></segment><segment id="106"><source>Skybox intensity x</source>
+        <target>天空盒亮度 x</target></segment><segment id="107"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="109"><source>Wear Rate x {0:f1}</source>
+        <target>耗损速率 x {0:f1}</target></segment><segment id="110"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="112"><source>Initial Wear {0}%</source>
+        <target>初始耗损 {0}%</target></segment><segment id="113"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="114"><source>ShipName</source><target>ShipName</target></segment><segment id="115"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="117"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="119"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="121"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="123"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="125"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="176"><source>Error filling keyMapping text boxes: </source><target>Error filling keyMapping text boxes: </target></segment><segment id="177"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="179"><source>System</source><target>System</target></segment></unit><unit id="C2F8324E95E532C6" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— C2F8324E95E532C6</source></segment><segment id="0"><source>Missions</source><target>Missions</target></segment><segment id="2"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="3"><source>Missions</source><target>Missions</target></segment></unit><unit id="A8CEE5D59022E4F2" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A8CEE5D59022E4F2</source></segment><segment id="0"><source>Gameplay</source><target>Gameplay</target></segment></unit><unit id="9E5C12D665897A74" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9E5C12D665897A74</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment><segment id="2"><source>Audio</source>
+        <target>音频</target></segment><segment id="4"><source>Audio</source>
+        <target>音频</target></segment><segment id="6"><source>Audio Device: Windows' default</source>
+        <target>音频设备：Windows 默认</target></segment><segment id="7"><source>Audio device: </source><target>Audio device: </target></segment><segment id="8"><source>Audio</source>
+        <target>音频</target></segment><segment id="10"><source>Audio</source>
+        <target>音频</target></segment><segment id="12"><source>Audio</source>
+        <target>音频</target></segment><segment id="14"><source>Audio</source>
+        <target>音频</target></segment><segment id="16"><source>Audio</source>
+        <target>音频</target></segment><segment id="18"><source>Audio</source>
+        <target>音频</target></segment><segment id="20"><source>Audio</source>
+        <target>音频</target></segment><segment id="22"><source>Audio</source>
+        <target>音频</target></segment><segment id="24"><source>Audio</source>
+        <target>音频</target></segment><segment id="26"><source>Audio</source>
+        <target>音频</target></segment><segment id="28"><source>Audio</source>
+        <target>音频</target></segment><segment id="30"><source>Audio</source>
+        <target>音频</target></segment><segment id="32"><source>Audio</source>
+        <target>音频</target></segment><segment id="34"><source>Audio</source>
+        <target>音频</target></segment><segment id="36"><source>Audio</source>
+        <target>音频</target></segment><segment id="38"><source>Audio</source>
+        <target>音频</target></segment></unit><unit id="3C399CEF3EE7AABD" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 3C399CEF3EE7AABD</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment><segment id="2"><source>Audio Device: Windows' default</source>
+        <target>音频设备：Windows 默认</target></segment><segment id="3"><source>Audio device: </source><target>Audio device: </target></segment></unit><unit id="A9AA53A3FDC5487C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A9AA53A3FDC5487C</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment><segment id="3"><source>Audio</source>
+        <target>音频</target></segment><segment id="5"><source>Audio</source>
+        <target>音频</target></segment><segment id="7"><source>Audio</source>
+        <target>音频</target></segment><segment id="9"><source>Audio</source>
+        <target>音频</target></segment><segment id="11"><source>Speech synthesis unavailable</source><target>Speech synthesis unavailable</target></segment><segment id="12"><source>Audio</source>
+        <target>音频</target></segment><segment id="14"><source>Speech synthesis unavailable</source><target>Speech synthesis unavailable</target></segment><segment id="15"><source>Audio</source>
+        <target>音频</target></segment><segment id="17"><source>Speech synthesis unavailable</source><target>Speech synthesis unavailable</target></segment><segment id="18"><source>Audio</source>
+        <target>音频</target></segment><segment id="20"><source>Speech synthesis unavailable</source><target>Speech synthesis unavailable</target></segment><segment id="21"><source>Audio</source>
+        <target>音频</target></segment><segment id="23"><source>Speech synthesis unavailable</source><target>Speech synthesis unavailable</target></segment><segment id="24"><source>Audio</source>
+        <target>音频</target></segment><segment id="26"><source>Speech synthesis unavailable</source><target>Speech synthesis unavailable</target></segment><segment id="27"><source>Audio</source>
+        <target>音频</target></segment><segment id="30"><source>Audio</source>
+        <target>音频</target></segment><segment id="33"><source>Audio</source>
+        <target>音频</target></segment></unit><unit id="F577631B906322D4" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F577631B906322D4</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="023267AFF46CB5EB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 023267AFF46CB5EB</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="0CCB4418BE290125" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 0CCB4418BE290125</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="7AFEAA2028266512" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7AFEAA2028266512</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="17C0BE25447D5B8D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 17C0BE25447D5B8D</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="EE7818F89F132AF9" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— EE7818F89F132AF9</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="9F12D9C0702ECB8D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9F12D9C0702ECB8D</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="B7984B429A92D260" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— B7984B429A92D260</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="32C33C77754BDB89" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 32C33C77754BDB89</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="07B63575CD4F867B" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 07B63575CD4F867B</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="F9359A8C2CD47E4F" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F9359A8C2CD47E4F</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="05CB54C80434A6C7" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 05CB54C80434A6C7</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="D9A7E4D81B6EE4E7" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D9A7E4D81B6EE4E7</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="FF3245AC63E42DA2" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FF3245AC63E42DA2</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="9F12D9C0702ECB8D_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9F12D9C0702ECB8D</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="B7984B429A92D260_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— B7984B429A92D260</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="32C33C77754BDB89_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 32C33C77754BDB89</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="07B63575CD4F867B_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 07B63575CD4F867B</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="F9359A8C2CD47E4F_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F9359A8C2CD47E4F</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="05CB54C80434A6C7_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 05CB54C80434A6C7</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="D9A7E4D81B6EE4E7_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D9A7E4D81B6EE4E7</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="DD43975EFC728BD7" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— DD43975EFC728BD7</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="4D407058ADCAED96" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 4D407058ADCAED96</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment><segment id="1"><source>VSync</source>
+        <target>垂直同步</target></segment></unit><unit id="45334422B3974D64" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 45334422B3974D64</source></segment><segment id="1"><source>Graphics</source>
+        <target>图形</target></segment></unit><unit id="2064ACD6DC9C418B" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 2064ACD6DC9C418B</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="36BF0D5373433877" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 36BF0D5373433877</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="6E845CD789A877B9" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 6E845CD789A877B9</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="E4E956ADD9FCBDAE" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E4E956ADD9FCBDAE</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment><segment id="2"><source>Graphics</source>
+        <target>图形</target></segment></unit><unit id="4BDDF59A44CDCD20" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 4BDDF59A44CDCD20</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment><segment id="1"><source>Luminosity</source><target>Luminosity</target></segment></unit><unit id="5039102BFBB3604D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 5039102BFBB3604D</source></segment><segment id="0"><source>Audio device: </source><target>Audio device: </target></segment><segment id="1"><source>Audio</source>
+        <target>音频</target></segment></unit><unit id="C635E1E33CC96D1E" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— C635E1E33CC96D1E</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="D252039553AB7CB6" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D252039553AB7CB6</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="8122983DC61D149B" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 8122983DC61D149B</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="E3500AC341DD7727" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E3500AC341DD7727</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="509D619385A1B0B0" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 509D619385A1B0B0</source></segment><segment id="0"><source>Audio</source><target>Audio</target></segment></unit><unit id="133BFC5588F6A14A" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 133BFC5588F6A14A</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="D8CA55441AB08B90" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D8CA55441AB08B90</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="5B311CD4BDA8B451" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 5B311CD4BDA8B451</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="6F76D66DD8C27C21" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 6F76D66DD8C27C21</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="936DF64E1C792B60" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 936DF64E1C792B60</source></segment><segment id="1"><source>Graphics</source>
+        <target>图形</target></segment></unit><unit id="CC3AD0717EBC1212" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— CC3AD0717EBC1212</source></segment><segment id="0"><source>Fixed panels depth = </source><target>Fixed panels depth = </target></segment></unit><unit id="E47CA518BECCADC7" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E47CA518BECCADC7</source></segment><segment id="0"><source>Fixed panels rotation = </source><target>Fixed panels rotation = </target></segment></unit><unit id="FAADA60F7AEFB4B5" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FAADA60F7AEFB4B5</source></segment><segment id="0"><source>Skybox intensity x</source><target>Skybox intensity x</target></segment></unit><unit id="6E0A8C3CDA34ACAF" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 6E0A8C3CDA34ACAF</source></segment><segment id="0"><source>Game UI size modifier </source><target>Game UI size modifier </target></segment></unit><unit id="4582C4B9C194B727" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 4582C4B9C194B727</source></segment><segment id="0"><source>Graphics</source><target>Graphics</target></segment></unit><unit id="BE946758783AC8B8" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— BE946758783AC8B8</source></segment><segment id="1"><source>Gameplay</source>
+        <target>游戏</target></segment></unit><unit id="E4DFF3A2CD718B90" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E4DFF3A2CD718B90</source></segment><segment id="1"><source>Gameplay</source>
+        <target>游戏</target></segment></unit><unit id="E4DFF3A2CD718B90_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E4DFF3A2CD718B90</source></segment><segment id="1"><source>Gameplay</source>
+        <target>游戏</target></segment></unit><unit id="60883B9910F543FF" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 60883B9910F543FF</source></segment><segment id="0"><source>Gameplay</source><target>Gameplay</target></segment><segment id="2"><source>??</source><target>??</target></segment></unit><unit id="0F5EC1C207CA284A" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 0F5EC1C207CA284A</source></segment><segment id="0"><source>Gameplay</source><target>Gameplay</target></segment><segment id="2"><source>??</source><target>??</target></segment></unit><unit id="990F69772B58B52B" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 990F69772B58B52B</source></segment><segment id="0"><source>Gameplay</source><target>Gameplay</target></segment><segment id="2"><source>??</source><target>??</target></segment></unit><unit id="F65AB542C4CBFF5C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F65AB542C4CBFF5C</source></segment><segment id="0"><source>Gameplay</source><target>Gameplay</target></segment><segment id="2"><source>??</source><target>??</target></segment></unit><unit id="FAC3062D64886213" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FAC3062D64886213</source></segment><segment id="0"><source>Gameplay</source><target>Gameplay</target></segment></unit><unit id="B51A7DA6D2949675" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— B51A7DA6D2949675</source></segment><segment id="0"><source>Gameplay</source><target>Gameplay</target></segment><segment id="1"><source>ShipName</source><target>ShipName</target></segment><segment id="2"><source>ShipName</source><target>ShipName</target></segment></unit><unit id="12A3E3221594191D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 12A3E3221594191D</source></segment><segment id="0"><source>Gameplay</source><target>Gameplay</target></segment><segment id="2"><source>1ZBI</source><target>1ZBI</target></segment></unit><unit id="4113D518E7126C05" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 4113D518E7126C05</source></segment><segment id="1"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="2"><source>Missions</source><target>Missions</target></segment></unit><unit id="A52313E93C6ADF21" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A52313E93C6ADF21</source></segment><segment id="0"><source>System</source><target>System</target></segment></unit><unit id="71816549FFA929C4" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_2" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_3" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_4" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_5" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_6" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_7" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_8" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_9" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_10" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_11" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_12" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_13" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_14" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_15" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_16" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_17" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_18" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_19" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_20" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_21" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_22" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="71816549FFA929C4_23" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 71816549FFA929C4</source></segment><segment id="0"><source>press key</source><target>press key</target></segment></unit><unit id="618F3A464787C156" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 618F3A464787C156</source></segment><segment id="2"><source>Graphics</source>
+        <target>图形</target></segment><segment id="4"><source>Interior ship outline</source>
+        <target>舱内视角显示飞船轮廓</target></segment><segment id="6"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="8"><source>Dual GPU systems: please select the desired adapter in the driver's settings</source>
+        <target>双显卡设备：请在显卡驱动设置中选择所需显卡</target></segment><segment id="10"><source>(* auto borderless)</source>
+        <target>（* 自动无边框全屏）</target></segment><segment id="12"><source>Opaque cel. bodies
+</source><target>Opaque cel. bodies
+</target></segment><segment id="15"><source>Detailed trusses</source>
+        <target>桁架细节</target></segment><segment id="18"><source>45°</source><target>45°</target></segment><segment id="20"><source>Vertical Field of View</source>
+        <target>垂直视场</target></segment><segment id="23"><source>Mode refresh rate ⩽ 888 Hz</source><target>Mode refresh rate ⩽ 888 Hz</target></segment><segment id="26"><source>Hardware Cursor</source>
+        <target>硬件光标</target></segment><segment id="29"><source>Highlight edges</source>
+        <target>高亮边缘</target></segment><segment id="32"><source>High DPI Text</source>
+        <target>高 DPI 文本</target></segment><segment id="35"><source>Graphics quality</source>
+        <target>图形质量</target></segment><segment id="38"><source>Wireframe 3D</source>
+        <target>线框 3D</target></segment><segment id="41"><source>Text Anti-Aliasing</source>
+        <target>文本抗锯齿</target></segment><segment id="44"><source>Recompile shaders</source>
+        <target>重新编译着色器</target></segment><segment id="47"><source>Color format</source>
+        <target>颜色格式</target></segment><segment id="51"><source>Windowed*</source><target>Windowed*</target></segment><segment id="54"><source>MSAA quality</source>
+        <target>MSAA 质量</target></segment><segment id="56"><source>MSAA count</source>
+        <target>MSAA 采样数</target></segment><segment id="58"><source>VSync</source>
+        <target>垂直同步</target></segment><segment id="62"><source>Modes</source>
+        <target>模式</target></segment><segment id="65"><source>Outputs</source>
+        <target>输出</target></segment><segment id="68"><source>Adapters</source>
+        <target>显卡</target></segment><segment id="71"><source>Audio</source>
+        <target>音频</target></segment><segment id="74"><source>Speech Synthesis - Checklists</source>
+        <target>语音合成 - 检查单</target></segment><segment id="75"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="77"><source>(should match the checklist file - Gameplay tab)</source>
+        <target>（应匹配【游戏】标签页中设置的检查单文件语言）</target></segment><segment id="79"><source>Speech Synthesis</source>
+        <target>语音合成</target></segment><segment id="83"><source>Speech Synthesis - Comms</source>
+        <target>语音合成 - 通信</target></segment><segment id="85"><source>Use Windows' default Audio Device (else select it in the list below)</source>
+        <target>使用 Windows 默认音频设备（或从下方选择）</target></segment><segment id="88"><source>Speech Synthesis - Ship (CSM)</source>
+        <target>语音合成 - 飞船（CSM）</target></segment><segment id="90"><source>Ship Systems</source>
+        <target>飞船系统</target></segment><segment id="92"><source>User Interface</source>
+        <target>用户界面</target></segment><segment id="94"><source>Ambience</source>
+        <target>环境</target></segment><segment id="99"><source>Master Volume</source>
+        <target>主音量</target></segment><segment id="102"><source>Audio devices</source>
+        <target>音频设备</target></segment><segment id="105"><source>User Interface</source>
+        <target>用户界面</target></segment><segment id="107"><source>Game UI size</source><target>Game UI size</target></segment><segment id="109"><source>Fixed panels depth</source>
+        <target>固定面板深度</target></segment><segment id="111"><source>Automatic luminosity target</source>
+        <target>自动亮度目标</target></segment><segment id="113"><source>Auto display Game UI</source>
+        <target>自动显示游戏界面</target></segment><segment id="115"><source>Skybox intensity</source>
+        <target>天空盒亮度</target></segment><segment id="119"><source>Fixed panels rotation</source>
+        <target>固定面板旋转</target></segment><segment id="125"><source>Invert selectors polarity</source>
+        <target>反转旋钮操作</target></segment><segment id="127"><source>Head movement</source>
+        <target>头部运动</target></segment><segment id="129"><source>Camera speed</source>
+        <target>相机速度</target></segment><segment id="133"><source>Invert polarity</source>
+        <target>反转</target></segment><segment id="135"><source>Mouse wheel
+ sensitivity</source>
+        <target>鼠标滚轮灵敏度</target></segment><segment id="138"><source>Invert polarity</source>
+        <target>反转</target></segment><segment id="140"><source>Invert polarity</source>
+        <target>反转</target></segment><segment id="142"><source>Mouse filtering</source>
+        <target>鼠标平滑</target></segment><segment id="144"><source>Mouse sensitivity Y</source>
+        <target>鼠标 Y 轴灵敏度</target></segment><segment id="146"><source>Mouse sensitivity X</source>
+        <target>鼠标 X 轴灵敏度</target></segment><segment id="151"><source>Show tooltips</source>
+        <target>显示悬停提示</target></segment><segment id="153"><source>Key Bindings</source>
+        <target>按键绑定</target></segment><segment id="155"><source>Checklists Menu</source>
+        <target>检查单菜单</target></segment><segment id="158"><source>Alternate Right Mouse Button</source>
+        <target>备用鼠标右键</target></segment><segment id="161"><source>Alternate Mouse wheel -</source>
+        <target>备用鼠标滚轮 -</target></segment><segment id="163"><source>Alternate Mouse wheel +</source>
+        <target>备用鼠标滚轮 +</target></segment><segment id="167"><source>Show Game UI</source>
+        <target>显示游戏界面</target></segment><segment id="170"><source>Thrust Backward</source>
+        <target>向后推进</target></segment><segment id="173"><source>Thrust Forward</source>
+        <target>向前推进</target></segment><segment id="176"><source>Thrust Up</source>
+        <target>向上推进</target></segment><segment id="179"><source>Thrust Down</source>
+        <target>向下推进</target></segment><segment id="182"><source>Thrust Right</source>
+        <target>向右推进</target></segment><segment id="185"><source>Thrust Left</source>
+        <target>向左推进</target></segment><segment id="189"><source>Zero Rot Offset</source>
+        <target>滚转归零</target></segment><segment id="192"><source>Roll Right</source>
+        <target>右滚转</target></segment><segment id="195"><source>Roll Left</source>
+        <target>左滚转</target></segment><segment id="198"><source>Camera Down</source>
+        <target>相机下移</target></segment><segment id="201"><source>Camera Up</source>
+        <target>相机上移</target></segment><segment id="204"><source>Camera Backward / Pitch Up</source>
+        <target>相机后移 / 抬头</target></segment><segment id="207"><source>Camera Forward / Pitch Down</source>
+        <target>相机前移 / 低头</target></segment><segment id="210"><source>Camera / Yaw Right</source>
+        <target>相机右移 / 右偏航</target></segment><segment id="213"><source>Camera / Yaw Left</source>
+        <target>相机左移 / 左偏航</target></segment><segment id="216"><source>Reset time warp</source>
+        <target>重置时间加速</target></segment><segment id="219"><source>Decrease time warp</source>
+        <target>减慢时间加速</target></segment><segment id="222"><source>Increase time warp</source>
+        <target>加快时间加速</target></segment><segment id="224"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="234"><source>1ZBI</source><target>1ZBI</target></segment><segment id="236"><source>1ZBI</source><target>1ZBI</target></segment><segment id="238"><source>Reg. number</source><target>Reg. number</target></segment><segment id="240"><source>ShipName</source><target>ShipName</target></segment><segment id="242"><source>Ship name</source><target>Ship name</target></segment><segment id="244"><source>Cold</source>
+        <target>冷</target></segment><segment id="246"><source>Hot</source>
+        <target>热</target></segment><segment id="248"><source>Preferred T°</source>
+        <target>偏好温度</target></segment><segment id="251"><source>Mass [kg]</source>
+        <target>质量 [kg]</target></segment><segment id="252"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="254"><source>④</source><target>④</target></segment><segment id="255"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="257"><source>③</source><target>③</target></segment><segment id="258"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="260"><source>②</source><target>②</target></segment><segment id="261"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="263"><source>①</source><target>①</target></segment><segment id="269"><source>Crew</source>
+        <target>乘员</target></segment><segment id="270"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="272"><source>(should match the "Speech Synthesis - Ship" voice language - Audio tab)</source>
+        <target>（应匹配【音频】标签页中【语音合成 - 检查单】所选语音语言）</target></segment><segment id="274"><source>Checklist File</source>
+        <target>检查单文件</target></segment><segment id="278"><source>Initial Wear %</source>
+        <target>初始耗损 %</target></segment><segment id="281"><source>WearRate</source><target>WearRate</target></segment><segment id="283"><source>Missions</source><target>Missions</target></segment><segment id="285"><source>Development tools</source><target>Development tools</target></segment><segment id="286"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="288"><source>Missions to import (*.amf files in the game's "/Missions" subfolder)</source><target>Missions to import (*.amf files in the game's "/Missions" subfolder)</target></segment><segment id="290"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="292"><source>AudioDevice</source><target>AudioDevice</target></segment><segment id="293"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="295"><source>System</source><target>System</target></segment><segment id="300"><source>Save and launch application</source>
+        <target>保存并启动应用程序</target></segment><segment id="303"><source>Restore default settings</source>
+        <target>恢复默认
+设置</target></segment><segment id="305"><source>Cancel and quit to desktop</source>
+        <target>取消并退出到桌面</target></segment><segment id="308"><source>Crew Panel</source><target>Crew Panel</target></segment><segment id="309"><source>Segoe UI</source><target>Segoe UI</target></segment><segment id="311"><source>ASG Settings</source>
+        <target>ASG 设置</target></segment></unit></file></xliff>

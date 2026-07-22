@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="KVTxNbgbvAbtA9n9HPHW_EqV4yHgbKkJStCE91Tbq"><unit id="EDECB9D7145EDE6E" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— EDECB9D7145EDE6E</source></segment><segment id="9"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="12"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="15"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="21"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="24"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="27"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="30"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="33"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="36"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="39"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="42"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="45"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="48"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="51"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="54"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="57"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="60"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="63"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="72"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="75"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="78"><source>Approach</source>
+        <target>航向进近</target></segment><segment id="81"><source>Approach</source>
+        <target>航向进近</target></segment></unit><unit id="067D38089599E18E" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 067D38089599E18E</source></segment><segment id="0"><source>??</source><target>??</target></segment><segment id="1"><source>⚠ invalid DIP data</source>
+        <target>⚠ 非法停泊点数据</target></segment><segment id="2"><source>??</source><target>??</target></segment><segment id="3"><source>⚠ invalid DIP data</source>
+        <target>⚠ 非法停泊点数据</target></segment><segment id="4"><source>??</source><target>??</target></segment><segment id="5"><source>⚠ invalid DIP data</source>
+        <target>⚠ 非法停泊点数据</target></segment><segment id="6"><source>⚠ invalid port data</source>
+        <target>⚠ 非法对接口数据</target></segment><segment id="7"><source>⚠ invalid port data</source>
+        <target>⚠ 非法对接口数据</target></segment></unit><unit id="B46B148CCFC6CA59" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— B46B148CCFC6CA59</source></segment><segment id="0"><source>⚠ exiting non-flying-zone</source><target>⚠ exiting non-flying-zone</target></segment><segment id="1"><source>⚠ collision course: stopping</source>
+        <target>⚠ 碰撞航向：正在停止</target></segment><segment id="2"><source>⚠ invalid DIP data</source>
+        <target>⚠ 非法停泊点数据</target></segment><segment id="3"><source>⚠ invalid port data</source>
+        <target>⚠ 非法对接口数据</target></segment><segment id="4"><source>⚠ docking config</source>
+        <target>⚠ 对接配置</target></segment><segment id="5"><source>⚠ invalid DIP data</source>
+        <target>⚠ 非法停泊点数据</target></segment></unit><unit id="A8758796A8C74D5D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A8758796A8C74D5D</source></segment><segment id="1"><source>NO APP DATA</source>
+        <target>无进近数据</target></segment><segment id="2"><source>DOCKED</source>
+        <target>停靠</target></segment><segment id="3"><source>⚠ NO THRUST</source>
+        <target>⚠ 无推力</target></segment><segment id="4"><source>⚠ NAV ERR LVL</source>
+        <target>⚠ 导航误差</target></segment><segment id="5"><source>⚠ UNDEF MODE</source>
+        <target>⚠ 未定义模式</target></segment><segment id="6"><source>APP DISENGAGED</source>
+        <target>进近控制断开</target></segment></unit><unit id="BEE77F5696897B73" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— BEE77F5696897B73</source></segment><segment id="1"><source>⚠ inconsistent port data</source>
+        <target>⚠ 对接口数据不一致</target></segment><segment id="2"><source>⚠ failed to converge</source>
+        <target>⚠ 无法收敛</target></segment></unit><unit id="BEE77F5696897B73_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— BEE77F5696897B73</source></segment><segment id="1"><source>⚠ inconsistent port data</source>
+        <target>⚠ 对接口数据不一致</target></segment><segment id="2"><source>⚠ failed to converge</source>
+        <target>⚠ 无法收敛</target></segment></unit><unit id="D303E0CB47AE54FD" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D303E0CB47AE54FD</source></segment><segment id="1"><source>⚠ inconsistent flying restrictions</source>
+        <target>⚠ 限飞区不一致</target></segment></unit></file></xliff>

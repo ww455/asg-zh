@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="B7UTJgg7XZqGt44ulHTp_AtwENwg7s1tItMoIyDiF"><unit id="73F3ED1A520C5053" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 73F3ED1A520C5053</source></segment><segment id="2"><source>bps</source><target>bps</target></segment><segment id="5"><source>bp_param_</source><target>bp_param_</target></segment><segment id="7"><source>MTBF</source>
+        <target>平均无故障时间</target></segment><segment id="8"><source>TechLevel</source>
+        <target>技术水平</target></segment></unit><unit id="A13634E5ADA65AA1" xml:space="preserve"><notes><note id="methodName">SetPartData</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— SetPartData</source></segment><segment id="4"><source> not found</source><target> not found</target></segment></unit><unit id="37367C68155407C3" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 37367C68155407C3</source></segment><segment id="0"><source>??</source><target>??</target></segment></unit><unit id="866EE0DEA2CB8086" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 866EE0DEA2CB8086</source></segment><segment id="3"><source>??</source><target>??</target></segment></unit></file></xliff>

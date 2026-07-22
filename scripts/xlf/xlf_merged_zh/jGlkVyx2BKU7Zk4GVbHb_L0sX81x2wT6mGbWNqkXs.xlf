@@ -1,0 +1,760 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="jGlkVyx2BKU7Zk4GVbHb_L0sX81x2wT6mGbWNqkXs">
+    <unit id="061300924D3B579A" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 061300924D3B579A</source>
+      </segment>
+      <segment id="0">
+        <source>Flight plan ☸</source>
+        <target>飞行计划 ☸</target>
+      </segment>
+      <segment id="1">
+        <source>Flight plan</source>
+        <target>飞行计划</target>
+      </segment>
+      <segment id="2">
+        <source>Dep</source>
+        <target>起点</target>
+      </segment>
+      <segment id="3">
+        <source>Arr</source>
+        <target>终点</target>
+      </segment>
+      <segment id="4">
+        <source>Undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="5">
+        <source>Undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="6">
+        <source>Times = ∆🕐</source>
+        <target>时间 = ∆🕐</target>
+      </segment>
+      <segment id="7">
+        <source>Times = ∆⍈</source>
+        <target>时间 = ∆⍈</target>
+      </segment>
+      <segment id="10">
+        <source>TE</source>
+        <target>长</target>
+      </segment>
+      <segment id="12">
+        <source>TA</source>
+        <target>终</target>
+      </segment>
+      <segment id="13">
+        <source>⦽</source>
+        <target>跳跃 ⦽</target>
+      </segment>
+      <segment id="19">
+        <source>End condition</source>
+        <target>终点状况</target>
+      </segment>
+      <segment id="20">
+        <source>Flight plan</source>
+        <target>飞行计划</target>
+      </segment>
+      <segment id="21">
+        <source>no data</source>
+        <target>无数据</target>
+      </segment>
+    </unit>
+    <unit id="48E08B9D5B67DB45" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 48E08B9D5B67DB45</source>
+      </segment>
+      <segment id="0">
+        <source>Flight plan ⎈</source>
+        <target>飞行计划 ⎈</target>
+      </segment>
+      <segment id="1">
+        <source>Flight plan</source>
+        <target>飞行计划</target>
+      </segment>
+      <segment id="3">
+        <source>Times = ∆</source>
+        <target>时间 = ∆</target>
+      </segment>
+      <segment id="4">
+        <source>Times = ∆↓⍈</source>
+        <target>时间 = ∆↓⍈</target>
+      </segment>
+    </unit>
+    <unit id="B60262079C7F3B2F" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B60262079C7F3B2F</source>
+      </segment>
+      <segment id="9">
+        <source>⦽</source>
+        <target>跳跃 ⦽</target>
+      </segment>
+      <segment id="15">
+        <source>no data</source>
+        <target>无数据</target>
+      </segment>
+      <segment id="16">
+        <source>Legs and jumps</source>
+        <target>航段与跳跃</target>
+      </segment>
+    </unit>
+    <unit id="09555964685F7ED6" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 09555964685F7ED6</source>
+      </segment>
+      <segment id="0">
+        <source>Maneuvers (</source>
+        <target>机动 (</target>
+      </segment>
+      <segment id="3">
+        <source>Leg ⤷</source>
+        <target>航节 ⤷</target>
+      </segment>
+      <segment id="14">
+        <source>no data</source>
+        <target>无数据</target>
+      </segment>
+      <segment id="15">
+        <source>Maneuvers</source>
+        <target>机动</target>
+      </segment>
+    </unit>
+    <unit id="50773172D3FBC4B2" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 50773172D3FBC4B2</source>
+      </segment>
+      <segment id="1">
+        <source>Start time</source>
+        <target>起始时间</target>
+      </segment>
+      <segment id="2">
+        <source>Mid time</source>
+        <target>中途时间</target>
+      </segment>
+      <segment id="3">
+        <source>Stop time</source>
+        <target>结束时间</target>
+      </segment>
+    </unit>
+    <unit id="0F03B559BB8AD210" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 0F03B559BB8AD210</source>
+      </segment>
+      <segment id="0">
+        <source>Alt</source>
+        <target>高度</target>
+      </segment>
+      <segment id="2">
+        <source>Vel</source>
+        <target>速度</target>
+      </segment>
+      <segment id="4">
+        <source>gAcc</source>
+        <target>重力</target>
+      </segment>
+      <segment id="6">
+        <source>∆Vcirc</source>
+        <target>圆化∆V</target>
+      </segment>
+      <segment id="8">
+        <source>Period</source>
+        <target>周期</target>
+      </segment>
+      <segment id="10">
+        <source>a</source>
+        <target>半长轴</target>
+      </segment>
+      <segment id="12">
+        <source>e</source>
+        <target>离心率</target>
+      </segment>
+      <segment id="15">
+        <source>AP alt</source>
+        <target>远点高</target>
+      </segment>
+      <segment id="17">
+        <source>i</source>
+        <target>倾角</target>
+      </segment>
+      <segment id="19">
+        <source>Pe alt</source>
+        <target>近点高</target>
+      </segment>
+      <segment id="21">
+        <source>Alt</source>
+        <target>高度</target>
+      </segment>
+      <segment id="23">
+        <source>Vel</source>
+        <target>速度</target>
+      </segment>
+      <segment id="25">
+        <source>⪦ acc</source>
+        <target>⪦加速</target>
+      </segment>
+      <segment id="28">
+        <source>Alt</source>
+        <target>高度</target>
+      </segment>
+      <segment id="30">
+        <source>Vel</source>
+        <target>速度</target>
+      </segment>
+      <segment id="32">
+        <source>gAcc</source>
+        <target>重力</target>
+      </segment>
+      <segment id="34">
+        <source>Target ↔ ●</source>
+        <target>目标 ↔ ●</target>
+      </segment>
+      <segment id="35">
+        <source>∆p</source>
+        <target>位移</target>
+      </segment>
+      <segment id="37">
+        <source>∆v</source>
+        <target>速差</target>
+      </segment>
+      <segment id="39">
+        <source>∆z</source>
+        <target>高差</target>
+      </segment>
+      <segment id="41">
+        <source>No target data</source>
+        <target>无目标数据</target>
+      </segment>
+      <segment id="42">
+        <source>Target orbiting ≠ body</source>
+        <target>目标环绕天体 ≠ 光标所处天体</target>
+      </segment>
+      <segment id="43">
+        <source>No target</source>
+        <target>无目标</target>
+      </segment>
+      <segment id="44">
+        <source>no data</source>
+        <target>无数据</target>
+      </segment>
+    </unit>
+    <unit id="08798349D90EFF80" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 08798349D90EFF80</source>
+      </segment>
+      <segment id="0">
+        <source>undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="1">
+        <source>no data</source>
+        <target>无数据</target>
+      </segment>
+      <segment id="2">
+        <source>Please select:</source>
+        <target>请选择：</target>
+      </segment>
+      <segment id="3">
+        <source>[⤸⤹] encounters</source>
+        <target>【⤸⤹】交会</target>
+      </segment>
+      <segment id="4">
+        <source>[⌿] plane crossings</source>
+        <target>【⌿】平面相交</target>
+      </segment>
+      <segment id="5">
+        <source>[B⏊] B-Plane data</source>
+        <target>【B⏊】B 平面数据</target>
+      </segment>
+      <segment id="6">
+        <source>[⤸{}] encounters to list</source>
+        <target>【⤸{}】交会列表</target>
+      </segment>
+      <segment id="7">
+        <source>Intercepts</source>
+        <target>拦截</target>
+      </segment>
+      <segment id="8">
+        <source>Intercepts (</source>
+        <target>拦截 (</target>
+      </segment>
+      <segment id="10">
+        <source>Unsupported</source>
+        <target>不支持</target>
+      </segment>
+      <segment id="14">
+        <source>Impact</source>
+        <target>撞击</target>
+      </segment>
+      <segment id="23">
+        <source>Descending</source>
+        <target>下降</target>
+      </segment>
+      <segment id="26">
+        <source>Ascending</source>
+        <target>上升</target>
+      </segment>
+    </unit>
+    <unit id="9F49ABE5A320CEDF" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 9F49ABE5A320CEDF</source>
+      </segment>
+      <segment id="0">
+        <source>undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="1">
+        <source>undefined</source>
+        <target>未定义</target>
+      </segment>
+    </unit>
+    <unit id="3751F89292AE045D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 3751F89292AE045D</source>
+      </segment>
+      <segment id="0">
+        <source>Legs and jumps</source>
+        <target>航段与跳跃</target>
+      </segment>
+      <segment id="1">
+        <source>Plan Editor</source>
+        <target>计划编辑器</target>
+      </segment>
+      <segment id="3">
+        <source>Maneuvers</source>
+        <target>机动</target>
+      </segment>
+      <segment id="4">
+        <source>undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="5">
+        <source>Intercepts</source>
+        <target>拦截</target>
+      </segment>
+    </unit>
+    <unit id="27AB9660746A6A50" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 27AB9660746A6A50</source>
+      </segment>
+      <segment id="3">
+        <source>Zoom to target</source>
+        <target>缩放至目标</target>
+      </segment>
+      <segment id="7">
+        <source>Set selected object as target</source>
+        <target>将所选对象设为目标</target>
+      </segment>
+      <segment id="9">
+        <source>CLR</source>
+        <target>清空</target>
+      </segment>
+      <segment id="11">
+        <source>Unselect target</source>
+        <target>取消目标</target>
+      </segment>
+      <segment id="16">
+        <source>Zoom to intercept</source>
+        <target>缩放至拦截点</target>
+      </segment>
+      <segment id="20">
+        <source>Show/Hide the closest encounters with the target</source>
+        <target>显示 / 隐藏与目标的最近交会点</target>
+      </segment>
+      <segment id="24">
+        <source>Show/Hide the ascending and descending nodes w.r.t the target's orbital plane</source>
+        <target>显示 / 隐藏相对目标轨道平面的升降交点</target>
+      </segment>
+      <segment id="28">
+        <source>◭ Show/Hide the target's B-Plane crossing data, ⨺ set the reference plane:
+tgt equator¹, tgt orbit², tgt's parent equator³, tgt's parent orbit⁴</source>
+        <target>◭ 显示 / 隐藏目标的 B 平面相交数据，⨺ 设定参考平面：
+目标赤道¹，目标轨道²，目标父天体赤道³，目标父天体轨道⁴</target>
+      </segment>
+      <segment id="32">
+        <source>Show/Hide the closest encounters with the a list of objects at the target's location</source>
+        <target>显示 / 隐藏目标所在地的各对象与本舰的最近交会点</target>
+      </segment>
+      <segment id="36">
+        <source>Set the maximum number of intercepts on periodic legs {1..9}
+LMB to increment, ⨺ to increment or decrement</source>
+        <target>对于周期航节，设定可显示的最大拦截点数量 {1..9}
+左键单击递增，⨺ 增加或减少</target>
+      </segment>
+    </unit>
+    <unit id="785664F4A8D059E8" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 785664F4A8D059E8</source>
+      </segment>
+      <segment id="1">
+        <source>Trajectory data at the cursor location</source>
+        <target>光标处的轨迹数据</target>
+      </segment>
+      <segment id="5">
+        <source>Show the navigation toolbox (= left click on cursor)</source>
+        <target>显示导航工具箱（= 左键单击光标）</target>
+      </segment>
+      <segment id="9">
+        <source>Zoom to cursor</source>
+        <target>缩放至光标</target>
+      </segment>
+      <segment id="11">
+        <source>dn</source>
+        <target>降交</target>
+      </segment>
+      <segment id="13">
+        <source>Move the cursor to the Descending Node</source>
+        <target>把光标移动到降交点</target>
+      </segment>
+      <segment id="15">
+        <source>an</source>
+        <target>升交</target>
+      </segment>
+      <segment id="17">
+        <source>Move the cursor to the Ascending Node</source>
+        <target>把光标移动到升交点</target>
+      </segment>
+      <segment id="21">
+        <source>Place the cursor according to map time</source>
+        <target>把光标移动到地图时间所对应的位置</target>
+      </segment>
+      <segment id="23">
+        <source>Ap</source>
+        <target>远点</target>
+      </segment>
+      <segment id="25">
+        <source>Move the cursor to the current leg's apoapsis</source>
+        <target>把光标移动到当前航节的远拱点</target>
+      </segment>
+      <segment id="27">
+        <source>Pe</source>
+        <target>近点</target>
+      </segment>
+      <segment id="29">
+        <source>Move the cursor to the current leg's periapsis</source>
+        <target>把光标移动到当前航节的近拱点</target>
+      </segment>
+    </unit>
+    <unit id="0FD9C6792E3ABC56" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 0FD9C6792E3ABC56</source>
+      </segment>
+      <segment id="1">
+        <source>TE ◭ to toggle the Time enroute display between 00:00:00 time and decimal days</source>
+        <target>单击 ◭ 切换航路时长显示模式：00:00:00 / 天数</target>
+      </segment>
+      <segment id="2">
+        <source>TE</source>
+        <target>长</target>
+      </segment>
+      <segment id="3">
+        <source>TE</source>
+        <target>长</target>
+      </segment>
+      <segment id="7">
+        <source>Send to flight controller</source>
+        <target>发送至飞行控制器</target>
+      </segment>
+      <segment id="11">
+        <source>Start a new plan from the ship's current state</source>
+        <target>从飞船现状新建计划</target>
+      </segment>
+      <segment id="15">
+        <source>Trim to current time</source>
+        <target>修剪计划至当前时间</target>
+      </segment>
+      <segment id="19">
+        <source>Open flight plan menu</source>
+        <target>打开飞行计划菜单</target>
+      </segment>
+      <segment id="21">
+        <source>Flight plan operations</source>
+        <target>飞行计划操作</target>
+      </segment>
+      <segment id="23">
+        <source>New from ship's state</source>
+        <target>从飞船现状新建</target>
+      </segment>
+      <segment id="25">
+        <source>New from parking orbit</source>
+        <target>从停泊轨道新建</target>
+      </segment>
+      <segment id="27">
+        <source>Load from Flight Controller</source>
+        <target>从飞行控制器加载</target>
+      </segment>
+      <segment id="29">
+        <source>Store to mem A</source>
+        <target>保存至存储 A</target>
+      </segment>
+      <segment id="31">
+        <source>Store to mem B</source>
+        <target>保存至存储 B</target>
+      </segment>
+      <segment id="33">
+        <source>Store to mem C</source>
+        <target>保存至存储 C</target>
+      </segment>
+      <segment id="35">
+        <source>Recall from mem A</source>
+        <target>从存储 A 调取</target>
+      </segment>
+      <segment id="37">
+        <source>Recall from mem B</source>
+        <target>从存储 B 调取</target>
+      </segment>
+      <segment id="39">
+        <source>Recall from mem C</source>
+        <target>从存储 C 调取</target>
+      </segment>
+      <segment id="41">
+        <source>Close</source>
+        <target>关闭</target>
+      </segment>
+    </unit>
+    <unit id="A584C6415F70672A" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— A584C6415F70672A</source>
+      </segment>
+      <segment id="4">
+        <source>Move cursor to beginning of leg (start time + 1s)</source>
+        <target>把光标移动到航节起点（起始时间 + 1s）</target>
+      </segment>
+      <segment id="8">
+        <source>Zoom to selected leg (parent body)</source>
+        <target>缩放至所选航节（的父天体）</target>
+      </segment>
+      <segment id="10">
+        <source>Del ⦽</source>
+        <target>删除 ⦽</target>
+      </segment>
+      <segment id="12">
+        <source>Delete jump (end of selected leg)</source>
+        <target>删除（位于所选航节末尾的）跳跃</target>
+      </segment>
+      <segment id="16">
+        <source>Select first leg</source>
+        <target>选中首个航节</target>
+      </segment>
+      <segment id="20">
+        <source>Select last leg</source>
+        <target>选中最后一个航节</target>
+      </segment>
+    </unit>
+    <unit id="B75397A3F1CF95B5" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B75397A3F1CF95B5</source>
+      </segment>
+      <segment id="2">
+        <source>Del</source>
+        <target>删除</target>
+      </segment>
+      <segment id="4">
+        <source>Delete maneuver</source>
+        <target>删除机动</target>
+      </segment>
+      <segment id="8">
+        <source>Zoom to selected maneuver (parent body)</source>
+        <target>缩放至所选机动（的父天体）</target>
+      </segment>
+      <segment id="12">
+        <source>↝ = thrust direction following the orbital frame
+→ = thrust direction constant from the orbital frame at tStart</source>
+        <target>↝ = 推力方向跟随轨道参考系
+→ = 推力方向恒定于机动起始时刻的轨道参考系</target>
+      </segment>
+      <segment id="16">
+        <source>Lock/unlock the amplitude of the thrust vector</source>
+        <target>锁定 / 解锁推力矢量的大小</target>
+      </segment>
+      <segment id="18">
+        <source>Start time</source>
+        <target>起始时间</target>
+      </segment>
+      <segment id="24">
+        <source>Center: ⨺ to change value, ◭ to toggle between [start/mid/stop] references
+Ring: ⨺ to change increment value</source>
+        <target>内圈：⨺ 调整数值，◭ 切换【起始 / 中点 / 结束】时间参考
+外圈：⨺ 设定调节步长</target>
+      </segment>
+      <segment id="26">
+        <source>Duration</source>
+        <target>有效时长</target>
+      </segment>
+      <segment id="32">
+        <source>Center: ⨺ to change value, ◭ to reset to 1 s (min)
+Ring: ⨺ to change increment value</source>
+        <target>内圈：⨺ 调整数值，◭ 重置为 1 s（或 min）
+外圈：⨺ 设定调节步长</target>
+      </segment>
+      <segment id="34">
+        <source>Prograde</source>
+        <target>顺向推力</target>
+      </segment>
+      <segment id="40">
+        <source>Center: to ⨺ change value, ◭ to reset to zero
+Ring: ⨺ change increment value</source>
+        <target>内圈：⨺ 调整数值，◭ 重置为零
+外圈：⨺ 设定调节步长</target>
+      </segment>
+      <segment id="42">
+        <source>Normal</source>
+        <target>法向推力</target>
+      </segment>
+      <segment id="48">
+        <source>Center: to ⨺ change value, ◭ to reset to zero
+Ring: ⨺ change increment value</source>
+        <target>内圈：⨺ 调整数值，◭ 重置为零
+外圈：⨺ 设定调节步长</target>
+      </segment>
+      <segment id="50">
+        <source>Radial</source>
+        <target>径向推力</target>
+      </segment>
+      <segment id="56">
+        <source>Center: to ⨺ change value, ◭ to reset to zero
+Ring: ⨺ change increment value</source>
+        <target>内圈：⨺ 调整数值，◭ 重置为零
+外圈：⨺ 设定调节步长</target>
+      </segment>
+    </unit>
+    <unit id="83C10548F8E56061" xml:space="preserve">
+      <notes>
+        <note id="methodName">MvrTimeEditor_OnClick</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— MvrTimeEditor_OnClick</source>
+      </segment>
+      <segment id="0">
+        <source>Mid time</source>
+        <target>中途时间</target>
+      </segment>
+      <segment id="1">
+        <source>Stop time</source>
+        <target>结束时间</target>
+      </segment>
+      <segment id="2">
+        <source>Start time</source>
+        <target>起始时间</target>
+      </segment>
+    </unit>
+    <unit id="5ACA56DBD3EC01D9" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 5ACA56DBD3EC01D9</source>
+      </segment>
+      <segment id="0">
+        <source>Helium</source>
+        <target>Helium</target>
+      </segment>
+      <segment id="1">
+        <source>Information</source>
+        <target>Information</target>
+      </segment>
+      <segment id="3">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="4">
+        <source>Error</source>
+        <target>错误</target>
+      </segment>
+      <segment id="5">
+        <source>Electrical</source>
+        <target>电气</target>
+      </segment>
+      <segment id="6">
+        <source>Thermal</source>
+        <target>热控制</target>
+      </segment>
+      <segment id="7">
+        <source>Cryogenic</source>
+        <target>Cryogenic</target>
+      </segment>
+      <segment id="8">
+        <source>Hydrogen</source>
+        <target>Hydrogen</target>
+      </segment>
+      <segment id="9">
+        <source>Deuterium</source>
+        <target>Deuterium</target>
+      </segment>
+      <segment id="11">
+        <source>Shutter</source>
+        <target>Shutter</target>
+      </segment>
+    </unit>
+    <unit id="FCCD255ACC37A367" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— FCCD255ACC37A367</source>
+      </segment>
+      <segment id="0">
+        <source>Times  = $∆↓⍈$</source>
+        <target>Times = $∆↓⍈$</target>
+      </segment>
+      <segment id="2">
+        <source>Flight plan ☸</source>
+        <target>飞行计划 ☸</target>
+      </segment>
+      <segment id="4">
+        <source>$ Legs (888) and jumps (88) $</source>
+        <target>$ 航段 (888) 和跳跃 (88) $</target>
+      </segment>
+      <segment id="6">
+        <source>Flight Editor</source>
+        <target>飞行编辑器</target>
+      </segment>
+      <segment id="8">
+        <source>Target</source>
+        <target>目标</target>
+      </segment>
+      <segment id="12">
+        <source>Cursor</source>
+        <target>光标</target>
+      </segment>
+      <segment id="14">
+        <source>Maneuvers  (88)</source>
+        <target>Maneuvers (88)</target>
+      </segment>
+      <segment id="18">
+        <source>Intercepts (88)</source>
+        <target>拦截 (88)</target>
+      </segment>
+    </unit>
+    <unit id="A24F7FB37F1DAFC9" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— A24F7FB37F1DAFC9</source>
+      </segment>
+      <segment id="4">
+        <source>± 1 min</source>
+        <target>± 1 min</target>
+      </segment>
+      <segment id="5">
+        <source>± 5 min</source>
+        <target>± 5 min</target>
+      </segment>
+      <segment id="9">
+        <source>undef</source>
+        <target>未定义</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

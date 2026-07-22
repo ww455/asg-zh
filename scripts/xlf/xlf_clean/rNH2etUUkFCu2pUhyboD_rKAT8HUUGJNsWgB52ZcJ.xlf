@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="rNH2etUUkFCu2pUhyboD_rKAT8HUUGJNsWgB52ZcJ"><unit id="B9CD2460C820E726" xml:space="preserve"><notes><note id="methodName">FrameUpdate</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FrameUpdate</source></segment><segment id="3"><source> min</source><target> min</target></segment><segment id="6"><source> min</source><target> min</target></segment><segment id="9"><source> min</source><target> min</target></segment><segment id="16"><source>⌛☢ -- min</source><target>⌛☢ -- min</target></segment><segment id="19"><source>Ve MAIN</source>
+        <target>主发排气</target></segment><segment id="22"><source>Ve MRUs</source>
+        <target>MRU 排气</target></segment></unit><unit id="3FEFD2200FD49B9F" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 3FEFD2200FD49B9F</source></segment><segment id="0"><source>Helium</source><target>Helium</target></segment><segment id="1"><source>Information</source><target>Information</target></segment><segment id="3"><source>Warning</source><target>Warning</target></segment><segment id="4"><source>Error</source>
+        <target>错误</target></segment><segment id="5"><source>Hydrogen</source><target>Hydrogen</target></segment><segment id="6"><source>Electrical</source>
+        <target>电气</target></segment><segment id="7"><source>Thermal</source>
+        <target>热控制</target></segment><segment id="8"><source>Cryogenic</source><target>Cryogenic</target></segment></unit><unit id="7ECFEF70E2621ACB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source></segment><segment id="0"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="2A8E062E8EA4BCC0" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 2A8E062E8EA4BCC0</source></segment><segment id="3"><source>Commanded fusion power</source>
+        <target>设定聚变功率</target></segment><segment id="9"><source>◭ to toggle between the MAIN and MRUs 🛢∆V display (est. ∆V budget)
+⨺ to adjust the Ve setting (exhaust velocity)</source>
+        <target>◭ 切换主发动机和 MRU 的 🛢∆V 显示（预计可用 ∆V）
+⨺ 调节估算时使用的排气速度</target></segment></unit><unit id="612E40AACA3DFA78" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 612E40AACA3DFA78</source></segment><segment id="0"><source>Power Plant</source><target>Power Plant</target></segment><segment id="8"><source>§EA☢ 888.88 min§</source><target>§EA☢ 888.88 min§</target></segment><segment id="12"><source>SMES 1-2-3</source><target>SMES 1-2-3</target></segment><segment id="14"><source>Ve MAIN§</source>
+        <target>§§主发排气§§</target></segment><segment id="22"><source>T° 1-2-3</source>
+        <target>温度 1-2-3</target></segment></unit></file></xliff>

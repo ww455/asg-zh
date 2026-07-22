@@ -1,0 +1,391 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="Vxc2tCX3jbyLTjElOuRY_jW85yYX3Ml0yKLHXhZ3r">
+    <unit id="C2BE3F3A349200CC" xml:space="preserve">
+      <notes>
+        <note id="methodName">FrameUpdate</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— FrameUpdate</source>
+      </segment>
+      <segment id="0">
+        <source>↓   ESCU   ⬍</source>
+        <target>↓ ESCU ⬍</target>
+      </segment>
+      <segment id="1">
+        <source>↓   ESCU   ⬇</source>
+        <target>↓ ESCU ⬇</target>
+      </segment>
+      <segment id="2">
+        <source>-   ESCU   -</source>
+        <target>- ESCU -</target>
+      </segment>
+      <segment id="40">
+        <source>Disconnected</source>
+        <target>未连接</target>
+      </segment>
+      <segment id="41">
+        <source>Disconnected</source>
+        <target>未连接</target>
+      </segment>
+      <segment id="42">
+        <source>Multiple ⫽ ESCUs</source>
+        <target>多路 ⫽ ESCU</target>
+      </segment>
+      <segment id="43">
+        <source>Multiple ⫽ ESCUs</source>
+        <target>多路 ⫽ ESCU</target>
+      </segment>
+      <segment id="45">
+        <source>OFF</source>
+        <target>关闭</target>
+      </segment>
+      <segment id="47">
+        <source>??</source>
+        <target>??</target>
+      </segment>
+      <segment id="49">
+        <source>ARMED</source>
+        <target>预位</target>
+      </segment>
+      <segment id="50">
+        <source>OFF</source>
+        <target>关闭</target>
+      </segment>
+      <segment id="54">
+        <source>EMER DISCH</source>
+        <target>应急放电</target>
+      </segment>
+      <segment id="66">
+        <source>TIE</source>
+        <target>连接</target>
+      </segment>
+      <segment id="67">
+        <source>ISOL</source>
+        <target>隔离</target>
+      </segment>
+      <segment id="68">
+        <source>OFF</source>
+        <target>关闭</target>
+      </segment>
+      <segment id="85">
+        <source>ARMED</source>
+        <target>预位</target>
+      </segment>
+      <segment id="86">
+        <source>OFF</source>
+        <target>关闭</target>
+      </segment>
+      <segment id="87">
+        <source>ESCU 🚫</source>
+        <target>ESCU 🚫</target>
+      </segment>
+    </unit>
+    <unit id="5F94320234A1ACCF" xml:space="preserve">
+      <notes>
+        <note id="methodName">SaveState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— SaveState</source>
+      </segment>
+      <segment id="0">
+        <source>opacity</source>
+        <target>opacity</target>
+      </segment>
+      <segment id="7">
+        <source>battPlot.</source>
+        <target>battPlot.</target>
+      </segment>
+      <segment id="8">
+        <source>smesPlot.</source>
+        <target>smesPlot.</target>
+      </segment>
+    </unit>
+    <unit id="5F94320234A1ACCF_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">LoadState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— LoadState</source>
+      </segment>
+      <segment id="0">
+        <source>opacity</source>
+        <target>opacity</target>
+      </segment>
+      <segment id="7">
+        <source>battPlot.</source>
+        <target>battPlot.</target>
+      </segment>
+      <segment id="8">
+        <source>smesPlot.</source>
+        <target>smesPlot.</target>
+      </segment>
+    </unit>
+    <unit id="099A1B8B8DB416DA" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 099A1B8B8DB416DA</source>
+      </segment>
+      <segment id="0">
+        <source>Electrical</source>
+        <target>Electrical</target>
+      </segment>
+      <segment id="1">
+        <source>Information</source>
+        <target>Information</target>
+      </segment>
+      <segment id="3">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="4">
+        <source>Thermal</source>
+        <target>热控制</target>
+      </segment>
+      <segment id="5">
+        <source>Cryogenic</source>
+        <target>Cryogenic</target>
+      </segment>
+      <segment id="6">
+        <source>Error</source>
+        <target>错误</target>
+      </segment>
+      <segment id="7">
+        <source>Hydrogen</source>
+        <target>Hydrogen</target>
+      </segment>
+      <segment id="8">
+        <source>Oxygen</source>
+        <target>Oxygen</target>
+      </segment>
+      <segment id="9">
+        <source>Helium</source>
+        <target>Helium</target>
+      </segment>
+      <segment id="10">
+        <source>Deuterium</source>
+        <target>Deuterium</target>
+      </segment>
+    </unit>
+    <unit id="7ECFEF70E2621ACB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source>
+      </segment>
+      <segment id="0">
+        <source>Shutter</source>
+        <target>Shutter</target>
+      </segment>
+    </unit>
+    <unit id="2ADBC9E2BF6E7B19" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 2ADBC9E2BF6E7B19</source>
+      </segment>
+      <segment id="20">
+        <source>§↓   ESCU   ⬍§</source>
+        <target>§↓ ESCU ⬍§</target>
+      </segment>
+      <segment id="22">
+        <source>Energy Storage and Conditioning Unit #</source>
+        <target>储能与调节组件 #</target>
+      </segment>
+      <segment id="23">
+        <source>
+Battery, Superconducting Magnetic Energy Storage, 20 kV and 400 V Power Supplies</source>
+        <target>
+Battery, Superconducting Magnetic Energy Storage, 20 kV and 400 V Power Supplies</target>
+      </segment>
+      <segment id="26">
+        <source>$AUTO$</source>
+        <target>$AUTO$</target>
+      </segment>
+      <segment id="28">
+        <source>Emergency Discharge Unit #</source>
+        <target>应急放电装置 #</target>
+      </segment>
+      <segment id="29">
+        <source>
+((SMES coils quenching protection))</source>
+        <target>
+((SMES coils quenching protection))</target>
+      </segment>
+      <segment id="34">
+        <source>Fusion Safety Lock #</source>
+        <target>聚变安全锁 #</target>
+      </segment>
+      <segment id="35">
+        <source>
+(Locks the section's tie breakers while the reactor is running)</source>
+        <target>(Locks the section's tie breakers while the 反应堆 is running)</target>
+      </segment>
+      <segment id="41">
+        <source>Equipment Bus Tie #</source>
+        <target>设备汇流条连接器 #</target>
+      </segment>
+      <segment id="42">
+        <source>
+(Connects the BATT and EQPT buses, 20 kV and 400 V lines)</source>
+        <target>
+(Connects the BATT and EQPT buses, 20 kV and 400 V lines)</target>
+      </segment>
+      <segment id="47">
+        <source>Main Bus Tie #</source>
+        <target>主汇流条连接器 #</target>
+      </segment>
+      <segment id="48">
+        <source>
+(Connects the EQPT and MAIN buses, 20 kV and 400 V lines)</source>
+        <target>
+(Connects the EQPT and MAIN buses, 20 kV and 400 V lines)</target>
+      </segment>
+      <segment id="53">
+        <source>Auxiliary Power Unit #</source>
+        <target>辅助动力装置 #</target>
+      </segment>
+      <segment id="54">
+        <source>
+(Back-up Fuel Cell, consumes H2 and O2)</source>
+        <target>
+(Back-up Fuel Cell, consumes H2 and O2)</target>
+      </segment>
+      <segment id="59">
+        <source>Direct Energy Converter #</source>
+        <target>直接能量转换器 #</target>
+      </segment>
+      <segment id="60">
+        <source>
+(Main magnetohydrodynamic generator, consumes exhaust plasma)</source>
+        <target>
+(Main magnetohydrodynamic generator, consumes exhaust plasma)</target>
+      </segment>
+      <segment id="65">
+        <source>Thermophotovoltaic generator #</source>
+        <target>热光伏发电机 #</target>
+      </segment>
+      <segment id="66">
+        <source>
+(converts part of the reactor thermal load into electricity at high T°)</source>
+        <target>(converts part of the 反应堆 thermal 加载 into electricity at high T°)</target>
+      </segment>
+      <segment id="69">
+        <source>§AUTO§</source>
+        <target>§自动§</target>
+      </segment>
+      <segment id="70">
+        <source>CHARGE MODE</source>
+        <target>充电模式</target>
+      </segment>
+      <segment id="72">
+        <source>Charge Mode #</source>
+        <target>充电模式 #</target>
+      </segment>
+      <segment id="75">
+        <source>§ARMED§</source>
+        <target>§待命§</target>
+      </segment>
+      <segment id="77">
+        <source>Automatic main-bus overload disconnection system #</source>
+        <target>主汇流条过载自动断开系统 #</target>
+      </segment>
+      <segment id="78">
+        <source>
+Protects the EQPT bus from main bus overloads if the reactor is running</source>
+        <target>Protects the EQPT bus from main bus overloads if the 反应堆 is running</target>
+      </segment>
+      <segment id="80">
+        <source>SMES Pwr drain</source>
+        <target>SMES 输出功率</target>
+      </segment>
+      <segment id="84">
+        <source>BATT Pwr drain</source>
+        <target>电池输出功率</target>
+      </segment>
+      <segment id="88">
+        <source>ISOL</source>
+        <target>隔离</target>
+      </segment>
+      <segment id="91">
+        <source>Docking Port Tie Breaker (guard)
+(Connects the MAIN bus to the port's power grid, 20 kV only)</source>
+        <target>对接口连接断路器（护盖）
+（将主汇流条接入港口电网）</target>
+      </segment>
+    </unit>
+    <unit id="2A218B520A5A182D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 2A218B520A5A182D</source>
+      </segment>
+      <segment id="1">
+        <source>Th ⏚</source>
+        <target>热 ⏚</target>
+      </segment>
+      <segment id="2">
+        <source>Ec ⏚</source>
+        <target>电 ⏚</target>
+      </segment>
+      <segment id="3">
+        <source>OFF</source>
+        <target>关闭</target>
+      </segment>
+      <segment id="4">
+        <source>AUTO</source>
+        <target>自动</target>
+      </segment>
+    </unit>
+    <unit id="9FB7B761F14B456B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 9FB7B761F14B456B</source>
+      </segment>
+      <segment id="0">
+        <source>Electrical</source>
+        <target>Electrical</target>
+      </segment>
+      <segment id="10">
+        <source>BATT</source>
+        <target>电池</target>
+      </segment>
+      <segment id="12">
+        <source>§EMER DISCH§</source>
+        <target>§紧急放电§</target>
+      </segment>
+      <segment id="40">
+        <source>-888.8 % Eff</source>
+        <target>-888.8% 效率</target>
+      </segment>
+      <segment id="50">
+        <source>§H2/O2 Pumps§</source>
+        <target>§氢/氧泵§</target>
+      </segment>
+      <segment id="58">
+        <source>JDA</source>
+        <target>跳跃驱动器 A</target>
+      </segment>
+      <segment id="62">
+        <source>JDB</source>
+        <target>跳跃驱动器 B</target>
+      </segment>
+      <segment id="70">
+        <source>Multiple ESCUs to main bus</source>
+        <target>多个 ESCU 接入主总线</target>
+      </segment>
+      <segment id="78">
+        <source>BATT</source>
+        <target>电池</target>
+      </segment>
+      <segment id="82">
+        <source>Overload Protection</source>
+        <target>过载保护</target>
+      </segment>
+      <segment id="84">
+        <source>Docking Port</source>
+        <target>对接口</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

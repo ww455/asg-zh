@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="h4Dbd3xAIAHMZQqK88va_cQRPOoxA0oWRD8CZA3gZ"><unit id="9DA83935D40C5CD9" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9DA83935D40C5CD9</source></segment><segment id="0"><source>Helium</source><target>Helium</target></segment><segment id="1"><source>Electrical</source>
+        <target>电气</target></segment></unit><unit id="D7B55403982261A5" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D7B55403982261A5</source></segment><segment id="3"><source>Zoom to ship location</source>
+        <target>缩放至飞船位置</target></segment><segment id="7"><source>Descend into selected system (= double left click)</source>
+        <target>进入所选星系（= 左键双击）</target></segment><segment id="11"><source>Set the galaxy map mode (physical / political)</source>
+        <target>设定银河地图模式（物理 / 政治）</target></segment><segment id="15"><source>Show recent locations</source>
+        <target>显示最近访问的位置</target></segment><segment id="19"><source>Highlight systems</source>
+        <target>高亮星系</target></segment><segment id="23"><source>Show selected mission route data</source>
+        <target>显示选定的任务航路数据</target></segment><segment id="27"><source>Information on selected item</source>
+        <target>所选物体的信息</target></segment><segment id="29"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="028367804FDD73A8" xml:space="preserve"><notes><note id="methodName">TrySave</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TrySave</source></segment><segment id="0"><source>mapModeButton.</source><target>mapModeButton.</target></segment><segment id="1"><source>historyButton.</source><target>historyButton.</target></segment><segment id="2"><source>objectivesButton.</source><target>objectivesButton.</target></segment><segment id="3"><source>infoButton.</source><target>infoButton.</target></segment></unit><unit id="028367804FDD73A8_1" xml:space="preserve"><notes><note id="methodName">TryLoad</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryLoad</source></segment><segment id="0"><source>mapModeButton.</source><target>mapModeButton.</target></segment><segment id="1"><source>historyButton.</source><target>historyButton.</target></segment><segment id="2"><source>objectivesButton.</source><target>objectivesButton.</target></segment><segment id="3"><source>infoButton.</source><target>infoButton.</target></segment></unit></file></xliff>

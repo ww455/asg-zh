@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="e7GWtGo700bDBduHPaG3_v6X0B6o7xGWoTw1mtACM">
+    <unit id="F7F5C78B621DAEDB" xml:space="preserve">
+      <notes>
+        <note id="methodName">Run</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Run</source>
+      </segment>
+      <segment id="6">
+        <source>Target trajectory undefined at burnRefTime</source>
+        <target>Target 轨迹 未定义 at burnRefTime</target>
+      </segment>
+      <segment id="7">
+        <source>Cannot find valid starting burn duration</source>
+        <target>Cannot find valid starting 点火 duration</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

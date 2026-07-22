@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="fqNLO7LFf6yk8PpIGqd9_uExvK3Ljz8Zw2gy5TcHZ"><unit id="E37EE58B6EA7D8D4" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E37EE58B6EA7D8D4</source></segment><segment id="1"><source>POWER SUPPLY</source>
+        <target>供电</target></segment><segment id="2"><source>POWER SUPPLY</source>
+        <target>供电</target></segment><segment id="4"><source>POLARIZER</source>
+        <target>极化器</target></segment><segment id="5"><source>POLARIZER</source>
+        <target>极化器</target></segment><segment id="6"><source>POLARIZER</source>
+        <target>极化器</target></segment><segment id="8"><source>MODULATOR</source>
+        <target>调制器</target></segment><segment id="9"><source>MODULATOR</source>
+        <target>调制器</target></segment><segment id="10"><source>MODULATOR</source>
+        <target>调制器</target></segment><segment id="12"><source>POLARIZER</source>
+        <target>极化器</target></segment><segment id="13"><source>POLARIZER</source>
+        <target>极化器</target></segment><segment id="14"><source>POLARIZER</source>
+        <target>极化器</target></segment><segment id="16"><source>MODULATOR</source>
+        <target>调制器</target></segment><segment id="17"><source>MODULATOR</source>
+        <target>调制器</target></segment><segment id="18"><source>MODULATOR</source>
+        <target>调制器</target></segment><segment id="20"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment><segment id="21"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment><segment id="22"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment><segment id="24"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment><segment id="25"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment></unit><unit id="33D38D4E4441B93B" xml:space="preserve"><notes><note id="methodName">SaveState</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— SaveState</source></segment><segment id="27"><source>Undefined</source>
+        <target>未定义</target></segment></unit></file></xliff>

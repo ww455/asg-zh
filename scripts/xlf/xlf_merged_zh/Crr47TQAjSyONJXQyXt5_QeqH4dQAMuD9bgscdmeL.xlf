@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="Crr47TQAjSyONJXQyXt5_QeqH4dQAMuD9bgscdmeL">
+    <unit id="7C8826098D9C103F" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7C8826098D9C103F</source>
+      </segment>
+      <segment id="0">
+        <source>Unknown Error</source>
+        <target>未知 错误</target>
+      </segment>
+      <segment id="1">
+        <source>🔃 Manufacturing</source>
+        <target>🔃 制造中</target>
+      </segment>
+      <segment id="2">
+        <source>🔃 Manufacturing complete</source>
+        <target>🔃 制造完成</target>
+      </segment>
+      <segment id="3">
+        <source>🔧 Accessing</source>
+        <target>🔧 访问中</target>
+      </segment>
+      <segment id="4">
+        <source>🔃 Removing</source>
+        <target>🔃 移除中</target>
+      </segment>
+      <segment id="5">
+        <source>🔧 Ready for servicing</source>
+        <target>🔧 待维护</target>
+      </segment>
+      <segment id="6">
+        <source>🔃 Ready for replacement</source>
+        <target>🔃 待更换</target>
+      </segment>
+      <segment id="7">
+        <source>🔧 Servicing</source>
+        <target>🔧 维护中</target>
+      </segment>
+      <segment id="8">
+        <source>🔧 Servicing complete</source>
+        <target>🔧 维护完成</target>
+      </segment>
+      <segment id="9">
+        <source>🔧 Installing</source>
+        <target>🔧 安装中</target>
+      </segment>
+      <segment id="10">
+        <source>🔃 Installing</source>
+        <target>🔃 安装中</target>
+      </segment>
+      <segment id="11">
+        <source>🔧 Ready</source>
+        <target>🔧 就绪</target>
+      </segment>
+      <segment id="12">
+        <source>🔃 Ready</source>
+        <target>🔃 就绪</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="cc6f5sQS6oprQdDhJTUq_yYERy6QSy7DW5PvtDWtk"><unit id="6BD52B204F5B4CFF" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 6BD52B204F5B4CFF</source></segment><segment id="0"><source>renderer</source><target>renderer</target></segment></unit><unit id="EC9378B9DA34882B" xml:space="preserve"><notes><note id="methodName">SetModel</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— SetModel</source></segment><segment id="2"><source>Orbital ring skyhook</source>
+        <target>轨道环天钩</target></segment></unit><unit id="4CDF1A3F7C18973B" xml:space="preserve"><notes><note id="methodName">GetInformationFields</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— GetInformationFields</source></segment><segment id="0"><source>Skycity data</source><target>Skycity data</target></segment><segment id="1"><source>Altitude </source><target>Altitude </target></segment><segment id="3"><source>Local gravity </source><target>Local gravity </target></segment><segment id="5"><source>Velocity </source><target>Velocity </target></segment></unit></file></xliff>

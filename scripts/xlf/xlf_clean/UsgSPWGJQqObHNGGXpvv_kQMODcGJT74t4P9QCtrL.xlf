@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="UsgSPWGJQqObHNGGXpvv_kQMODcGJT74t4P9QCtrL"><unit id="217EB20E31F60C10" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 217EB20E31F60C10</source></segment><segment id="5"><source>HEAT SINK</source>
+        <target>热沉</target></segment><segment id="6"><source>HEAT SINK</source>
+        <target>热沉</target></segment><segment id="7"><source>HEAT SINK</source>
+        <target>热沉</target></segment></unit><unit id="6BDD3DE282689001" xml:space="preserve"><notes><note id="methodName">RegisterAnalogNodes</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— RegisterAnalogNodes</source></segment><segment id="1"><source>[kPa]</source><target>[kPa]</target></segment></unit></file></xliff>

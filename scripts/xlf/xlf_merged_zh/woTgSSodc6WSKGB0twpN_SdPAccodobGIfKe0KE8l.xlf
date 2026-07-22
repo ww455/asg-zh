@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="woTgSSodc6WSKGB0twpN_SdPAccodobGIfKe0KE8l">
+    <unit id="31F02032164DD0CD" xml:space="preserve">
+      <notes>
+        <note id="methodName">PlaySound</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— PlaySound</source>
+      </segment>
+      <segment id="1">
+        <source>Un-recoverable exception: </source>
+        <target>Un-recoverable exception: </target>
+      </segment>
+    </unit>
+    <unit id="31F02032164DD0CD_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">PlaySound</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— PlaySound</source>
+      </segment>
+      <segment id="1">
+        <source>Un-recoverable exception: </source>
+        <target>Un-recoverable exception: </target>
+      </segment>
+    </unit>
+    <unit id="F74CDF3300EDEB2B" xml:space="preserve">
+      <notes>
+        <note id="methodName">PlaySounds</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— PlaySounds</source>
+      </segment>
+      <segment id="3">
+        <source>Un-recoverable exception: </source>
+        <target>Un-recoverable exception: </target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

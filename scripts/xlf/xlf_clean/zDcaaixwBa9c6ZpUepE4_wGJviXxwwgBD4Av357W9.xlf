@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="zDcaaixwBa9c6ZpUepE4_wGJviXxwwgBD4Av357W9"><unit id="9BAE44E79F61702D" xml:space="preserve"><notes><note id="methodName">FrameUpdate</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FrameUpdate</source></segment><segment id="1"><source> time</source><target> time</target></segment></unit><unit id="338363A0DC04F9B4" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 338363A0DC04F9B4</source></segment><segment id="0"><source>ParkingOrbit(</source><target>ParkingOrbit(</target></segment></unit><unit id="9321921FF6EF8571" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9321921FF6EF8571</source></segment><segment id="1"><source>orbit(</source><target>orbit(</target></segment><segment id="6"><source>planRSelector.</source><target>planRSelector.</target></segment><segment id="7"><source>planAlSelector.</source><target>planAlSelector.</target></segment><segment id="8"><source>planZSelector.</source><target>planZSelector.</target></segment></unit><unit id="9321921FF6EF8571_1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9321921FF6EF8571</source></segment><segment id="1"><source>orbit(</source><target>orbit(</target></segment><segment id="6"><source>planRSelector.</source><target>planRSelector.</target></segment><segment id="7"><source>planAlSelector.</source><target>planAlSelector.</target></segment><segment id="8"><source>planZSelector.</source><target>planZSelector.</target></segment></unit><unit id="6F87C047CACAFE75" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 6F87C047CACAFE75</source></segment><segment id="9"><source>Dbl ◭: zoom to parent body</source>
+        <target>双击 ◭：缩放至父天体</target></segment><segment id="13"><source>Zoom to orbit</source>
+        <target>缩放至轨道</target></segment><segment id="17"><source>Set orbit as flight editor and nav toolbox target</source>
+        <target>将轨道设为飞行编辑器和导航工具箱的目标</target></segment><segment id="21"><source>Set orbit as flight planner target</source>
+        <target>将轨道设为飞行规划器的目标</target></segment><segment id="25"><source>Create new orbit
+(Celestial body or valid selected object)</source>
+        <target>新建轨道
+（基于天体或合法的所选对象）</target></segment><segment id="29"><source>Create new orbit at the ship's current location</source>
+        <target>基于飞船当前位置新建轨道</target></segment><segment id="33"><source>Create new orbit at the cursor's current location</source>
+        <target>基于光标当前位置新建轨道</target></segment><segment id="35"><source>Del</source>
+        <target>删除</target></segment><segment id="37"><source>Delete orbit</source>
+        <target>删除轨道</target></segment><segment id="39"><source>Clear All</source>
+        <target>全部移除</target></segment><segment id="41"><source>Clear all orbits</source>
+        <target>删除所有轨道</target></segment><segment id="43"><source>Reset</source>
+        <target>重置</target></segment><segment id="45"><source>Reset to default circular orbit</source>
+        <target>重置为默认圆轨道</target></segment><segment id="49"><source>Lock/Unlock the orbit's elements</source>
+        <target>锁定 / 解锁轨道根数</target></segment><segment id="51"><source>Unsynced</source>
+        <target>非同步</target></segment><segment id="53"><source>Synced: object is moving point along trajectory
+Unsynced: object is underlying trajectory curve</source>
+        <target>同步：对象为轨迹上的一个动点
+非同步：对象为轨迹本身</target></segment><segment id="55"><source>sma</source>
+        <target>半长轴</target></segment><segment id="61"><source>◉⨺ adjust the orbit's semi major axis, ◉◭ reset to default
+ ◎⨺ change increment value</source>
+        <target>◉⨺ 调整轨道半长轴，◉◭ 重置为默认值
+ ◎⨺ 设定调节步长</target></segment><segment id="63"><source>ecc</source>
+        <target>离心率</target></segment><segment id="69"><source>◉⨺ adjust the orbit's eccenctricity, ◉◭ reset to default
+ ◎⨺ change increment value</source>
+        <target>◉⨺ 调整轨道离心率，◉◭ 重置为默认值
+ ◎⨺ 设定调节步长</target></segment><segment id="71"><source>inc</source>
+        <target>倾角</target></segment><segment id="77"><source>◉⨺ adjust the orbit's inclination, ◉◭ reset to default
+ ◎⨺ change increment value</source>
+        <target>◉⨺ 调整轨道倾角，◉◭ 重置为默认值
+ ◎⨺ 设定调节步长</target></segment><segment id="79"><source>lan</source>
+        <target>升交点经度</target></segment><segment id="85"><source>◉⨺ adjust the longitude of the ascending node, ◉◭ reset to default
+ ◎⨺ change increment value</source>
+        <target>◉⨺ 调整升交点经度，◉◭ 重置为默认值
+ ◎⨺ 设定调节步长</target></segment><segment id="87"><source>agp</source>
+        <target>近点辐角</target></segment><segment id="93"><source>◉⨺ adjust the argument of the periapsis, ◉◭ reset to default
+ ◎⨺ change increment value</source>
+        <target>◉⨺ 调整近点辐角，◉◭ 重置为默认值
+ ◎⨺ 设定调节步长</target></segment><segment id="95"><source>tra</source>
+        <target>真近点角</target></segment><segment id="101"><source>◉⨺ adjust the true anomaly at t = epoch, ◉◭ reset to default
+ ◎⨺ change increment value</source>
+        <target>◉⨺ 调整历元时刻的真近点角，◉◭ 重置为默认值
+ ◎⨺ 设定调节步长</target></segment><segment id="105"><source>Show/Hide the controls to use the orbit as a plan departure</source>
+        <target>显示 / 隐藏『以轨道为起点新建计划』面板</target></segment><segment id="109"><source>Lock/Unlock the departure's initial position and time controls</source>
+        <target>锁定 / 解锁飞行计划起始位置、时间编辑</target></segment><segment id="111"><source>∆🕐 time</source>
+        <target>∆🕐 时间</target></segment><segment id="117"><source>Center: ⨺ to change time delay, Ring: ⨺ to change increment value
+Click: reset to default (1h)</source>
+        <target>内圈：⨺ 调整延迟时间，外圈：⨺ 设定调节步长
+单击：重置为默认值（1 h）</target></segment><segment id="121"><source>Plan start time = current time + delay</source>
+        <target>计划起始时间 = 当前时间 + 延迟</target></segment><segment id="125"><source>Plan start time = map time</source>
+        <target>计划起始时间 = 地图时间</target></segment><segment id="127"><source>⨺ = set initial relative [r], ◭ = toggle 100 m increments</source>
+        <target>⨺ = 设定初始相对【r】，◭ = 切换调节步长为 100 m</target></segment><segment id="129"><source>⨺ = set initial relative [α], ◭ = toggle 10° increments</source>
+        <target>⨺ = 设定初始相对【α】，◭ = 切换调节步长为 10°</target></segment><segment id="131"><source>⨺ = set initial relative [z], ◭ = toggle 100 m increments</source>
+        <target>⨺ = 设定初始相对【z】，◭ = 切换调节步长为 100 m</target></segment><segment id="133"><source>→ APP rαz</source>
+        <target>→ 进近 rαz</target></segment><segment id="135"><source>Transfer to the APP rαz target</source>
+        <target>设为进近飞控的 rαz 目标</target></segment><segment id="139"><source>Start new flight plan from the selected parking orbit and time
+(without a departure sequence)</source>
+        <target>从所选停泊轨道和所选时间新建飞行计划
+（不含离港程序）</target></segment><segment id="143"><source>Start new flight plan from the selected parking orbit and time,
+and insert a precision departure sequence as specified</source>
+        <target>从所选停泊轨道和所选时间新建飞行计划，
+并按下列参数插入一精密离港程序</target></segment><segment id="145"><source>LH2</source>
+        <target>液氢</target></segment><segment id="147"><source>Payload</source>
+        <target>载荷</target></segment><segment id="149"><source>Thrust</source>
+        <target>推力</target></segment><segment id="153"><source>Course</source>
+        <target>航向</target></segment><segment id="155"><source>Slope</source>
+        <target>坡度</target></segment><segment id="157"><source>Circularize</source>
+        <target>圆化轨道</target></segment></unit><unit id="48F1534DAD7D4E9F" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 48F1534DAD7D4E9F</source></segment><segment id="0"><source>Unsynced</source><target>Unsynced</target></segment></unit><unit id="5DA22FE4F7AC1D40" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 5DA22FE4F7AC1D40</source></segment><segment id="0"><source>Synced</source><target>Synced</target></segment></unit><unit id="33D8C9D956CA9C21" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 33D8C9D956CA9C21</source></segment><segment id="0"><source>⥀ Parking orbits</source><target>⥀ Parking orbits</target></segment></unit><unit id="59F9C503B45C2BFE" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 59F9C503B45C2BFE</source></segment><segment id="4"><source>Unsynced</source>
+        <target>非同步</target></segment><segment id="5"><source>Synced</source>
+        <target>同步</target></segment><segment id="9"><source>[Precision Departure 🔒]</source>
+        <target>【精密离港 🔒】</target></segment></unit><unit id="72EBA4DE113EC7A2" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 72EBA4DE113EC7A2</source></segment><segment id="0"><source>⥀ Parking orbits</source><target>⥀ Parking orbits</target></segment><segment id="2"><source>⥀ Parking orbits (</source><target>⥀ Parking orbits (</target></segment><segment id="4"><source>Synced</source>
+        <target>同步</target></segment><segment id="5"><source>Unsynced</source>
+        <target>非同步</target></segment><segment id="6"><source>PLAN ⥀⍈</source>
+        <target>计划 ⥀⍈</target></segment><segment id="7"><source>CURRENT BODY</source>
+        <target>当前天体</target></segment><segment id="10"><source>Loc</source>
+        <target>位于</target></segment><segment id="11"><source>Period</source>
+        <target>周期</target></segment><segment id="16"><source>Pe alt</source>
+        <target>近点高</target></segment><segment id="18"><source>Ap alt</source>
+        <target>远点高</target></segment><segment id="22"><source>Pe vel</source>
+        <target>近点速</target></segment><segment id="26"><source>Ap vel</source>
+        <target>远点速</target></segment></unit><unit id="8E3F5CB8B519BF12" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 8E3F5CB8B519BF12</source></segment><segment id="0"><source>Information</source><target>Information</target></segment><segment id="2"><source>Warning</source><target>Warning</target></segment><segment id="3"><source>Error</source>
+        <target>错误</target></segment><segment id="4"><source>Electrical</source>
+        <target>电气</target></segment><segment id="5"><source>Cryogenic</source><target>Cryogenic</target></segment><segment id="12"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="FC36E6C1318C8C1D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FC36E6C1318C8C1D</source></segment><segment id="0"><source>⥀ Parking orbits (88)</source><target>⥀ Parking orbits (88)</target></segment></unit><unit id="2484B86589840512" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 2484B86589840512</source></segment><segment id="0"><source>§[Precision Departure 🔒]</source><target>§[Precision Departure 🔒]</target></segment><segment id="2"><source>Plan GTC</source>
+        <target>计划起始 GTC</target></segment><segment id="6"><source>Departure parameters ⚓↗</source>
+        <target>离港参数 ⚓↗</target></segment><segment id="8"><source>Initial relative position</source>
+        <target>起始相对位置</target></segment></unit><unit id="857837A60DF5B71D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 857837A60DF5B71D</source></segment><segment id="0"><source>± 1 min</source><target>± 1 min</target></segment><segment id="1"><source>± 10 min</source><target>± 10 min</target></segment><segment id="5"><source>undef</source>
+        <target>未定义</target></segment></unit></file></xliff>

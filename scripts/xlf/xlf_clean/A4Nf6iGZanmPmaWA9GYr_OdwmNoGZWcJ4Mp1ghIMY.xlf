@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="A4Nf6iGZanmPmaWA9GYr_OdwmNoGZWcJ4Mp1ghIMY"><unit id="2994BAFFD8EDBB8C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 2994BAFFD8EDBB8C</source></segment><segment id="1"><source>CONTROL UNIT</source>
+        <target>控制组件</target></segment><segment id="2"><source>CONTROL UNIT</source>
+        <target>控制组件</target></segment><segment id="4"><source>POWER OUTPUT 20kV</source>
+        <target>20kV 电源输出</target></segment><segment id="5"><source>POWER OUTPUT 20kV</source>
+        <target>20kV 电源输出</target></segment><segment id="6"><source>POWER OUTPUT 20kV</source>
+        <target>20kV 电源输出</target></segment><segment id="8"><source>POWER OUTPUT 20kV</source>
+        <target>20kV 电源输出</target></segment><segment id="9"><source>POWER OUTPUT 20kV</source>
+        <target>20kV 电源输出</target></segment><segment id="11"><source>POWER OUTPUT 400V</source>
+        <target>400V 电源输出</target></segment><segment id="12"><source>POWER OUTPUT 400V</source>
+        <target>400V 电源输出</target></segment><segment id="13"><source>POWER OUTPUT 400V</source>
+        <target>400V 电源输出</target></segment><segment id="15"><source>POWER OUTPUT 400V</source>
+        <target>400V 电源输出</target></segment><segment id="16"><source>POWER OUTPUT 400V</source>
+        <target>400V 电源输出</target></segment><segment id="18"><source>POWER OUTPUT</source>
+        <target>电源输出</target></segment><segment id="19"><source>POWER OUTPUT</source>
+        <target>电源输出</target></segment><segment id="20"><source>POWER OUTPUT</source>
+        <target>电源输出</target></segment><segment id="26"><source>BATTERY</source>
+        <target>电池</target></segment><segment id="27"><source>BATTERY</source>
+        <target>电池</target></segment><segment id="28"><source>BATTERY</source>
+        <target>电池</target></segment><segment id="30"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment><segment id="31"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment><segment id="32"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment><segment id="34"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment><segment id="35"><source>CRYOGENIC CIRCUIT</source>
+        <target>低温回路</target></segment></unit></file></xliff>

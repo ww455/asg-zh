@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="nWWPetUynC2hMKtYEPfI_nxZxFrUylefOkEuANiZa"><unit id="4CB3D80C1C668963" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 4CB3D80C1C668963</source></segment><segment id="0"><source>Electrical</source><target>Electrical</target></segment><segment id="1"><source>Information</source><target>Information</target></segment><segment id="2"><source>Cryogenic</source><target>Cryogenic</target></segment><segment id="3"><source>Helium</source><target>Helium</target></segment><segment id="4"><source>Deuterium</source><target>Deuterium</target></segment><segment id="5"><source>Thermal</source>
+        <target>热控制</target></segment><segment id="8"><source>Confinement</source><target>Confinement</target></segment><segment id="9"><source>Warning</source><target>Warning</target></segment><segment id="10"><source>Error</source>
+        <target>错误</target></segment><segment id="12"><source>gates(</source><target>gates(</target></segment></unit></file></xliff>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="o5GdPq5miawbjlekigk_YrLr9l5qkvmGRNKVsBG">
+    <unit id="66D27FC99D2B1653" xml:space="preserve">
+      <notes>
+        <note id="methodName">Init</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Init</source>
+      </segment>
+      <segment id="1">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+    </unit>
+    <unit id="80BCEE35B5E6061C" xml:space="preserve">
+      <notes>
+        <note id="methodName">InitOpAgent</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— InitOpAgent</source>
+      </segment>
+      <segment id="3">
+        <source>Duplicate opAgent application: </source>
+        <target>Duplicate opAgent application: </target>
+      </segment>
+    </unit>
+    <unit id="DF649C552E4A8FFB" xml:space="preserve">
+      <notes>
+        <note id="methodName">RegisterPlayerShip</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— RegisterPlayerShip</source>
+      </segment>
+      <segment id="1">
+        <source>Duplicate UID (playerShip)</source>
+        <target>重复 UID（玩家飞船）</target>
+      </segment>
+    </unit>
+    <unit id="FCFB875AADFA9F57" xml:space="preserve">
+      <notes>
+        <note id="methodName">Save</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Save</source>
+      </segment>
+      <segment id="6">
+        <source>Save</source>
+        <target>保存</target>
+      </segment>
+      <segment id="9">
+        <source>pgt.</source>
+        <target>pgt.</target>
+      </segment>
+    </unit>
+    <unit id="5C497C60CCBF73BB" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="7">
+        <source>pgt.</source>
+        <target>pgt.</target>
+      </segment>
+    </unit>
+    <unit id="F19573CF74CC63FD" xml:space="preserve">
+      <notes>
+        <note id="methodName">UpdateAsync_CW</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— UpdateAsync_CW</source>
+      </segment>
+      <segment id="0">
+        <source>OPS Player Galactic Trace Update</source>
+        <target>OPS Player Galactic Trace 更新</target>
+      </segment>
+    </unit>
+    <unit id="802314407116F348" xml:space="preserve">
+      <notes>
+        <note id="methodName">ValidateOpState_CW</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— ValidateOpState_CW</source>
+      </segment>
+      <segment id="2">
+        <source> departing </source>
+        <target> departing </target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

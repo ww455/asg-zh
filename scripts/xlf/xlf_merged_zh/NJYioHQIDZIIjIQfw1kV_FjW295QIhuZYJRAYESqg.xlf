@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="NJYioHQIDZIIjIQfw1kV_FjW295QIhuZYJRAYESqg">
+    <unit id="8DD43D0A7ED1046F" xml:space="preserve">
+      <notes>
+        <note id="methodName">InitRendering</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— InitRendering</source>
+      </segment>
+      <segment id="1">
+        <source>can't get model data: </source>
+        <target>can't get model data: </target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

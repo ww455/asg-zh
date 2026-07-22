@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="N9qQUPgDecjYQaEXpRWF_NrpQlDgDNo0LXZ4WJ6Ib">
+    <unit id="4695F42451C889AE" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 4695F42451C889AE</source>
+      </segment>
+      <segment id="1">
+        <source> FAULT</source>
+        <target>故障</target>
+      </segment>
+      <segment id="2">
+        <source>: fault.</source>
+        <target>：故障。</target>
+      </segment>
+      <segment id="3">
+        <source>⚠ Device Fault</source>
+        <target>⚠ 设备失效</target>
+      </segment>
+      <segment id="5">
+        <source> T° LOW</source>
+        <target> T° LOW</target>
+      </segment>
+      <segment id="6">
+        <source>: temperature low.</source>
+        <target>: 温度 low.</target>
+      </segment>
+      <segment id="8">
+        <source> T° HIGH</source>
+        <target> T° HIGH</target>
+      </segment>
+      <segment id="9">
+        <source>: temperature high.</source>
+        <target>: 温度 high.</target>
+      </segment>
+      <segment id="11">
+        <source> PRESSURE HIGH</source>
+        <target>压力 HIGH</target>
+      </segment>
+      <segment id="12">
+        <source>: pressure high.</source>
+        <target>: 压力 high.</target>
+      </segment>
+      <segment id="14">
+        <source> CONTENTS LOW</source>
+        <target> CONTENTS LOW</target>
+      </segment>
+      <segment id="15">
+        <source>: contents low.</source>
+        <target>：内容物不足。</target>
+      </segment>
+    </unit>
+    <unit id="8FC825C6C38962BB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 8FC825C6C38962BB</source>
+      </segment>
+      <segment id="0">
+        <source>⚠ BUS</source>
+        <target>⚠ 总线</target>
+      </segment>
+      <segment id="2">
+        <source>CONNECTION LOST</source>
+        <target>连接丢失</target>
+      </segment>
+      <segment id="3">
+        <source>CONTENTS LEAK</source>
+        <target>内容物泄漏</target>
+      </segment>
+      <segment id="4">
+        <source>THERMAL CONTROL</source>
+        <target>热控制</target>
+      </segment>
+      <segment id="5">
+        <source>THERMAL INSULATION</source>
+        <target>绝热</target>
+      </segment>
+      <segment id="6">
+        <source>● ON</source>
+        <target>● 开</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

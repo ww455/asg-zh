@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="qyWFBQxxzEa4kCkFpVMA_Es9cr2xxSxgIdUplsQda"><unit id="1B9FFA2EA38F3B78" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 1B9FFA2EA38F3B78</source></segment><segment id="0"><source>No queries</source><target>No queries</target></segment></unit><unit id="29014307B265D51E" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 29014307B265D51E</source></segment><segment id="2"><source>No match</source>
+        <target>无匹配</target></segment><segment id="3"><source>Error</source>
+        <target>错误</target></segment></unit><unit id="E6A231DBD466DB47" xml:space="preserve"><notes><note id="methodName">RunQuery</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— RunQuery</source></segment><segment id="2"><source>Running</source>
+        <target>运行中</target></segment></unit><unit id="703236F63488A226" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 703236F63488A226</source></segment><segment id="0"><source> results</source><target> results</target></segment></unit><unit id="A354CFBB921BFA86" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A354CFBB921BFA86</source></segment><segment id="6"><source>[⏩]+◭◭: run query</source>
+        <target>[⏩]+◭◭: 运行查询</target></segment><segment id="8"><source>[Object name]+◭: 🔎🌀, +◭◭: 🔎💫</source>
+        <target>[对象名]+◭: 🔎🌀, +◭◭: 🔎💫</target></segment><segment id="13"><source>Highlight the systems with matches on the galaxy map</source>
+        <target>在银河地图上高亮匹配的星系</target></segment></unit><unit id="A046D94384D18721" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A046D94384D18721</source></segment><segment id="0"><source>Results</source><target>Results</target></segment></unit><unit id="2912F91B0AB6C94A" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 2912F91B0AB6C94A</source></segment><segment id="0"><source>Information</source><target>Information</target></segment><segment id="2"><source>Warning</source><target>Warning</target></segment><segment id="3"><source>Error</source>
+        <target>错误</target></segment><segment id="4"><source>Electrical</source>
+        <target>电气</target></segment><segment id="5"><source>Cryogenic</source><target>Cryogenic</target></segment><segment id="8"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="0AF5885EC5E99E13" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 0AF5885EC5E99E13</source></segment><segment id="2"><source>§§889999 Running§§</source><target>§§889999 Running§§</target></segment><segment id="4"><source>§§§§§§§§§§This is a query name§§§§§§§§§§</source><target>§§§§§§§§§§This is a query name§§§§§§§§§§</target></segment></unit></file></xliff>

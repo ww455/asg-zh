@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="LP99t33CX3g4g4BGoE0H_HCc39U3CsopVw0OjLLql">
+    <unit id="4D352355C9A375BA" xml:space="preserve">
+      <notes>
+        <note id="methodName">Initialize</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Initialize</source>
+      </segment>
+      <segment id="32">
+        <source>Asteroids</source>
+        <target>小行星</target>
+      </segment>
+      <segment id="68">
+        <source>Volcanism</source>
+        <target>火山活动</target>
+      </segment>
+      <segment id="71">
+        <source>Rings</source>
+        <target>环</target>
+      </segment>
+      <segment id="76">
+        <source>Auroras</source>
+        <target>极光</target>
+      </segment>
+      <segment id="85">
+        <source>Lightning</source>
+        <target>闪电</target>
+      </segment>
+      <segment id="86">
+        <source>Temperature</source>
+        <target>温度</target>
+      </segment>
+      <segment id="95">
+        <source>Temperature</source>
+        <target>温度</target>
+      </segment>
+      <segment id="99">
+        <source>Jump</source>
+        <target>Jump</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

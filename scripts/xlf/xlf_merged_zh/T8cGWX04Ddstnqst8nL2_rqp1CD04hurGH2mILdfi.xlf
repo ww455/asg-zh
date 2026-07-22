@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="T8cGWX04Ddstnqst8nL2_rqp1CD04hurGH2mILdfi">
+    <unit id="6CAF8A99D2053CC5" xml:space="preserve">
+      <notes>
+        <note id="methodName">Execute</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Execute</source>
+      </segment>
+      <segment id="3">
+        <source>Execute</source>
+        <target>Execute</target>
+      </segment>
+      <segment id="8">
+        <source>Execute</source>
+        <target>Execute</target>
+      </segment>
+    </unit>
+    <unit id="082ACFBD6D9BD276" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 082ACFBD6D9BD276</source>
+      </segment>
+      <segment id="0">
+        <source>Mul</source>
+        <target>Mul</target>
+      </segment>
+    </unit>
+    <unit id="082ACFBD6D9BD276_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 082ACFBD6D9BD276</source>
+      </segment>
+      <segment id="0">
+        <source>Mul</source>
+        <target>Mul</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

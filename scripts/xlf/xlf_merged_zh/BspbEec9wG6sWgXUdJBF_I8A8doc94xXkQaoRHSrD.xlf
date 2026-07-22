@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="BspbEec9wG6sWgXUdJBF_I8A8doc94xXkQaoRHSrD">
+    <unit id="00655BB7CACDFF13" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 00655BB7CACDFF13</source>
+      </segment>
+      <segment id="0">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="2">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="4">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="6">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="8">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="10">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="12">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="14">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="16">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="18">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="20">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="22">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="24">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="26">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="28">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="30">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="31">
+        <source>VSync</source>
+        <target>垂直同步</target>
+      </segment>
+      <segment id="32">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="34">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="36">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="38">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="40">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="42">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="44">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="45">
+        <source>D2DOverlay</source>
+        <target>D2D 覆盖层</target>
+      </segment>
+      <segment id="46">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="48">
+        <source>Segoe UI Symbol</source>
+        <target>Segoe UI Symbol</target>
+      </segment>
+      <segment id="49">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="51">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="53">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="55">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="57">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="59">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="61">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="63">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="64">
+        <source>Luminosity</source>
+        <target>光度</target>
+      </segment>
+      <segment id="65">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="67">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="69">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+      <segment id="71">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+      <segment id="73">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+      <segment id="75">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+      <segment id="77">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+      <segment id="79">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+      <segment id="81">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+      <segment id="83">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+      <segment id="85">
+        <source>Audio</source>
+        <target>音频</target>
+      </segment>
+    </unit>
+    <unit id="78DB5A2E98F31F11" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 78DB5A2E98F31F11</source>
+      </segment>
+      <segment id="0">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="2">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="4">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+      <segment id="6">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+    </unit>
+    <unit id="569E7038264D0122" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 569E7038264D0122</source>
+      </segment>
+      <segment id="0">
+        <source>Server GC</source>
+        <target>服务器 GC</target>
+      </segment>
+      <segment id="1">
+        <source>WorkStation GC</source>
+        <target>工作站 GC</target>
+      </segment>
+    </unit>
+    <unit id="704F0AA9A4D2C6F8" xml:space="preserve">
+      <notes>
+        <note id="methodName">Run</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Run</source>
+      </segment>
+      <segment id="2">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="4">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+      <segment id="6">
+        <source>Graphics</source>
+        <target>图形</target>
+      </segment>
+    </unit>
+    <unit id="9CA2470FDD33EA42" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 9CA2470FDD33EA42</source>
+      </segment>
+      <segment id="0">
+        <source>autosave_</source>
+        <target>autosave_</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

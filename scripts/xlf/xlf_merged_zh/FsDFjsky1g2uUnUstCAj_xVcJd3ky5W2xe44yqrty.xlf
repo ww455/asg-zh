@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="FsDFjsky1g2uUnUstCAj_xVcJd3ky5W2xe44yqrty">
+    <unit id="9784FEB65EC50C11" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 9784FEB65EC50C11</source>
+      </segment>
+      <segment id="0">
+        <source>PlanetStrategy.GetStrategy: Unknown strategyID = </source>
+        <target>PlanetStrategy.GetStrategy：未知策略ID =</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

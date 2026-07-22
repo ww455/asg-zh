@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="nT9re3xh7dFmLmtC03XQ_oHDWbvxhDdBhygcKiVh9"><unit id="1793966A2EA010D2" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 1793966A2EA010D2</source></segment><segment id="7"><source>Can't acquire the shared transparent sphere template</source><target>Can't acquire the shared transparent sphere template</target></segment></unit><unit id="F5A20AF776196CBA" xml:space="preserve"><notes><note id="methodName">UpdateTargetingData</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— UpdateTargetingData</source></segment><segment id="3"><source>Couldn't acquire IStateVectors for </source><target>Couldn't acquire IStateVectors for </target></segment></unit></file></xliff>

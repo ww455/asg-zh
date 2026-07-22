@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="Rj91rcsgD45YhKLd64Ru_vAxRRUsghkAYVI5R6CwD"><unit id="5D47C286ADF3A46D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 5D47C286ADF3A46D</source></segment><segment id="17"><source>Attitude</source><target>Attitude</target></segment><segment id="20"><source>Attitude</source><target>Attitude</target></segment><segment id="23"><source>Attitude</source><target>Attitude</target></segment><segment id="26"><source>Attitude</source><target>Attitude</target></segment><segment id="29"><source>Attitude</source><target>Attitude</target></segment><segment id="32"><source>Attitude</source><target>Attitude</target></segment><segment id="35"><source>Attitude</source><target>Attitude</target></segment><segment id="38"><source>Attitude</source><target>Attitude</target></segment><segment id="41"><source>Attitude</source><target>Attitude</target></segment><segment id="44"><source>Attitude</source><target>Attitude</target></segment></unit><unit id="EB06BADA309A5397" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— EB06BADA309A5397</source></segment><segment id="1"><source>NO THRUST</source>
+        <target>无推力</target></segment><segment id="2"><source>DOCKED</source>
+        <target>停靠</target></segment><segment id="3"><source>DOCKED APP</source>
+        <target>停靠 进近</target></segment><segment id="4"><source>DOCKED HOLD</source>
+        <target>停靠 保持</target></segment><segment id="5"><source>⚠ NO THRUST</source>
+        <target>⚠ 无推力</target></segment><segment id="6"><source>⚠ NAV ERR LVL</source>
+        <target>⚠ 导航误差</target></segment></unit></file></xliff>

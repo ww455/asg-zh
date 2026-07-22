@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="F4KRR30PIJk1UGkSGWpM_eywR1N0P0cH5WRFnhlgP"><unit id="4ECB5B563FEC08B0" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 4ECB5B563FEC08B0</source></segment><segment id="3"><source>Gameplay</source>
+        <target>游戏</target></segment><segment id="4"><source>ShipName</source><target>ShipName</target></segment><segment id="5"><source>Gameplay</source>
+        <target>游戏</target></segment></unit><unit id="C87CFB947C282199" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— C87CFB947C282199</source></segment><segment id="0"><source>Lvl 1 - Surveillance</source><target>Lvl 1 - Surveillance</target></segment><segment id="1"><source>Authorization to monitor the orbital traffic:</source>
+        <target>有权以下列方式监控轨道交通：</target></segment><segment id="2"><source>• Trajectory acquisition</source>
+        <target>• 采集航天器轨迹数据</target></segment><segment id="3"><source>• Vessel identification</source>
+        <target>• 识别航天器</target></segment><segment id="4"><source>• Remote ship log &amp;amp; manifest request</source>
+        <target>• 要求航天器提供航行日志与舱单</target></segment><segment id="5"><source>• Reporting of witnessed infractions</source>
+        <target>• 举报观测到的违规行为</target></segment><segment id="6"><source>🡅 Guard Lvl 1</source>
+        <target>🡅 天警职权 1 级认证</target></segment><segment id="7"><source>Lvl 2 - Investigation</source>
+        <target>2 级 - 调查</target></segment><segment id="8"><source>Ability to investigate the orbital traffic:</source>
+        <target>拥有下列轨道交通调查权限：</target></segment><segment id="9"><source>• Lvl 1 prerogatives</source>
+        <target>• 所有 1 级天警职权</target></segment><segment id="10"><source>• Demand for flight path alterations</source>
+        <target>• 要求航天器改变飞行计划</target></segment><segment id="11"><source>• Demand for power plant and ship systems settings</source>
+        <target>• 要求航天器改变动力装置与飞船系统工况</target></segment><segment id="12"><source>• Interception and search</source>
+        <target>• 拦截与搜查航天器</target></segment><segment id="13"><source>• Arrest</source>
+        <target>• 逮捕嫌犯</target></segment><segment id="14"><source>🡅 Guard Lvl 2</source>
+        <target>🡅 天警职权 2 级认证</target></segment><segment id="19"><source>Lvl 3 - Legal Agency</source>
+        <target>3 级 - 完全执法权</target></segment><segment id="20"><source>Ability to lead criminal investigations:</source>
+        <target>拥有下列刑事调查权限：</target></segment><segment id="21"><source>• Lvl 1 &amp;amp; 2 prerogatives</source>
+        <target>• 所有 1 级、2 级天警职权</target></segment><segment id="22"><source>• Coordination with other Alliance vessels and ground teams</source>
+        <target>• 与联盟航天器和地面部队开展联合行动</target></segment><segment id="23"><source>🡅 Guard Lvl 3</source>
+        <target>🡅 天警职权 3 级认证</target></segment><segment id="28"><source>Lvl 1 - Self Defense</source>
+        <target>1 级 - 自卫</target></segment><segment id="29"><source>Unless specifically authorized or under attack:</source>
+        <target>除非特别授权或受到攻击：</target></segment><segment id="30"><source>• Damaging electronic warfare is prohibited</source>
+        <target>• 禁止使用破坏性电子战手段</target></segment><segment id="31"><source>• Armed force is prohibited</source>
+        <target>• 禁止使用武力</target></segment><segment id="32"><source>🡅 RoE Lvl 1</source>
+        <target>🡅 交战规则 1 级认证</target></segment><segment id="33"><source>Lvl 2 - Non-lethal Force</source>
+        <target>2 级 - 非致命武力</target></segment><segment id="34"><source>As required by operations:</source>
+        <target>根据行动要求：</target></segment><segment id="35"><source>• Electronic Warfare is fully authorized</source>
+        <target>• 允许使用所有电子战手段</target></segment><segment id="36"><source>• Non-lethal force is authorized</source>
+        <target>• 允许使用非致命武力</target></segment><segment id="37"><source>• Lethal force is prohibited unless specifically authorized or under attack</source>
+        <target>• 除非特别授权或受到攻击，禁止使用致命武力</target></segment><segment id="38"><source>🡅 RoE Lvl 2</source>
+        <target>🡅 交战规则 2 级认证</target></segment><segment id="42"><source>Lvl 3 - Armed Enforcement</source>
+        <target>3 级 - 武装执法</target></segment><segment id="43"><source>As required by operations:</source>
+        <target>根据行动要求：</target></segment><segment id="44"><source>• Electronic Warfare is fully authorized</source>
+        <target>• 允许使用所有电子战手段</target></segment><segment id="45"><source>• Armed Force is fully authorized</source>
+        <target>• 允许使用所有武器</target></segment><segment id="46"><source>🡅 RoE Lvl 3</source>
+        <target>🡅 交战规则 3 级认证</target></segment><segment id="50"><source>Lvl 1 - Alliance Assets</source>
+        <target>1 级 - 联盟资产</target></segment><segment id="51"><source>Enables operations involving Alliance assets (personnel, data, equipment...).</source>
+        <target>允许执行涉及联盟资产（人员、数据、装备等）的行动。</target></segment><segment id="52"><source>🡅 Security Lvl 1</source>
+        <target>🡅 安保 1 级认证</target></segment><segment id="53"><source>Lvl 2 - Sensitive Assets</source>
+        <target>2 级 - 敏感资产</target></segment><segment id="54"><source>Enables operations involving Alliance sensitive assets (VIP, confidential data &amp;amp; equipment...).</source>
+        <target>允许执行涉及联盟敏感资产（要员、涉密数据、涉密装备等）的行动。</target></segment><segment id="55"><source>🡅 Security Lvl 2</source>
+        <target>🡅 安保 2 级认证</target></segment><segment id="60"><source>Lvl 3 - Highly Sensitive Assets</source>
+        <target>3 级 - 高度敏感资产</target></segment><segment id="61"><source>Enables operations of maximum security &amp;amp; confidentiality.</source>
+        <target>允许执行最高安全与保密级别的行动。</target></segment><segment id="62"><source>🡅 Security Lvl 3</source>
+        <target>🡅 安保 3 级认证</target></segment><segment id="67"><source>Lvl 1 - Transit</source>
+        <target>1 级 - 过境</target></segment><segment id="68"><source>Enables the transit through non-Alliance orbspace. Suspends all Guard prerogatives.</source>
+        <target>允许在暂停所有天警职权的前提下，通过非联盟所属轨道空域。</target></segment><segment id="69"><source>🡅 Foreign Ops Lvl 1</source>
+        <target>🡅 境外行动 1 级认证</target></segment><segment id="70"><source>Lvl 2 - Alliance Ops</source>
+        <target>2 级 - 联盟行动</target></segment><segment id="71"><source>Enables official Alliance operations in foreign orbspace (deliveries, diplomatic trips...).</source>
+        <target>允许在外国轨道空域内执行联盟官方行动（物资派送、外交旅行等）。</target></segment><segment id="72"><source>🡅 Foreign Ops Lvl 2</source>
+        <target>🡅 境外行动 2 级认证</target></segment><segment id="77"><source>Lvl 3 - Special Ops</source>
+        <target>3 级 - 特别行动</target></segment><segment id="78"><source>Enables all types of operations in foreign orbspace.</source>
+        <target>允许在外国轨道空域内执行所有行动。</target></segment><segment id="79"><source>🡅 Foreign Ops Lvl 3</source>
+        <target>🡅 境外行动 3 级认证</target></segment><segment id="85"><source>Sensors</source>
+        <target>传感器</target></segment><segment id="86"><source>Validates the operation of the ship's sensors.</source>
+        <target>取得本舰传感器操作资质认证。</target></segment><segment id="87"><source>🡅 Sensors Training</source>
+        <target>🡅 传感器训练</target></segment><segment id="89"><source>Sensors Training</source>
+        <target>传感器训练</target></segment><segment id="90"><source>Main Laser Ops</source>
+        <target>主激光器操作</target></segment><segment id="91"><source>Validates the operation of the ship's main laser.</source>
+        <target>取得本舰主激光器操作资质认证。</target></segment><segment id="92"><source>🡅 MLOps Training</source>
+        <target>🡅 主激光器训练</target></segment><segment id="94"><source>MLOps Training</source>
+        <target>主激光器训练</target></segment><segment id="95"><source>Electronic Warfare</source>
+        <target>电子战</target></segment><segment id="96"><source>Validates the operation of the ship's electronic warfare systems.</source>
+        <target>取得本舰电子战系统操作资质认证。</target></segment><segment id="97"><source>🡅 EW Training</source>
+        <target>🡅 电子战训练</target></segment><segment id="99"><source>EW Training</source>
+        <target>电子战训练</target></segment><segment id="100"><source>Unmanned Orbital Vehicle Ops</source>
+        <target>无人机操作</target></segment><segment id="101"><source>Validates the deploymenent and use of Unmanned Orbital Vehicles.</source>
+        <target>取得无人机操作资质认证。</target></segment><segment id="102"><source>🡅 UOVOps Training</source>
+        <target>🡅 无人机训练</target></segment><segment id="104"><source>UOVOps Training</source>
+        <target>无人机训练</target></segment><segment id="105"><source>Orbital Delivery</source>
+        <target>载荷部署</target></segment><segment id="106"><source>Enables operations requiring the delivery of objects on specific orbits.</source>
+        <target>允许执行涉及在指定轨道部署载荷的行动。</target></segment><segment id="107"><source>🡅 Orbital Delivery Training</source>
+        <target>🡅 载荷部署训练</target></segment><segment id="110"><source>Orbital Delivery Training</source>
+        <target>载荷部署训练</target></segment><segment id="111"><source>Precision Deorbiting</source>
+        <target>精密离轨</target></segment><segment id="112"><source>Enables operations requiring the delivery of objects aimed at specific ground locations.</source>
+        <target>允许执行涉及将载荷投送至指定地面位置的行动。</target></segment><segment id="113"><source>🡅 Precision Deoribiting Training</source>
+        <target>🡅 精密离轨训练</target></segment><segment id="116"><source>Precision Deorbiting Training</source>
+        <target>精密离轨训练</target></segment><segment id="117"><source>Ship-to-Ship Ops</source>
+        <target>舰对舰行动</target></segment><segment id="118"><source>Enables ship-to-ship operations.</source>
+        <target>允许执行舰对舰行动。</target></segment><segment id="119"><source>🡅 Ship-to-ship Training</source>
+        <target>🡅 舰对舰训练</target></segment><segment id="121"><source>Ship-to-ship Training</source>
+        <target>舰对舰训练</target></segment><segment id="122"><source>Extended Range</source>
+        <target>深空行动</target></segment><segment id="123"><source>Enables operations in systems with no refueling option.</source>
+        <target>允许在没有加注服务的星系执行行动。</target></segment><segment id="124"><source>🡅 Extended Range Training</source>
+        <target>🡅 深空行动训练</target></segment><segment id="126"><source>Extended Range Training</source>
+        <target>深空行动训练</target></segment><segment id="127"><source>Tactical Maneuvering</source>
+        <target>战术机动</target></segment><segment id="128"><source>Enables operations involving possible military engagements.</source>
+        <target>允许执行可能涉及交战的行动。</target></segment><segment id="129"><source>🡅 Tactical Maneuvering Training</source>
+        <target>🡅 战术机动训练</target></segment><segment id="133"><source>Tactical Maneuvering Training</source>
+        <target>战术机动训练</target></segment><segment id="134"><source>CSN Block 0* Blueprints</source>
+        <target>CSN Block 0* 蓝图</target></segment><segment id="135"><source>Enables the use of the CSN B0* blueprints (B0 variants).</source>
+        <target>允许使用 CSN B0*（B0 改型）蓝图。</target></segment><segment id="136"><source>🡅 CSN Block 0* Blueprints</source>
+        <target>🡅 CSN Block 0* 蓝图</target></segment><segment id="139"><source>CSN Block 1 Blueprints</source>
+        <target>CSN Block 1 蓝图</target></segment><segment id="140"><source>Enables the use of the CSN B1 blueprints (including variants).</source>
+        <target>允许使用 CSN B1（含改型）蓝图。</target></segment><segment id="141"><source>🡅 CSN Block 1 Blueprints</source>
+        <target>🡅 CSN Block 1 蓝图</target></segment><segment id="145"><source>CSN Block 2 Blueprints</source>
+        <target>CSN Block 2 蓝图</target></segment><segment id="146"><source>Enables the use of the CSN B2 blueprints (including variants).</source>
+        <target>允许使用 CSN B2（含改型）蓝图。</target></segment><segment id="147"><source>🡅 CSN Block 2 Blueprints</source>
+        <target>🡅 CSN Block 2 蓝图</target></segment><segment id="151"><source>3rd Party Blueprints</source>
+        <target>第三方蓝图</target></segment><segment id="152"><source>Enables the use of 3rd party blueprints.</source>
+        <target>允许使用第三方蓝图。</target></segment><segment id="153"><source>🡅 3rd Party Blueprints</source>
+        <target>🡅 第三方蓝图</target></segment></unit><unit id="76F358250A132474" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 76F358250A132474</source></segment><segment id="3"><source>bps</source><target>bps</target></segment></unit><unit id="BD0647AB4BC07A8C" xml:space="preserve"><notes><note id="methodName">TryInstallBlueprint</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryInstallBlueprint</source></segment><segment id="7"><source>uknown partCode </source><target>uknown partCode </target></segment></unit><unit id="F3EAE5DAF8C86C46" xml:space="preserve"><notes><note id="methodName">Save</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Save</source></segment><segment id="2"><source>rkt</source><target>rkt</target></segment><segment id="5"><source>roh</source><target>roh</target></segment><segment id="6"><source>coh</source><target>coh</target></segment><segment id="7"><source>cms</source><target>cms</target></segment><segment id="9"><source>qcms</source><target>qcms</target></segment><segment id="12"><source>crt_</source><target>crt_</target></segment><segment id="13"><source>bps</source><target>bps</target></segment><segment id="15"><source>bpl_</source><target>bpl_</target></segment><segment id="17"><source>msrs</source><target>msrs</target></segment><segment id="18"><source>msrsn_</source><target>msrsn_</target></segment><segment id="20"><source>msrsd_</source><target>msrsd_</target></segment></unit><unit id="56E9EAB1D434B3B4" xml:space="preserve"><notes><note id="methodName">TryLoad</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryLoad</source></segment><segment id="2"><source>rkt</source><target>rkt</target></segment><segment id="5"><source>roh</source><target>roh</target></segment><segment id="6"><source>coh</source><target>coh</target></segment><segment id="7"><source>cms</source><target>cms</target></segment><segment id="9"><source>qcms</source><target>qcms</target></segment><segment id="12"><source>crt_</source><target>crt_</target></segment><segment id="13"><source>bps</source><target>bps</target></segment><segment id="14"><source>bpl_</source><target>bpl_</target></segment><segment id="19"><source>msrs</source><target>msrs</target></segment><segment id="20"><source>msrsn_</source><target>msrsn_</target></segment><segment id="22"><source>msrsd_</source><target>msrsd_</target></segment></unit></file></xliff>

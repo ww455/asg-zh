@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="kOiXXgXtB4O8bvNuG1ZM_GagqrSXtwxlRHlcfp29y">
+    <unit id="A2DEBFD8054D5C21" xml:space="preserve">
+      <notes>
+        <note id="methodName">FrameUpdate</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— FrameUpdate</source>
+      </segment>
+      <segment id="0">
+        <source>Approach Control ⌾</source>
+        <target>进场控制 ⌾</target>
+      </segment>
+      <segment id="1">
+        <source>Approach Control ⌾</source>
+        <target>进场控制 ⌾</target>
+      </segment>
+      <segment id="2">
+        <source>Approach Control ⌾</source>
+        <target>进场控制 ⌾</target>
+      </segment>
+      <segment id="3">
+        <source>Glide ▸(rαz, t)</source>
+        <target>滑行 ▸(rαz, t)</target>
+      </segment>
+      <segment id="4">
+        <source>Approach Control ○</source>
+        <target>进近控制 ○</target>
+      </segment>
+      <segment id="5">
+        <source>Approach Control ○</source>
+        <target>进近控制 ○</target>
+      </segment>
+      <segment id="6">
+        <source>Approach Control ⚠</source>
+        <target>进近控制 ⚠</target>
+      </segment>
+      <segment id="25">
+        <source>ARM</source>
+        <target>预位</target>
+      </segment>
+      <segment id="27">
+        <source>RELEASE</source>
+        <target>解锁</target>
+      </segment>
+      <segment id="28">
+        <source>CLOSE</source>
+        <target>关闭</target>
+      </segment>
+    </unit>
+    <unit id="272DEA0E5C754089" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 272DEA0E5C754089</source>
+      </segment>
+      <segment id="0">
+        <source>Information</source>
+        <target>Information</target>
+      </segment>
+      <segment id="2">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="3">
+        <source>Error</source>
+        <target>错误</target>
+      </segment>
+      <segment id="4">
+        <source>Electrical</source>
+        <target>电气</target>
+      </segment>
+      <segment id="5">
+        <source>Thermal</source>
+        <target>热控制</target>
+      </segment>
+    </unit>
+    <unit id="7ECFEF70E2621ACB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source>
+      </segment>
+      <segment id="0">
+        <source>Shutter</source>
+        <target>Shutter</target>
+      </segment>
+    </unit>
+    <unit id="902438601D45C657" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 902438601D45C657</source>
+      </segment>
+      <segment id="9">
+        <source>PATH</source>
+        <target>路径</target>
+      </segment>
+      <segment id="11">
+        <source>Display the active APP path (panel and 3D view)</source>
+        <target>（在面板与 3D 视图上）显示活动的进近路径</target>
+      </segment>
+      <segment id="13">
+        <source>OTC</source>
+        <target>轨管</target>
+      </segment>
+      <segment id="15">
+        <source>Display the OTC information (panel and 3D view)</source>
+        <target>（在面板与 3D 视图上）显示轨管信息</target>
+      </segment>
+      <segment id="19">
+        <source>Forces the continous display of the (r,α,z) target dot</source>
+        <target>始终显示 (r,α,z) 目标点</target>
+      </segment>
+      <segment id="21">
+        <source>RELEASE</source>
+        <target>解锁</target>
+      </segment>
+      <segment id="24">
+        <source>Ship docking port control</source>
+        <target>飞船对接口控制</target>
+      </segment>
+    </unit>
+    <unit id="3989A61DA2DBF853" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 3989A61DA2DBF853</source>
+      </segment>
+      <segment id="0">
+        <source>§Approach Control ⌾§</source>
+        <target>§进场控制 ⌾§</target>
+      </segment>
+      <segment id="2">
+        <source>§PATH ▸z▸DIP§</source>
+        <target>§路径 ▸z▸停泊点§</target>
+      </segment>
+      <segment id="4">
+        <source>ε Pos</source>
+        <target>位置误差</target>
+      </segment>
+      <segment id="8">
+        <source>ε Vel</source>
+        <target>速度误差</target>
+      </segment>
+      <segment id="12">
+        <source>Display</source>
+        <target>显示</target>
+      </segment>
+      <segment id="14">
+        <source>Docking Port</source>
+        <target>对接口</target>
+      </segment>
+      <segment id="16">
+        <source>§## UNDEFINED§</source>
+        <target>§## 未定义§</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

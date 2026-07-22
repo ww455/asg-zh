@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="XSefirx51bjShRHUKE3H_iIYJyWx551bdmwZOeqDD"><unit id="9A264CDBD73FA1F6" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9A264CDBD73FA1F6</source></segment><segment id="0"><source>Helium</source><target>Helium</target></segment><segment id="1"><source>Electrical</source>
+        <target>电气</target></segment><segment id="2"><source>Cryogenic</source><target>Cryogenic</target></segment><segment id="4"><source>Warning</source><target>Warning</target></segment></unit><unit id="5DDEC7C561911C4D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 5DDEC7C561911C4D</source></segment><segment id="3"><source>Zoom to ship location</source>
+        <target>缩放至飞船位置</target></segment><segment id="7"><source>To galaxy map</source>
+        <target>至银河地图</target></segment><segment id="11"><source>To system root</source>
+        <target>至星系根</target></segment><segment id="15"><source>To parent object</source>
+        <target>至父天体</target></segment><segment id="19"><source>To selected object (= double left click)</source>
+        <target>至所选对象（= 左键双击）</target></segment><segment id="23"><source>Show selected mission route data</source>
+        <target>显示选定的任务航路数据</target></segment><segment id="27"><source>Show information on selected item</source>
+        <target>显示所选对象的信息</target></segment><segment id="31"><source>Celestial Ionizing Radiations display On / Off
+NB: active on the selected object</source>
+        <target>天体电离辐射显示开/ 关
+注：仅显示所选天体</target></segment><segment id="35"><source>Instant Trajectory Propagation
+[↺○] Off, [↺⪧] While thrusting, [↺●] On</source>
+        <target>即时轨迹预报
+【↺○】关闭，【↺⪧】推进时，【↺●】开启</target></segment><segment id="38"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="B08D2D6EE7D1DF33" xml:space="preserve"><notes><note id="methodName">TrySave</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TrySave</source></segment><segment id="0"><source>objectivesButton.</source><target>objectivesButton.</target></segment><segment id="1"><source>infoButton.</source><target>infoButton.</target></segment><segment id="2"><source>celIzrButton.</source><target>celIzrButton.</target></segment></unit><unit id="B08D2D6EE7D1DF33_1" xml:space="preserve"><notes><note id="methodName">TryLoad</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryLoad</source></segment><segment id="0"><source>objectivesButton.</source><target>objectivesButton.</target></segment><segment id="1"><source>infoButton.</source><target>infoButton.</target></segment><segment id="2"><source>celIzrButton.</source><target>celIzrButton.</target></segment></unit></file></xliff>

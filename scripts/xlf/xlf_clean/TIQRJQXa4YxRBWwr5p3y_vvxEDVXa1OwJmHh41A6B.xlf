@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="TIQRJQXa4YxRBWwr5p3y_vvxEDVXa1OwJmHh41A6B"><unit id="F4CF4B052CE30351" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F4CF4B052CE30351</source></segment><segment id="1"><source> min</source><target> min</target></segment></unit><unit id="3BE96ADCF71CEE9C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 3BE96ADCF71CEE9C</source></segment><segment id="0"><source> min</source><target> min</target></segment></unit><unit id="62F604689E2C0ED0" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 62F604689E2C0ED0</source></segment><segment id="0"><source>No loaded plan</source><target>No loaded plan</target></segment><segment id="9"><source>Flight Plan Progress</source>
+        <target>飞行计划进程</target></segment><segment id="10"><source>complete</source>
+        <target>完成</target></segment></unit><unit id="FFF1663D117B24AE" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FFF1663D117B24AE</source></segment><segment id="1"><source>Maneuver ⪧</source>
+        <target>机动 ⪧</target></segment><segment id="2"><source>Start</source>
+        <target>起始于</target></segment><segment id="3"><source>Stop</source>
+        <target>距结束</target></segment><segment id="16"><source>Maneuver ⪧</source>
+        <target>机动 ⪧</target></segment><segment id="17"><source>Start</source>
+        <target>起始于</target></segment><segment id="18"><source>Stop</source>
+        <target>距结束</target></segment><segment id="21"><source>MAIN </source><target>MAIN </target></segment><segment id="23"><source>MVR</source>
+        <target>机动</target></segment><segment id="24"><source>MVR</source>
+        <target>机动</target></segment><segment id="25"><source>MVR MAIN</source>
+        <target>主发机动</target></segment><segment id="26"><source>MVR MAIN</source>
+        <target>主发机动</target></segment><segment id="29"><source>TRACK</source>
+        <target>修正</target></segment><segment id="31"><source>TRACK</source>
+        <target>修正</target></segment><segment id="32"><source>TRACK</source>
+        <target>修正</target></segment><segment id="34"><source>??</source><target>??</target></segment><segment id="38"><source>MRU </source><target>MRU </target></segment><segment id="41"><source>MVR MRU</source>
+        <target>MRU 机动</target></segment><segment id="42"><source>MVR MRU</source>
+        <target>MRU 机动</target></segment><segment id="62"><source>No queued maneuver</source>
+        <target>无待飞机动</target></segment></unit><unit id="9978F8610E983697" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9978F8610E983697</source></segment><segment id="0"><source>Jump ⦽</source><target>Jump ⦽</target></segment><segment id="1"><source>Time</source>
+        <target>距跳跃</target></segment><segment id="5"><source>ARMED</source>
+        <target>预位</target></segment><segment id="6"><source>NOT ARMED</source>
+        <target>未预位</target></segment><segment id="8"><source>ready</source>
+        <target>就绪</target></segment><segment id="14"><source>No queued jump</source>
+        <target>无待飞跳跃</target></segment></unit><unit id="F394365E9F723367" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F394365E9F723367</source></segment><segment id="0"><source>Information</source><target>Information</target></segment><segment id="2"><source>Warning</source><target>Warning</target></segment><segment id="3"><source>Error</source>
+        <target>错误</target></segment><segment id="4"><source>Electrical</source>
+        <target>电气</target></segment><segment id="5"><source>Thermal</source>
+        <target>热控制</target></segment><segment id="6"><source>Hydrogen</source><target>Hydrogen</target></segment><segment id="9"><source>Helium</source><target>Helium</target></segment></unit><unit id="E2E72B7B4407D989" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E2E72B7B4407D989</source></segment><segment id="0"><source>Shutter</source><target>Shutter</target></segment><segment id="1"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="E32F70C2DB2B9F57" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E32F70C2DB2B9F57</source></segment><segment id="9"><source>Set the attitude controller</source>
+        <target>设定姿态控制器</target></segment><segment id="11"><source>Set the thrust controller
+MAIN: check the available reactor power / MRU: check the available thrust</source>
+        <target>设定推力控制器
+主发：检查反应堆可用功率 / MRU：检查可用推力</target></segment><segment id="15"><source>Peek at next maneuver</source>
+        <target>预览下一机动</target></segment></unit><unit id="6E51BC7AD0CBF2BB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 6E51BC7AD0CBF2BB</source></segment><segment id="0"><source>Flight  Plan  Progress</source><target>Flight  Plan  Progress</target></segment><segment id="2"><source>ETE</source>
+        <target>预计航路时间</target></segment><segment id="6"><source>Mvrs to go</source>
+        <target>待飞机动</target></segment><segment id="14"><source>Jumps to go</source>
+        <target>待飞跳跃</target></segment><segment id="20"><source>⏛ 8888.1 min</source><target>⏛ 8888.1 min</target></segment><segment id="22"><source>εpFC</source>
+        <target>飞控位置误差</target></segment><segment id="28"><source>εvFC</source>
+        <target>飞控速度误差</target></segment><segment id="34"><source>No queued maneuver</source>
+        <target>无待飞机动</target></segment><segment id="40"><source>Location</source>
+        <target>位于</target></segment><segment id="44"><source>Planned thrust</source>
+        <target>计划推力</target></segment><segment id="48"><source>Mass corrected</source>
+        <target>质量修正后</target></segment><segment id="52"><source>Suggested mode</source>
+        <target>建议模式</target></segment><segment id="56"><source>Duration</source>
+        <target>有效时长</target></segment><segment id="60"><source>ATT</source>
+        <target>姿控</target></segment><segment id="62"><source>HOLD</source>
+        <target>保持</target></segment><segment id="70"><source>THR</source>
+        <target>推力控制</target></segment><segment id="74"><source>MVR MAIN</source>
+        <target>主发机动</target></segment><segment id="82"><source>No queued jump</source>
+        <target>无待飞跳跃</target></segment><segment id="84"><source>∆Time</source>
+        <target>距跳跃</target></segment><segment id="88"><source>Departure</source>
+        <target>出发地</target></segment><segment id="92"><source>Destination</source>
+        <target>目的地</target></segment><segment id="96"><source>Drive</source>
+        <target>驱动器</target></segment><segment id="100"><source>NOT ARMED</source>
+        <target>未预位</target></segment><segment id="102"><source>Polarization ETC</source>
+        <target>极化预计完成时间</target></segment><segment id="106"><source>Polarization radius</source>
+        <target>极化半径</target></segment><segment id="110"><source>⦽ Probability </source><target>⦽ Probability </target></segment></unit></file></xliff>

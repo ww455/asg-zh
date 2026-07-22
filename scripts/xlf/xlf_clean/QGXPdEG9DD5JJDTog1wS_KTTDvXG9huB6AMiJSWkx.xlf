@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="QGXPdEG9DD5JJDTog1wS_KTTDvXG9huB6AMiJSWkx"><unit id="A180B0FFB80C143E" xml:space="preserve"><notes><note id="methodName">SaveState</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— SaveState</source></segment><segment id="0"><source>params</source><target>params</target></segment></unit><unit id="A180B0FFB80C143E_1" xml:space="preserve"><notes><note id="methodName">LoadState</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— LoadState</source></segment><segment id="0"><source>params</source><target>params</target></segment></unit></file></xliff>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="PLTlagoZwUMRIIGgvymK_uPVQf9oZ48lpWnxE4Bdp"><unit id="E4B3C4A4FC616618" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E4B3C4A4FC616618</source></segment><segment id="0"><source>Thrust</source><target>Thrust</target></segment><segment id="2"><source>Cursor location</source>
+        <target>光标位置</target></segment><segment id="3"><source>burn start</source>
+        <target>点火起始</target></segment><segment id="4"><source>burn mid</source>
+        <target>点火中点</target></segment><segment id="5"><source>burn stop</source>
+        <target>点火结束</target></segment><segment id="6"><source>Detect orbit insertion</source>
+        <target>检测轨道注入</target></segment><segment id="8"><source>Circularization</source><target>Circularization</target></segment></unit><unit id="51786DFEB3A3B797" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 51786DFEB3A3B797</source></segment><segment id="0"><source>⚠ No trajectory data</source><target>⚠ No trajectory data</target></segment><segment id="1"><source>⚠ Undefined cursor position</source>
+        <target>⚠ 未定义光标位置</target></segment><segment id="2"><source>⚠ Leg is not ballistic</source>
+        <target>⚠ 非弹道航节</target></segment></unit><unit id="7A2AD9225D428D11" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7A2AD9225D428D11</source></segment><segment id="0"><source>Circularizing (</source><target>Circularizing (</target></segment></unit><unit id="039FBFE9CE8666FA" xml:space="preserve"><notes><note id="methodName">Run</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Run</source></segment><segment id="1"><source>Invalid cursor position</source>
+        <target>非法光标位置</target></segment><segment id="2"><source>Must be applied onto a ballistic leg (no thrust)</source>
+        <target>只能在一弹道（无推进）航节上应用此例程</target></segment><segment id="3"><source>Invalid parent body</source>
+        <target>非法父天体</target></segment><segment id="4"><source>Task state machine error</source>
+        <target>任务状态机错误</target></segment></unit><unit id="8AC96CDD4CF34FF6" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 8AC96CDD4CF34FF6</source></segment><segment id="0"><source>Circularization OK (</source><target>Circularization OK (</target></segment><segment id="2"><source>Maneuver timing conflict</source>
+        <target>机动时间冲突</target></segment><segment id="3"><source>Task cancelled</source>
+        <target>任务已取消</target></segment></unit><unit id="9ABD2968CB5A0511" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9ABD2968CB5A0511</source></segment><segment id="0"><source>Orbit insertion converged, </source><target>Orbit insertion converged, </target></segment><segment id="1"><source> mvr(s) added</source><target> mvr(s) added</target></segment><segment id="2"><source>Maneuver timing conflict</source>
+        <target>机动时间冲突</target></segment><segment id="3"><source>Task cancelled</source>
+        <target>任务已取消</target></segment></unit><unit id="1BE4AC6A8586EBB0" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 1BE4AC6A8586EBB0</source></segment><segment id="0"><source>Out-of-SOI braking timing conflict</source><target>Out-of-SOI braking timing conflict</target></segment><segment id="1"><source>Task cancelled</source>
+        <target>任务已取消</target></segment></unit></file></xliff>

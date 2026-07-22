@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="runtime_merged">
+    <body>
+      <unit id="4FD6A988EAEEFC41" xml:space="preserve">
+        <notes>
+          <note id="sourceFile">FxahtAE8aNkXwdP7dKU_JP8fp0EugAUnQGKV1WU.xlf</note>
+          <note id="methodName">PostLoadProcess</note>
+        </notes>
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— PostLoadProcess</source>
+        </segment>
+        <segment id="0">
+          <source>⚠ no checklist with name = </source>
+          <target>⚠ no checklist with name = </target>
+        </segment>
+      </unit>
+      <unit id="AAC46AAF69D68A83" xml:space="preserve">
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— AAC46AAF69D68A83</source>
+        </segment>
+        <segment id="0">
+          <source>Role</source>
+          <target>Role</target>
+        </segment>
+        <segment id="2">
+          <source>Name</source>
+          <target>姓名</target>
+        </segment>
+        <segment id="4">
+          <source>Mass</source>
+          <target>质量</target>
+        </segment>
+        <segment id="8">
+          <source>Notes</source>
+          <target>备注</target>
+        </segment>
+        <segment id="18">
+          <source>Passenger</source>
+          <target>乘客</target>
+        </segment>
+        <segment id="20">
+          <source>Mission</source>
+          <target>任务</target>
+        </segment>
+        <segment id="22">
+          <source>Passenger</source>
+          <target>乘客</target>
+        </segment>
+        <segment id="25">
+          <source>🏹 Mission</source>
+          <target>🏹 任务</target>
+        </segment>
+        <segment id="29">
+          <source>Passenger</source>
+          <target>乘客</target>
+        </segment>
+        <segment id="31">
+          <source>Passengers [{0}..{1}]/{2}</source>
+          <target>乘客 [{0}..{1}]/{2}</target>
+        </segment>
+        <notes>
+          <note id="sourceFile">JLVvKVUYS3VGUkv51Jdp_ptDLkZUYPE6IfrvP6eG7.xlf</note>
+        </notes>
+      </unit>
+      <unit id="00A16FE51791B0D7" xml:space="preserve">
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— 00A16FE51791B0D7</source>
+        </segment>
+        <segment id="0">
+          <source>[UndefinedRole]</source>
+          <target>[UndefinedRole]</target>
+        </segment>
+        <notes>
+          <note id="sourceFile">KIgnTVTJ1jq74dxhFmns_XvbpJ5TJ5i3Xrn1li0Ba.xlf</note>
+        </notes>
+      </unit>
+      <unit id="0EDEC448401CAA72" xml:space="preserve">
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— 0EDEC448401CAA72</source>
+        </segment>
+        <segment id="5">
+          <source>Incoming Conditions [{0}..{1}] / {2}</source>
+          <target>新状况 [{0}..{1}] / {2}</target>
+        </segment>
+        <segment id="6">
+          <source>Incoming Conditions: CLEAR</source>
+          <target>新状况：无</target>
+        </segment>
+        <notes>
+          <note id="sourceFile">SlNUbiXQKunZ6iNZoqQR_ELE9gTXQVvZWbClIRPWD.xlf</note>
+        </notes>
+      </unit>
+      <unit id="138825EE5BB353C1" xml:space="preserve">
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— 138825EE5BB353C1</source>
+        </segment>
+        <segment id="4">
+          <source>Ongoing Conditions [{0}..{1}] / {2}</source>
+          <target>当前状况 [{0}..{1}] / {2}</target>
+        </segment>
+        <segment id="5">
+          <source>Ongoing Conditions: CLEAR</source>
+          <target>当前状况：无</target>
+        </segment>
+        <notes>
+          <note id="sourceFile">SlNUbiXQKunZ6iNZoqQR_ELE9gTXQVvZWbClIRPWD.xlf</note>
+        </notes>
+      </unit>
+      <unit id="8A2B5394816B2EAA" xml:space="preserve">
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— 8A2B5394816B2EAA</source>
+        </segment>
+        <segment id="2">
+          <source>Registration</source>
+          <target>Registration</target>
+        </segment>
+        <segment id="3">
+          <source>Model</source>
+          <target>Model</target>
+        </segment>
+        <segment id="4">
+          <source>Name</source>
+          <target>姓名</target>
+        </segment>
+        <segment id="5">
+          <source>Org</source>
+          <target>组织</target>
+        </segment>
+        <segment id="10">
+          <source>Roles</source>
+          <target>Roles</target>
+        </segment>
+        <notes>
+          <note id="sourceFile">XOwwXvT5h8ZfknxcCKSb_HrUKYXT5FhygZGcZfs32.xlf</note>
+        </notes>
+      </unit>
+      <unit id="EC3FD066093F2C4B" xml:space="preserve">
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— EC3FD066093F2C4B</source>
+        </segment>
+        <segment id="1">
+          <source>Roles</source>
+          <target>Roles</target>
+        </segment>
+        <segment id="3">
+          <source>NPC Ship</source>
+          <target>NPC 飞船</target>
+        </segment>
+        <notes>
+          <note id="sourceFile">ie7l9aQUH1dSmFjtH9b6_vCnCBOQUtxLHWULbaHPs.xlf</note>
+        </notes>
+      </unit>
+      <unit id="FD1F0B66828B1540" xml:space="preserve">
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— FD1F0B66828B1540</source>
+        </segment>
+        <segment id="1">
+          <source>⚠</source>
+          <target>后被记为不合作 ⚠</target>
+        </segment>
+        <segment id="3">
+          <source>⚠</source>
+          <target>后被记为不合作 ⚠</target>
+        </segment>
+        <segment id="6">
+          <source>☑ Auto</source>
+          <target>☑ 自动</target>
+        </segment>
+        <segment id="7">
+          <source>☑ Auto</source>
+          <target>☑ 自动</target>
+        </segment>
+        <segment id="8">
+          <source>☐ Auto</source>
+          <target>☐ 自动</target>
+        </segment>
+        <segment id="9">
+          <source>☐ Auto</source>
+          <target>☐ 自动</target>
+        </segment>
+        <segment id="19">
+          <source>⚠ no checklist</source>
+          <target>⚠ 无检查单</target>
+        </segment>
+        <notes>
+          <note id="sourceFile">lq6kN0Et474pIKb517D_MvmYVXEesEnf0ge26xB.xlf</note>
+        </notes>
+      </unit>
+      <unit id="45E632DC6F818357" xml:space="preserve">
+        <segment id="__IGNORABLE_method_begin_mark">
+          <source>— ¶ —————————————————————
+— 45E632DC6F818357</source>
+        </segment>
+        <segment id="1">
+          <source>⚠</source>
+          <target>后被记为不合作 ⚠</target>
+        </segment>
+        <segment id="3">
+          <source>⚠</source>
+          <target>后被记为不合作 ⚠</target>
+        </segment>
+        <segment id="5">
+          <source>⚠ no checklist</source>
+          <target>⚠ 无检查单</target>
+        </segment>
+        <notes>
+          <note id="sourceFile">lq6kN0Et474pIKb517D_MvmYVXEesEnf0ge26xB.xlf</note>
+        </notes>
+      </unit>
+    </body>
+  </file>
+</xliff>

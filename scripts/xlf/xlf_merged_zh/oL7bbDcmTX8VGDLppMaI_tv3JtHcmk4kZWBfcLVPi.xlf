@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="oL7bbDcmTX8VGDLppMaI_tv3JtHcmk4kZWBfcLVPi">
+    <unit id="E742407B56FD1E38" xml:space="preserve">
+      <notes>
+        <note id="methodName">ToString</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— ToString</source>
+      </segment>
+      <segment id="0">
+        <source>|&gt; AND </source>
+        <target>|&gt; AND </target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="kNTtv7o1B4NHHKZLouEM_c22mF8o1wvZ0KGL6yApS"><unit id="2A1AFF0288D49A80" xml:space="preserve"><notes><note id="methodName">Circularize</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Circularize</source></segment><segment id="0"><source>Unable to circularize, re-routing...</source><target>Unable to circularize, re-routing...</target></segment><segment id="1"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="2"><source>Unable to initialize circularization task</source>
+        <target>无法初始化圆化任务</target></segment><segment id="3"><source>Circularizing...</source>
+        <target>正在圆化……</target></segment><segment id="4"><source>Re-trying circularization (</source>
+        <target>重新尝试圆化（</target></segment><segment id="6"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="7"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="8"><source>Unable to circularize, re-routing...</source>
+        <target>无法圆化，重新规划……</target></segment></unit><unit id="8431762C89C33549" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 8431762C89C33549</source></segment><segment id="0"><source>Unable to brake, re-routing...</source><target>Unable to brake, re-routing...</target></segment><segment id="1"><source>Braking...</source>
+        <target>制动……</target></segment><segment id="2"><source>Re-trying braking (</source>
+        <target>重新尝试制动（</target></segment><segment id="4"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="5"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="6"><source>Unable to brake, re-routing...</source>
+        <target>无法制动，重新规划……</target></segment></unit><unit id="3E100DFCC0A9F9E3" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 3E100DFCC0A9F9E3</source></segment><segment id="0"><source>● Flight planned OK</source><target>● Flight planned OK</target></segment><segment id="2"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="3"><source>State machine error</source>
+        <target>状态机错误</target></segment><segment id="4"><source>Found {0} systems in galactic neighborhood</source>
+        <target>在银河中找到 {0} 个相邻的星系</target></segment><segment id="5"><source>Computing path...</source>
+        <target>正在计算路径……</target></segment><segment id="6"><source>Exceeded max number of path analysis trials</source>
+        <target>路径分析尝试次数超限</target></segment><segment id="8"><source>Exceeded max number of detailed routing trials </source><target>Exceeded max number of detailed routing trials </target></segment><segment id="10"><source>Explored {0} bodies ({1} tested)</source>
+        <target>已检索 {0} 个天体（{1} 个已测试）</target></segment><segment id="12"><source>No path was found</source>
+        <target>未找到路径</target></segment><segment id="14"><source>Could not find path: check jump solutions to target</source>
+        <target>无法找到路径：检查到目标的跳跃解</target></segment><segment id="15"><source>Unrecoverable path-finding error</source>
+        <target>不可恢复的寻路错误</target></segment><segment id="17"><source>Raw ∆V to destination = </source><target>Raw ∆V to destination = </target></segment><segment id="19"><source>From </source><target>From </target></segment><segment id="20"><source>Jump to </source><target>Jump to </target></segment><segment id="24"><source>Transfer to </source><target>Transfer to </target></segment><segment id="28"><source>Starting detailed routing...</source>
+        <target>开始详细规划……</target></segment><segment id="29"><source>● Successfully computed path</source>
+        <target>● 路径计算成功</target></segment><segment id="31"><source> unsafe, re-routing...</source><target> unsafe, re-routing...</target></segment><segment id="32"><source>Unrecoverable path rebuilding error</source>
+        <target>不可恢复的路径重建错误</target></segment><segment id="33"><source>○ Task cancelled</source>
+        <target>○ 任务已取消</target></segment><segment id="35"><source>State machine error</source>
+        <target>状态机错误</target></segment></unit><unit id="B82CD8E745F26461" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— B82CD8E745F26461</source></segment><segment id="0"><source>Initial propagation error</source><target>Initial propagation error</target></segment><segment id="1"><source>Can't find invocation leg</source>
+        <target>找不到调用的航节</target></segment></unit><unit id="00F8B14840E82A02" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 00F8B14840E82A02</source></segment><segment id="1"><source>Maneuver timing conflict, re-routing...</source>
+        <target>机动时间冲突，重新规划……</target></segment><segment id="2"><source>Jump timing conflict, re-routing...</source>
+        <target>跳跃时间冲突，重新规划……</target></segment><segment id="3"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="4"><source>Failed to reach waypoint, re-routing...</source>
+        <target>不能抵达航路点，重新规划……</target></segment><segment id="7"><source>Inconsistent leg sequence</source>
+        <target>航节序列不一致</target></segment><segment id="8"><source>Waiving safety requirements on initial leg (</source>
+        <target>放弃初始航节的安全要求（</target></segment><segment id="9"><source> h to impact)</source><target> h to impact)</target></segment><segment id="10"><source>Safety requirements not met (</source>
+        <target>未满足安全要求（</target></segment><segment id="11"><source> h to impact), re-routing...</source><target> h to impact), re-routing...</target></segment><segment id="12"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="13"><source>Unable to find transfer, re-routing...</source>
+        <target>无法找到转移，重新规划……</target></segment><segment id="14"><source>Inconsistent path</source>
+        <target>路径不一致</target></segment></unit><unit id="CA94B66822B87C58" xml:space="preserve"><notes><note id="methodName">Jump</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Jump</source></segment><segment id="0"><source>Jumping to </source><target>Jumping to </target></segment><segment id="1"><source>...</source>
+        <target>的跳跃点进近轨道……</target></segment><segment id="2"><source>Unable to compute the jump-point trajectory, re-routing...</source>
+        <target>无法计算跳跃点轨迹，重新规划……</target></segment><segment id="3"><source>Unable to initialize maneuver to jump task</source>
+        <target>无法初始化机动或跳跃任务</target></segment><segment id="4"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="5"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="6"><source>Unable to jump, re-routing...</source>
+        <target>无法跳跃，重新规划……</target></segment><segment id="7"><source>Unable to reach the jump-point, re-routing...</source>
+        <target>无法到达跳跃点，重新规划……</target></segment></unit><unit id="CD14D1DDB7C532CD" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— CD14D1DDB7C532CD</source></segment><segment id="0"><source>Propagation error</source><target>Propagation error</target></segment><segment id="1"><source>Unrecoverable error</source>
+        <target>不可恢复错误</target></segment><segment id="2"><source>Unable to brake inside SOI, re-routing...</source>
+        <target>无法在影响球内制动，重新规划……</target></segment><segment id="3"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="4"><source>Escaping SOI...</source>
+        <target>正在从影响球逃逸……</target></segment><segment id="5"><source>Inconsistent leg sequence</source>
+        <target>航节序列不一致</target></segment></unit><unit id="130F30C98E5DFF62" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 130F30C98E5DFF62</source></segment><segment id="0"><source>Inconsistent leg sequence</source><target>Inconsistent leg sequence</target></segment></unit><unit id="63A92A29A8025AFE" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 63A92A29A8025AFE</source></segment><segment id="0"><source>Transferring to </source><target>Transferring to </target></segment><segment id="1"><source>...</source>
+        <target>的跳跃点进近轨道……</target></segment><segment id="2"><source>Re-trying transfer to </source><target>Re-trying transfer to </target></segment><segment id="5"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="6"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="7"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="8"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="9"><source>Unable to transfer to </source><target>Unable to transfer to </target></segment><segment id="10"><source>, re-routing...</source>
+        <target>，重新规划……</target></segment></unit><unit id="B358A081306E9405" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— B358A081306E9405</source></segment><segment id="0"><source>Propagation error</source><target>Propagation error</target></segment><segment id="1"><source>Escaping to </source><target>Escaping to </target></segment><segment id="2"><source>...</source>
+        <target>的跳跃点进近轨道……</target></segment><segment id="3"><source>Unrecoverable error</source>
+        <target>不可恢复错误</target></segment><segment id="4"><source>Accelerating on escape to </source><target>Accelerating on escape to </target></segment><segment id="5"><source>...</source>
+        <target>的跳跃点进近轨道……</target></segment><segment id="6"><source>Unable to accelerate on SOI escape, re-routing...</source>
+        <target>无法加速逃逸影响球，重新规划……</target></segment><segment id="7"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="8"><source>Unable to accelerate on SOI escape, re-routing...</source>
+        <target>无法加速逃逸影响球，重新规划……</target></segment><segment id="9"><source>Inconsistent path</source>
+        <target>路径不一致</target></segment><segment id="10"><source>Inconsistent leg sequence</source>
+        <target>航节序列不一致</target></segment><segment id="11"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="12"><source>Transferring to </source><target>Transferring to </target></segment><segment id="13"><source>...</source>
+        <target>的跳跃点进近轨道……</target></segment><segment id="14"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="15"><source>Unable to transfer to </source><target>Unable to transfer to </target></segment><segment id="16"><source>, re-routing...</source>
+        <target>，重新规划……</target></segment><segment id="17"><source>Inconsistent leg sequence</source>
+        <target>航节序列不一致</target></segment></unit><unit id="3C5467F4A3342D69" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 3C5467F4A3342D69</source></segment><segment id="0"><source>Unable to initialize transfer task</source><target>Unable to initialize transfer task</target></segment><segment id="1"><source>Unable to find transfer solution, re-routing...</source>
+        <target>无法找到转移解，重新规划……</target></segment><segment id="2"><source>Unable to adjust transfer solution, re-routing...</source>
+        <target>无法调整转移解，重新规划……</target></segment><segment id="3"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="4"><source>Unable to reach jump approach orbit, re-routing...</source>
+        <target>无法到达跳跃点进近轨道，重新规划……</target></segment><segment id="5"><source>Unable to reach jump approach orbit, re-routing...</source>
+        <target>无法到达跳跃点进近轨道，重新规划……</target></segment><segment id="6"><source>Inconsistent transfer solution</source>
+        <target>转移解不一致</target></segment><segment id="7"><source>State machine error</source>
+        <target>状态机错误</target></segment><segment id="8"><source>State machine error</source>
+        <target>状态机错误</target></segment></unit><unit id="993857D7C3E62BEC" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 993857D7C3E62BEC</source></segment><segment id="0"><source>Re-trying transfer to jump approach (</source><target>Re-trying transfer to jump approach (</target></segment><segment id="2"><source>Re-trying transfer to jump approach around </source><target>Re-trying transfer to jump approach around </target></segment><segment id="5"><source>Transferring to jump approach...</source>
+        <target>正在转移到跳跃点进近轨道……</target></segment><segment id="6"><source>Transferring to jump approach around </source><target>Transferring to jump approach around </target></segment><segment id="7"><source>...</source>
+        <target>的跳跃点进近轨道……</target></segment><segment id="8"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="9"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="10"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="11"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment></unit><unit id="863A570DF8D88F50" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 863A570DF8D88F50</source></segment><segment id="0"><source>State machine error</source><target>State machine error</target></segment><segment id="1"><source>Inconsistent transfer solution</source>
+        <target>转移解不一致</target></segment><segment id="2"><source>Re-trying two step transfer to jump approach (</source>
+        <target>重新尝试两步转移到跳跃点进近轨道（</target></segment><segment id="4"><source>Re-trying two step transfer to jump approach around </source><target>Re-trying two step transfer to jump approach around </target></segment><segment id="7"><source>Attempting two step transfer to jump approach ...</source>
+        <target>尝试两步转移到跳跃点进近轨道……</target></segment><segment id="8"><source>Attempting two step transfer to jump approach around </source><target>Attempting two step transfer to jump approach around </target></segment><segment id="9"><source>...</source>
+        <target>的跳跃点进近轨道……</target></segment><segment id="10"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="11"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="12"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="13"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="14"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="15"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="16"><source>Unable to reach jump approach orbit, re-routing...</source>
+        <target>无法到达跳跃点进近轨道，重新规划……</target></segment></unit><unit id="F8E294E679F4C2C0" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F8E294E679F4C2C0</source></segment><segment id="0"><source>Unable to initialize transfer task</source><target>Unable to initialize transfer task</target></segment><segment id="1"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="2"><source>Unable to find transfer solution</source>
+        <target>无法找到转移解</target></segment><segment id="3"><source>Unable to adjust transfer solution</source>
+        <target>无法调整转移解</target></segment><segment id="4"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="5"><source>Unable to reach the destination, re-routing...</source>
+        <target>无法到达目的地，重新规划……</target></segment><segment id="6"><source>Unable to reach the destination, re-routing...</source>
+        <target>无法到达目的地，重新规划……</target></segment><segment id="7"><source>Inconsistent transfer solution</source>
+        <target>转移解不一致</target></segment></unit><unit id="1C2F4C87A9FC753A" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 1C2F4C87A9FC753A</source></segment><segment id="0"><source>Re-trying transfer to destination orbit (</source><target>Re-trying transfer to destination orbit (</target></segment><segment id="2"><source>Transferring to destination orbit...</source>
+        <target>正在转移到目的轨道……</target></segment><segment id="3"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="4"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="5"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="6"><source>Collision (</source>
+        <target>碰撞（</target></segment><segment id="7"><source>rings</source>
+        <target>星环</target></segment><segment id="8"><source>body</source>
+        <target>天体</target></segment><segment id="10"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="11"><source>Maneuver timing conflict, re-routing...</source>
+        <target>机动时间冲突，重新规划……</target></segment><segment id="12"><source>Jump timing conflict, re-routing...</source>
+        <target>跳跃时间冲突，重新规划……</target></segment></unit><unit id="0C5E7B6AD57E07D6" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 0C5E7B6AD57E07D6</source></segment><segment id="0"><source>State machine error</source><target>State machine error</target></segment><segment id="1"><source>Transferring to intermediate orbit...</source>
+        <target>正在转移到中间轨道……</target></segment><segment id="2"><source>Re-trying transfer to intermediate orbit (</source>
+        <target>重新尝试转移到中间轨道（</target></segment><segment id="4"><source>Transferring to destination orbit...</source>
+        <target>正在转移到目的轨道……</target></segment><segment id="5"><source>Re-trying transfer to destination orbit (</source>
+        <target>重新尝试转移到目的轨道（</target></segment><segment id="7"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="8"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="9"><source>Ran out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="10"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="11"><source>Collision (</source>
+        <target>碰撞（</target></segment><segment id="12"><source>rings</source>
+        <target>星环</target></segment><segment id="13"><source>body</source>
+        <target>天体</target></segment><segment id="15"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="16"><source>Unable to initialize transfer task</source>
+        <target>无法初始化转移任务</target></segment><segment id="17"><source>Maneuver timing conflict, re-routing...</source>
+        <target>机动时间冲突，重新规划……</target></segment><segment id="18"><source>Jump timing conflict, re-routing...</source>
+        <target>跳跃时间冲突，重新规划……</target></segment></unit><unit id="F758711700D86D7D" xml:space="preserve"><notes><note id="methodName">Run</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Run</source></segment><segment id="0"><source>● Flight planned OK</source><target>● Flight planned OK</target></segment><segment id="2"><source>Propagation error</source>
+        <target>轨道预报错误</target></segment><segment id="3"><source>State machine error</source>
+        <target>状态机错误</target></segment><segment id="4"><source>Found {0} systems in galactic neighborhood</source>
+        <target>在银河中找到 {0} 个相邻的星系</target></segment><segment id="5"><source>Computing path...</source>
+        <target>正在计算路径……</target></segment><segment id="6"><source>Exceeded max number of path analysis trials</source>
+        <target>路径分析尝试次数超限</target></segment><segment id="8"><source>Exceeded max number of detailed routing trials </source><target>Exceeded max number of detailed routing trials </target></segment><segment id="10"><source>Explored {0} bodies ({1} tested)</source>
+        <target>已检索 {0} 个天体（{1} 个已测试）</target></segment><segment id="12"><source>No path was found</source>
+        <target>未找到路径</target></segment><segment id="14"><source>Could not find path: check jump solutions to target</source>
+        <target>无法找到路径：检查到目标的跳跃解</target></segment><segment id="15"><source>Unrecoverable error</source>
+        <target>不可恢复错误</target></segment><segment id="17"><source>Raw ∆V to destination = </source><target>Raw ∆V to destination = </target></segment><segment id="19"><source>From </source><target>From </target></segment><segment id="20"><source>Jump to </source><target>Jump to </target></segment><segment id="24"><source>Transfer to </source><target>Transfer to </target></segment><segment id="28"><source>Starting detailed routing...</source>
+        <target>开始详细规划……</target></segment><segment id="29"><source>● Successfully computed path</source>
+        <target>● 路径计算成功</target></segment><segment id="31"><source> unsafe, re-routing...</source><target> unsafe, re-routing...</target></segment><segment id="32"><source>Unrecoverable path rebuilding error</source>
+        <target>不可恢复的路径重建错误</target></segment><segment id="33"><source>○ Task cancelled</source>
+        <target>○ 任务已取消</target></segment><segment id="35"><source>State machine error</source>
+        <target>状态机错误</target></segment></unit><unit id="06D251370440C849" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 06D251370440C849</source></segment><segment id="0"><source>Analyzing </source><target>Analyzing </target></segment></unit><unit id="EE596778B84055EF" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— EE596778B84055EF</source></segment><segment id="1"><source>Tasks</source><target>Tasks</target></segment><segment id="4"><source>Circularization</source><target>Circularization</target></segment></unit><unit id="05416ADB76AF21BD" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 05416ADB76AF21BD</source></segment><segment id="0"><source>Planning Flight to </source><target>Planning Flight to </target></segment></unit><unit id="703427325D1F413D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 703427325D1F413D</source></segment><segment id="1"><source>ERR: </source><target>ERR: </target></segment></unit><unit id="F79B00975E2AB71C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F79B00975E2AB71C</source></segment><segment id="2"><source>Target is dead dynamic object</source><target>Target is dead dynamic object</target></segment></unit></file></xliff>

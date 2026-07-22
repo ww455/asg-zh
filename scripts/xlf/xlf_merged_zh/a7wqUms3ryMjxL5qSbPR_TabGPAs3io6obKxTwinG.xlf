@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="a7wqUms3ryMjxL5qSbPR_TabGPAs3io6obKxTwinG">
+    <unit id="007C4484E3A8BBCF" xml:space="preserve">
+      <notes>
+        <note id="methodName">Save</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Save</source>
+      </segment>
+      <segment id="1">
+        <source>afpc</source>
+        <target>afpc</target>
+      </segment>
+    </unit>
+    <unit id="007C4484E3A8BBCF_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="1">
+        <source>afpc</source>
+        <target>afpc</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

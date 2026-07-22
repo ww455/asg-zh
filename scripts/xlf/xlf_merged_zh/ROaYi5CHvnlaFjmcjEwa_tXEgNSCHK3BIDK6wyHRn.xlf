@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="ROaYi5CHvnlaFjmcjEwa_tXEgNSCHK3BIDK6wyHRn">
+    <unit id="E01C12E54446637B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— E01C12E54446637B</source>
+      </segment>
+      <segment id="1">
+        <source>GameDXException: </source>
+        <target>GameDXException: </target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

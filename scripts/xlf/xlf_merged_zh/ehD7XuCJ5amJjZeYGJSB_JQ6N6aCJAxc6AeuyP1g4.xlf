@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="ehD7XuCJ5amJjZeYGJSB_JQ6N6aCJAxc6AeuyP1g4">
+    <unit id="DCC2E5A6870796E3" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— DCC2E5A6870796E3</source>
+      </segment>
+      <segment id="2">
+        <source>lvl</source>
+        <target>等级</target>
+      </segment>
+    </unit>
+    <unit id="488780D30BABEA6D" xml:space="preserve">
+      <notes>
+        <note id="methodName">CreateDevices</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— CreateDevices</source>
+      </segment>
+      <segment id="0">
+        <source>Creating d3dDevice and context</source>
+        <target>创建D3D设备和上下文</target>
+      </segment>
+    </unit>
+    <unit id="76834100B18113A4" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 76834100B18113A4</source>
+      </segment>
+      <segment id="0">
+        <source>Releasing/Creating D2D overlay render target</source>
+        <target>释放/创建D2D叠加渲染目标</target>
+      </segment>
+    </unit>
+    <unit id="D981912A26C28CAD" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— D981912A26C28CAD</source>
+      </segment>
+      <segment id="0">
+        <source>Releasing/Creating D2D TextToTexture render target and associated resources</source>
+        <target>释放/创建D2D文本到纹理渲染目标及相关资源</target>
+      </segment>
+    </unit>
+    <unit id="49C6977FDBFEDDF3" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 49C6977FDBFEDDF3</source>
+      </segment>
+      <segment id="0">
+        <source>Creating D3D render targets</source>
+        <target>创建D3D渲染目标</target>
+      </segment>
+    </unit>
+    <unit id="0C0B877D60DEDA17" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 0C0B877D60DEDA17</source>
+      </segment>
+      <segment id="0">
+        <source>Resizing swap chain</source>
+        <target>调整交换链大小</target>
+      </segment>
+      <segment id="1">
+        <source>Creating swap chain</source>
+        <target>创建交换链</target>
+      </segment>
+    </unit>
+    <unit id="304534366E210447" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 304534366E210447</source>
+      </segment>
+      <segment id="0">
+        <source>handling renderForm_Resize</source>
+        <target>处理窗口大小改变</target>
+      </segment>
+    </unit>
+    <unit id="FA029069DDE0AEFF" xml:space="preserve">
+      <notes>
+        <note id="methodName">InitializeGraphicsRendering</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— InitializeGraphicsRendering</source>
+      </segment>
+      <segment id="0">
+        <source>Managing rendering form</source>
+        <target>管理渲染窗口</target>
+      </segment>
+      <segment id="3">
+        <source>Initializing graphics users (resources manager and renderers)</source>
+        <target>Initializing 图形 users (resources manager and renderers)</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

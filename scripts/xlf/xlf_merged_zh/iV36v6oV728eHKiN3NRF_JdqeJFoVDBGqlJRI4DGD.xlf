@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="iV36v6oV728eHKiN3NRF_JdqeJFoVDBGqlJRI4DGD">
+    <unit id="54DAFB4B514AAC8B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 54DAFB4B514AAC8B</source>
+      </segment>
+      <segment id="1">
+        <source>Flight planning task</source>
+        <target>Flight planning task</target>
+      </segment>
+    </unit>
+    <unit id="BFF818E064EC5F08" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— BFF818E064EC5F08</source>
+      </segment>
+      <segment id="0">
+        <source>Flight Analysis </source>
+        <target>Flight Analysis </target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

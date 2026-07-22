@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="FydswckGTEawXk3g1PaQ_mDrLILkGke5FwfQWFp74"><unit id="879B7316C6BCBEB9" xml:space="preserve"><notes><note id="methodName">get_Description</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— get_Description</source></segment><segment id="1"><source>Moonlet</source>
+        <target>小卫星</target></segment><segment id="2"><source>Asteroid</source>
+        <target>小行星</target></segment><segment id="3"><source>Comet</source>
+        <target>彗星</target></segment></unit><unit id="2D860C5B2E1EDB44" xml:space="preserve"><notes><note id="methodName">GetInformationFields</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— GetInformationFields</source></segment><segment id="0"><source>Orbital data</source><target>Orbital data</target></segment><segment id="1"><source>Orbiting {0}</source>
+        <target>环绕 {0}</target></segment><segment id="2"><source>{0}:{1} resonant</source>
+        <target>{0}:{1} 共振</target></segment><segment id="3"><source>SOI </source><target>SOI </target></segment><segment id="5"><source>Jump range </source><target>Jump range </target></segment><segment id="6"><source>Physical data</source>
+        <target>物理数据</target></segment><segment id="7"><source>Mass = {0:G3} kg</source>
+        <target>质量 = {0:G3} kg</target></segment><segment id="8"><source>Radius = {0:G3} km</source>
+        <target>半径 = {0:G3} km</target></segment><segment id="9"><source>Density = {0:f1} kg/m^3</source>
+        <target>密度 = {0:f1} kg/m^3</target></segment><segment id="10"><source>Rotational data</source>
+        <target>自转数据</target></segment><segment id="11"><source>Tidally locked to {0}</source>
+        <target>被 {0} 潮汐锁定</target></segment><segment id="12"><source>Obliquity = {0:f2}°</source>
+        <target>黄赤交角 = {0:f2}°</target></segment><segment id="13"><source>Rotation period = {0:%h}h {0:%m}m {0:%s}s</source>
+        <target>自转周期 = {0:%h}h {0:%m}m {0:%s}s</target></segment><segment id="14"><source>Rotation period = {0:%d}d {0:%h}h {0:%m}m {0:%s}s</source>
+        <target>自转周期 = {0:%d}d {0:%h}h {0:%m}m {0:%s}s</target></segment><segment id="15"><source>Rotation period = {0:f0}y {1:%d}d {1:%h}h {1:%m}m {1:%s}s</source>
+        <target>自转周期 = {0:f0}y {1:%d}d {1:%h}h {1:%m}m {1:%s}s</target></segment></unit><unit id="6BD52B204F5B4CFF" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 6BD52B204F5B4CFF</source></segment><segment id="0"><source>renderer</source><target>renderer</target></segment></unit></file></xliff>

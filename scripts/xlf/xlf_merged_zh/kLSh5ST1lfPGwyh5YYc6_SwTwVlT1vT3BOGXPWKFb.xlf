@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="kLSh5ST1lfPGwyh5YYc6_SwTwVlT1vT3BOGXPWKFb">
+    <unit id="382FE6AD6459F55B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 382FE6AD6459F55B</source>
+      </segment>
+      <segment id="0">
+        <source>OpRoutePlanner.TryAdjustActiveFlightDeparture: changed departure by </source>
+        <target>OpRoutePlanner.TryAdjustActiveFlightDeparture: 出发变更</target>
+      </segment>
+    </unit>
+    <unit id="3574A431D56BB61C" xml:space="preserve">
+      <notes>
+        <note id="methodName">Save</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Save</source>
+      </segment>
+      <segment id="0">
+        <source>dst</source>
+        <target>dst</target>
+      </segment>
+      <segment id="2">
+        <source>qfs</source>
+        <target>qfs</target>
+      </segment>
+      <segment id="5">
+        <source>afl</source>
+        <target>afl</target>
+      </segment>
+    </unit>
+    <unit id="EE9201C2C11290AD" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="0">
+        <source>dst</source>
+        <target>dst</target>
+      </segment>
+      <segment id="1">
+        <source>qfs</source>
+        <target>qfs</target>
+      </segment>
+      <segment id="4">
+        <source>afl</source>
+        <target>afl</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

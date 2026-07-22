@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="jDTO3L3pE0E8T8O7Zsxm_uhFdSP3pTkYteyh8dGlc_1">
+    <unit id="676BF0298B7B4051" xml:space="preserve">
+      <notes>
+        <note id="methodName">ReleaseInterface</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— ReleaseInterface</source>
+      </segment>
+      <segment id="3">
+        <source>attempting to release an unknown interface: </source>
+        <target>attempting to release an 未知 interface:</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

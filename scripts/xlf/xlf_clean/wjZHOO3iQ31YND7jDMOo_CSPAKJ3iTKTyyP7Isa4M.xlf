@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="wjZHOO3iQ31YND7jDMOo_CSPAKJ3iTKTyyP7Isa4M"><unit id="7D9616CCDBE293CE" xml:space="preserve"><notes><note id="methodName">ConvertToString</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— ConvertToString</source></segment><segment id="0"><source>Stellar system</source><target>Stellar system</target></segment><segment id="1"><source>Celestial center of mass</source><target>Celestial center of mass</target></segment><segment id="2"><source>Hyper-giant star</source><target>Hyper-giant star</target></segment><segment id="3"><source>Variable hyper-giant star</source><target>Variable hyper-giant star</target></segment><segment id="4"><source>Super-giant star</source><target>Super-giant star</target></segment><segment id="5"><source>Variable super-giant star</source><target>Variable super-giant star</target></segment><segment id="6"><source>Bright-giant star</source><target>Bright-giant star</target></segment><segment id="7"><source>Variable bright-giant star</source><target>Variable bright-giant star</target></segment><segment id="8"><source>Giant star</source>
+        <target>巨星</target></segment><segment id="9"><source>Variable giant star</source><target>Variable giant star</target></segment><segment id="10"><source>Sub-giant star</source>
+        <target>次巨星</target></segment><segment id="11"><source>Variable sub-giant star</source><target>Variable sub-giant star</target></segment><segment id="12"><source>Dwarf star</source>
+        <target>主序星</target></segment><segment id="13"><source>Variable dwarf star</source><target>Variable dwarf star</target></segment><segment id="14"><source>Red dwarf</source><target>Red dwarf</target></segment><segment id="15"><source>Flare star</source><target>Flare star</target></segment><segment id="16"><source>Sub-dwarf star</source>
+        <target>次矮星</target></segment><segment id="17"><source>Variable sub-dwarf Star</source><target>Variable sub-dwarf Star</target></segment><segment id="18"><source>White dwarf</source><target>White dwarf</target></segment><segment id="19"><source>Variable white dwarf</source><target>Variable white dwarf</target></segment><segment id="20"><source>Gas giant</source>
+        <target>气巨星</target></segment><segment id="21"><source>Ringed gas giant</source><target>Ringed gas giant</target></segment><segment id="22"><source>Scorched gas giant</source>
+        <target>炽热气巨星</target></segment><segment id="23"><source>Ice giant</source>
+        <target>冰巨星</target></segment><segment id="24"><source>Ringed ice giant</source><target>Ringed ice giant</target></segment><segment id="25"><source>Terrestrial planet</source><target>Terrestrial planet</target></segment><segment id="26"><source>Ocean planet</source>
+        <target>海洋行星</target></segment><segment id="27"><source>Blue planet</source>
+        <target>蓝色行星</target></segment><segment id="28"><source>Dry planet</source>
+        <target>干旱行星</target></segment><segment id="29"><source>Desert planet</source>
+        <target>沙漠行星</target></segment><segment id="30"><source>Icy planet</source>
+        <target>冰质行星</target></segment><segment id="31"><source>Red planet</source>
+        <target>红色行星</target></segment><segment id="32"><source>Cloudy planet</source>
+        <target>云雾行星</target></segment><segment id="33"><source>Scorched cloudy planet</source>
+        <target>炽热云雾行星</target></segment><segment id="34"><source>Scorched barren planet</source>
+        <target>炽热荒芜行星</target></segment><segment id="35"><source>Cold barren planet</source>
+        <target>寒冷荒芜行星</target></segment><segment id="36"><source>Barren planet</source>
+        <target>荒芜行星</target></segment><segment id="37"><source>Belt dwarf planet</source><target>Belt dwarf planet</target></segment><segment id="38"><source>Moon</source><target>Moon</target></segment><segment id="39"><source>Ocean moon</source>
+        <target>海洋卫星</target></segment><segment id="40"><source>Blue moon</source>
+        <target>蓝色卫星</target></segment><segment id="41"><source>Dry moon</source>
+        <target>干旱卫星</target></segment><segment id="42"><source>Desert moon</source>
+        <target>沙漠卫星</target></segment><segment id="43"><source>Wet volcanic moon</source>
+        <target>湿火山卫星</target></segment><segment id="44"><source>Icy moon</source>
+        <target>冰质卫星</target></segment><segment id="45"><source>Dry cryo-volcanic moon</source>
+        <target>干旱冰火山卫星</target></segment><segment id="46"><source>Red moon</source>
+        <target>红色卫星</target></segment><segment id="47"><source>Cloudy moon</source>
+        <target>云雾卫星</target></segment><segment id="48"><source>Scorched cloudy moon</source>
+        <target>炽热云雾卫星</target></segment><segment id="49"><source>Scorched barren moon</source>
+        <target>炽热荒芜卫星</target></segment><segment id="50"><source>Cold barren moon</source>
+        <target>寒冷荒芜卫星</target></segment><segment id="51"><source>Barren moon</source>
+        <target>荒芜卫星</target></segment><segment id="52"><source>Barren volcanic moon</source>
+        <target>荒芜火山卫星</target></segment><segment id="53"><source>Icy cryo-volcanic moon</source>
+        <target>冰质冰火山卫星</target></segment><segment id="54"><source>Shepherd moonlet</source><target>Shepherd moonlet</target></segment><segment id="55"><source>Moonlet</source>
+        <target>小卫星</target></segment><segment id="56"><source>Asteroid belt</source>
+        <target>小行星带</target></segment><segment id="57"><source>Kuiper belt</source>
+        <target>柯伊伯带</target></segment><segment id="58"><source>Asteroid group</source><target>Asteroid group</target></segment><segment id="59"><source>Trojan group</source><target>Trojan group</target></segment><segment id="60"><source>Greek group</source><target>Greek group</target></segment><segment id="61"><source>Major belt asteroid</source><target>Major belt asteroid</target></segment><segment id="62"><source>Major Kuiper asteroid</source><target>Major Kuiper asteroid</target></segment><segment id="63"><source>Major Trojan asteroid</source><target>Major Trojan asteroid</target></segment><segment id="64"><source>Major Greek asteroid</source><target>Major Greek asteroid</target></segment><segment id="65"><source>Asteroid</source>
+        <target>小行星</target></segment><segment id="66"><source>Comet</source>
+        <target>彗星</target></segment><segment id="67"><source>Artificial object</source><target>Artificial object</target></segment><segment id="68"><source>Ship</source>
+        <target>本舰</target></segment><segment id="69"><source>Space station</source><target>Space station</target></segment><segment id="70"><source>Ring space station</source>
+        <target>星环空间站</target></segment><segment id="71"><source>Space elevator station</source>
+        <target>太空电梯空间站</target></segment><segment id="72"><source>Orbital ring</source><target>Orbital ring</target></segment><segment id="73"><source>Orbital ring skyhook</source>
+        <target>轨道环天钩</target></segment><segment id="74"><source>Orbital ring station</source><target>Orbital ring station</target></segment><segment id="75"><source>Ring refueling depot</source>
+        <target>星环加注站</target></segment><segment id="76"><source>Orbital space station</source>
+        <target>轨道空间站</target></segment><segment id="77"><source>Ship</source>
+        <target>本舰</target></segment><segment id="78"><source>Celestial object</source><target>Celestial object</target></segment><segment id="79"><source>Coronal mass ejection</source><target>Coronal mass ejection</target></segment><segment id="80"><source>Galactic neighborhood</source><target>Galactic neighborhood</target></segment><segment id="81"><source>Jump-point</source><target>Jump-point</target></segment><segment id="83"><source>Aurora giant</source><target>Aurora giant</target></segment><segment id="84"><source>Sensor contact</source><target>Sensor contact</target></segment><segment id="85"><source>Undefined</source>
+        <target>未定义</target></segment><segment id="86"><source>AOD</source>
+        <target>自主轨道设备</target></segment><segment id="89"><source>ODP</source>
+        <target>轨道防御平台</target></segment><segment id="93"><source>Reserved</source><target>Reserved</target></segment></unit></file></xliff>

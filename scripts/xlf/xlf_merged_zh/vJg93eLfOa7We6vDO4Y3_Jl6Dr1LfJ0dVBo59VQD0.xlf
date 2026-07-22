@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="vJg93eLfOa7We6vDO4Y3_Jl6Dr1LfJ0dVBo59VQD0">
+    <unit id="C706F390EEF5BBE8" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— C706F390EEF5BBE8</source>
+      </segment>
+      <segment id="5">
+        <source>§888 kPa§</source>
+        <target>§888 千帕§</target>
+      </segment>
+      <segment id="11">
+        <source>§888 mSv/y§</source>
+        <target>§888 毫西弗/年§</target>
+      </segment>
+      <segment id="15">
+        <source>§888 kPa§</source>
+        <target>§888 千帕§</target>
+      </segment>
+      <segment id="19">
+        <source>§888 kPa§</source>
+        <target>§888 千帕§</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

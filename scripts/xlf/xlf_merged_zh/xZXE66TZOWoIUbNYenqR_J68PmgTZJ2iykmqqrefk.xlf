@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="xZXE66TZOWoIUbNYenqR_J68PmgTZJ2iykmqqrefk">
+    <unit id="34F4E705E0BF96FB" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 34F4E705E0BF96FB</source>
+      </segment>
+      <segment id="5">
+        <source>Current irradiance 8888.88 W/m²</source>
+        <target>当前辐照度 8888.88 瓦/平方米</target>
+      </segment>
+      <segment id="9">
+        <source>Quit application</source>
+        <target>Quit application</target>
+      </segment>
+      <segment id="11">
+        <source>Show
+fps</source>
+        <target>Show 帧率</target>
+      </segment>
+      <segment id="13">
+        <source>Show the fps info panel (top-left)</source>
+        <target>Show the 帧率 info 面板 (top-left)</target>
+      </segment>
+      <segment id="15">
+        <source>Text
+Mem</source>
+        <target>Text Mem</target>
+      </segment>
+      <segment id="17">
+        <source>Show the text memory (top-left)</source>
+        <target>显示文本内存（左上角）</target>
+      </segment>
+      <segment id="21">
+        <source>Rotate panels backward</source>
+        <target>Rotate panels backward</target>
+      </segment>
+      <segment id="25">
+        <source>Rotate panels forward</source>
+        <target>Rotate panels forward</target>
+      </segment>
+      <segment id="27">
+        <source>Cursor
+Sound</source>
+        <target>Cursor Sound</target>
+      </segment>
+      <segment id="29">
+        <source>Play the dynamic cursor sound</source>
+        <target>播放动态光标声音</target>
+      </segment>
+      <segment id="31">
+        <source>Debug
+Elts</source>
+        <target>Debug Elts</target>
+      </segment>
+      <segment id="33">
+        <source>Display the debug elts</source>
+        <target>显示 the debug elts</target>
+      </segment>
+      <segment id="35">
+        <source>Glow
+On</source>
+        <target>Glow 开</target>
+      </segment>
+      <segment id="37">
+        <source>Activate full scene edges highlighting (post processing)</source>
+        <target>激活全场景边缘高亮（后处理）</target>
+      </segment>
+      <segment id="40">
+        <source>dBmSv/y</source>
+        <target>dBmSv/y</target>
+      </segment>
+      <segment id="42">
+        <source>Ionizing radiation display contour lines level</source>
+        <target>Ionizing radiation display contour lines level</target>
+      </segment>
+    </unit>
+    <unit id="58A5FF4E3397350C" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 58A5FF4E3397350C</source>
+      </segment>
+      <segment id="1">
+        <source>OFF</source>
+        <target>关闭</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

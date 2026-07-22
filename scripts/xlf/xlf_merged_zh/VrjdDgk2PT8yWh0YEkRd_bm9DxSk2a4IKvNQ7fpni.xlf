@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="VrjdDgk2PT8yWh0YEkRd_bm9DxSk2a4IKvNQ7fpni">
+    <unit id="676F4FC1C0093950" xml:space="preserve">
+      <notes>
+        <note id="methodName">InsertBarycenter</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— InsertBarycenter</source>
+      </segment>
+      <segment id="1">
+        <source>Problem removing star from children</source>
+        <target>Problem removing star from children</target>
+      </segment>
+    </unit>
+    <unit id="6B0B2E0F0E6C1772" xml:space="preserve">
+      <notes>
+        <note id="methodName">GetInformationFields</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— GetInformationFields</source>
+      </segment>
+      <segment id="0">
+        <source>Galactic data</source>
+        <target>星系数据</target>
+      </segment>
+      <segment id="1">
+        <source>Galactic radius </source>
+        <target>Galactic 半径</target>
+      </segment>
+      <segment id="3">
+        <source>Galactic velocity </source>
+        <target>Galactic 速度</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

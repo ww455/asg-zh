@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="VUpcjGZvJqh4I2JM3gH_JAUCrwZKN3wN0CoKtwJ">
+    <unit id="FB540019D094508D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— FB540019D094508D</source>
+      </segment>
+      <segment id="21">
+        <source>ui_beep_jingle1</source>
+        <target>ui_beep_jingle1</target>
+      </segment>
+      <segment id="22">
+        <source>ui_beep_jingle1</source>
+        <target>ui_beep_jingle1</target>
+      </segment>
+      <segment id="23">
+        <source>ui_beep_jingle1</source>
+        <target>ui_beep_jingle1</target>
+      </segment>
+      <segment id="24">
+        <source>ui_beep_jingle2</source>
+        <target>ui_beep_jingle2</target>
+      </segment>
+      <segment id="25">
+        <source>ui_beep_jingle2</source>
+        <target>ui_beep_jingle2</target>
+      </segment>
+      <segment id="26">
+        <source>ui_beep_jingle2</source>
+        <target>ui_beep_jingle2</target>
+      </segment>
+      <segment id="93">
+        <source>sys_mru1</source>
+        <target>sys_mru1</target>
+      </segment>
+      <segment id="94">
+        <source>sys_mru1</source>
+        <target>sys_mru1</target>
+      </segment>
+      <segment id="95">
+        <source>sys_mru1</source>
+        <target>sys_mru1</target>
+      </segment>
+      <segment id="96">
+        <source>sys_mru2</source>
+        <target>sys_mru2</target>
+      </segment>
+      <segment id="97">
+        <source>sys_mru2</source>
+        <target>sys_mru2</target>
+      </segment>
+      <segment id="98">
+        <source>sys_mru2</source>
+        <target>sys_mru2</target>
+      </segment>
+      <segment id="111">
+        <source>sys_gates0</source>
+        <target>sys_gates0</target>
+      </segment>
+      <segment id="112">
+        <source>sys_gates0</source>
+        <target>sys_gates0</target>
+      </segment>
+      <segment id="113">
+        <source>sys_gates0</source>
+        <target>sys_gates0</target>
+      </segment>
+      <segment id="114">
+        <source>sys_gates1</source>
+        <target>sys_gates1</target>
+      </segment>
+      <segment id="115">
+        <source>sys_gates1</source>
+        <target>sys_gates1</target>
+      </segment>
+      <segment id="116">
+        <source>sys_gates1</source>
+        <target>sys_gates1</target>
+      </segment>
+      <segment id="117">
+        <source>sys_gates2</source>
+        <target>sys_gates2</target>
+      </segment>
+      <segment id="118">
+        <source>sys_gates2</source>
+        <target>sys_gates2</target>
+      </segment>
+      <segment id="119">
+        <source>sys_gates2</source>
+        <target>sys_gates2</target>
+      </segment>
+      <segment id="120">
+        <source>sys_gates3</source>
+        <target>sys_gates3</target>
+      </segment>
+      <segment id="121">
+        <source>sys_gates3</source>
+        <target>sys_gates3</target>
+      </segment>
+      <segment id="122">
+        <source>sys_gates3</source>
+        <target>sys_gates3</target>
+      </segment>
+      <segment id="168">
+        <source>aws_alarm3</source>
+        <target>aws_alarm3</target>
+      </segment>
+      <segment id="170">
+        <source>aws_alarm3</source>
+        <target>aws_alarm3</target>
+      </segment>
+      <segment id="171">
+        <source>aws_alarm5</source>
+        <target>aws_alarm5</target>
+      </segment>
+      <segment id="173">
+        <source>aws_alarm5</source>
+        <target>aws_alarm5</target>
+      </segment>
+      <segment id="174">
+        <source>aws_alarm7</source>
+        <target>aws_alarm7</target>
+      </segment>
+      <segment id="176">
+        <source>aws_alarm7</source>
+        <target>aws_alarm7</target>
+      </segment>
+      <segment id="194">
+        <source>Comms</source>
+        <target>通信</target>
+      </segment>
+      <segment id="199">
+        <source>Comms</source>
+        <target>通信</target>
+      </segment>
+      <segment id="207">
+        <source>Servicing</source>
+        <target>Servicing</target>
+      </segment>
+      <segment id="209">
+        <source>srvo</source>
+        <target>srvo</target>
+      </segment>
+      <segment id="210">
+        <source>srvc</source>
+        <target>srvc</target>
+      </segment>
+      <segment id="214">
+        <source>Ambience</source>
+        <target>环境</target>
+      </segment>
+      <segment id="216">
+        <source>cargo</source>
+        <target>cargo</target>
+      </segment>
+      <segment id="217">
+        <source>pass</source>
+        <target>pass</target>
+      </segment>
+      <segment id="218">
+        <source>refuel</source>
+        <target>refuel</target>
+      </segment>
+      <segment id="219">
+        <source>ship</source>
+        <target>ship</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

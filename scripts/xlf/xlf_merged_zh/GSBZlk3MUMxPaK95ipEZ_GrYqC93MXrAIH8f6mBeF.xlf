@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="GSBZlk3MUMxPaK95ipEZ_GrYqC93MXrAIH8f6mBeF">
+    <unit id="AF0C5DEFAD4B0C89" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— AF0C5DEFAD4B0C89</source>
+      </segment>
+      <segment id="31">
+        <source>1</source>
+        <target>幺</target>
+      </segment>
+      <segment id="40">
+        <source>[210 Draconis].A.IV.M1</source>
+        <target>[210 Draconis].A.IV.M1</target>
+      </segment>
+      <segment id="69">
+        <source>opc</source>
+        <target>opc</target>
+      </segment>
+      <segment id="73">
+        <source>0</source>
+        <target>洞</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="ADIBC0Eo8Z2uk4tmyILK_aMX6oeEoubY1ErJUDwbb">
+    <unit id="41C964F8C65A5412" xml:space="preserve">
+      <notes>
+        <note id="methodName">Analyze</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Analyze</source>
+      </segment>
+      <segment id="0">
+        <source>StationaryRadius is not regular</source>
+        <target>静止半径不规则</target>
+      </segment>
+      <segment id="1">
+        <source>CableSurfaceSection is not regular</source>
+        <target>缆索截面不规则</target>
+      </segment>
+      <segment id="2">
+        <source>CableTaperingRatio is not regular</source>
+        <target>缆索锥度比不规则</target>
+      </segment>
+      <segment id="3">
+        <source>CableTaperingRatio &gt; MaxCableTaperingRatio</source>
+        <target>缆索锥度比超过最大允许值</target>
+      </segment>
+      <segment id="4">
+        <source>CounterweightRadius &lt; StationaryRadius</source>
+        <target>配重半径小于静止半径</target>
+      </segment>
+      <segment id="5">
+        <source>Not within SOI</source>
+        <target>不在引力影响范围内</target>
+      </segment>
+      <segment id="6">
+        <source>CounterweightMass is not regular</source>
+        <target>配重质量不规则</target>
+      </segment>
+      <segment id="7">
+        <source>CounterweightMass &gt; MaxCounterweightMass</source>
+        <target>配重质量超过最大允许值</target>
+      </segment>
+      <segment id="8">
+        <source>SES possible at location</source>
+        <target>该位置可建设太空电梯</target>
+      </segment>
+      <segment id="9">
+        <source>null ParentBody or ParentBody.RotatingFrame</source>
+        <target>父天体或父天体旋转坐标系为空</target>
+      </segment>
+    </unit>
+    <unit id="64522AA00596D390" xml:space="preserve">
+      <notes>
+        <note id="methodName">Save</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Save</source>
+      </segment>
+      <segment id="1">
+        <source>data</source>
+        <target>data</target>
+      </segment>
+    </unit>
+    <unit id="64522AA00596D390_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="1">
+        <source>data</source>
+        <target>data</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

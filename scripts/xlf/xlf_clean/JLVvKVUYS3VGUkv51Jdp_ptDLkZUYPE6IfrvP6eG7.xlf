@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="JLVvKVUYS3VGUkv51Jdp_ptDLkZUYPE6IfrvP6eG7"><unit id="AAC46AAF69D68A83" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— AAC46AAF69D68A83</source></segment><segment id="0"><source>Role</source><target>Role</target></segment><segment id="2"><source>Name</source>
+        <target>姓名</target></segment><segment id="4"><source>Mass</source>
+        <target>质量</target></segment><segment id="8"><source>Notes</source>
+        <target>备注</target></segment><segment id="18"><source>Passenger</source>
+        <target>乘客</target></segment><segment id="20"><source>Mission</source>
+        <target>任务</target></segment><segment id="22"><source>Passenger</source>
+        <target>乘客</target></segment><segment id="25"><source>🏹 Mission</source>
+        <target>🏹 任务</target></segment><segment id="29"><source>Passenger</source>
+        <target>乘客</target></segment><segment id="31"><source>Passengers [{0}..{1}]/{2}</source>
+        <target>乘客 [{0}..{1}]/{2}</target></segment></unit><unit id="24F3646C880E76AC" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 24F3646C880E76AC</source></segment><segment id="0"><source>Skill</source><target>Skill</target></segment><segment id="2"><source>Hours</source>
+        <target>小时数</target></segment><segment id="7"><source>Academy</source>
+        <target>学院毕业</target></segment></unit><unit id="EA7C77ED3784511B" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— EA7C77ED3784511B</source></segment><segment id="0"><source>Edit crew data at Alliance stations</source><target>Edit crew data at Alliance stations</target></segment><segment id="1"><source>◭ to select an item for interaction, ◭ 🛈 for description, &amp;lt;ctrl + Z&amp;gt; to undo a previous operation</source>
+        <target>◭ 选择要交互的项目，◭ 🛈 查看描述，&amp;lt;Ctrl + Z&amp;gt; 撤销先前操作</target></segment></unit><unit id="39E3954A1DC96AFC" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 39E3954A1DC96AFC</source></segment><segment id="1"><source>Information</source><target>Information</target></segment><segment id="2"><source>Electrical</source>
+        <target>电气</target></segment><segment id="3"><source>Cryogenic</source><target>Cryogenic</target></segment><segment id="4"><source>Thermal</source>
+        <target>热控制</target></segment><segment id="5"><source>Oxygen</source><target>Oxygen</target></segment><segment id="6"><source>Deuterium</source><target>Deuterium</target></segment></unit><unit id="7ECFEF70E2621ACB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source></segment><segment id="0"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="3C7C72D3BC4F2CE1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 3C7C72D3BC4F2CE1</source></segment><segment id="5"><source>Crew 🗊</source>
+        <target>乘员 🗊</target></segment><segment id="7"><source>Flight experience skills</source>
+        <target>飞行经验技能</target></segment><segment id="9"><source>Flight 👥</source>
+        <target>飞行 👥</target></segment><segment id="11"><source>Flight experience skills</source>
+        <target>飞行经验技能</target></segment><segment id="13"><source>Engineering 🔧</source>
+        <target>工程 🔧</target></segment><segment id="15"><source>Engineering skills</source>
+        <target>工程技能</target></segment><segment id="17"><source>Guard ⛉</source>
+        <target>天警 ⛉</target></segment><segment id="19"><source>Space Guard Operations skills</source>
+        <target>天警作业技能</target></segment><segment id="21"><source>Tactical ⚔</source>
+        <target>战术 ⚔</target></segment><segment id="23"><source>Tactical skills</source>
+        <target>战术技能</target></segment><segment id="25"><source>◭ to select an item for interaction, ◭ 🛈 for description, &amp;lt;ctrl + Z&amp;gt; to undo a previous operation</source>
+        <target>◭ 选择要交互的项目，◭ 🛈 查看描述，&amp;lt;Ctrl + Z&amp;gt; 撤销先前操作</target></segment><segment id="33"><source>Edit crew data</source>
+        <target>编辑乘员数据</target></segment><segment id="37"><source>Train the selected skill for 4 hours</source>
+        <target>训练所选技能 4 小时</target></segment><segment id="41"><source>Train the selected skill for 24 hours</source>
+        <target>训练所选技能 24 小时</target></segment></unit><unit id="21F69B3E1EA4394D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 21F69B3E1EA4394D</source></segment><segment id="0"><source>Crew Data</source><target>Crew Data</target></segment><segment id="2"><source>Training hours</source>
+        <target>训练小时数</target></segment></unit></file></xliff>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="GD072lL0V89tUaARp4DV_yev7cUL0B7uFvyNgm5tE">
+    <unit id="EA3400684C3B1872" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— EA3400684C3B1872</source>
+      </segment>
+      <segment id="0">
+        <source>comms_</source>
+        <target>comms_</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

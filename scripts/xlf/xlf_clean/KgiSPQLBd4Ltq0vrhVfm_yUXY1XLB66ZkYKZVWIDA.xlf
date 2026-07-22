@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="KgiSPQLBd4Ltq0vrhVfm_yUXY1XLB66ZkYKZVWIDA"><unit id="936D82CEF102A20C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 936D82CEF102A20C</source></segment><segment id="1"><source>POWER SUPPLY</source>
+        <target>供电</target></segment><segment id="2"><source>POWER SUPPLY</source>
+        <target>供电</target></segment><segment id="4"><source>POWER SUPPLY</source>
+        <target>供电</target></segment><segment id="5"><source>POWER SUPPLY</source>
+        <target>供电</target></segment><segment id="6"><source>POWER SUPPLY</source>
+        <target>供电</target></segment><segment id="8"><source>FAN SYSTEM</source><target>FAN SYSTEM</target></segment><segment id="9"><source>FAN SYSTEM</source><target>FAN SYSTEM</target></segment><segment id="10"><source>FAN SYSTEM</source><target>FAN SYSTEM</target></segment><segment id="12"><source>CNTS FILTER</source><target>CNTS FILTER</target></segment><segment id="13"><source>CNTS FILTER</source><target>CNTS FILTER</target></segment><segment id="14"><source>CNTS FILTER</source><target>CNTS FILTER</target></segment><segment id="16"><source>H2 LEAK</source>
+        <target>氢气泄漏</target></segment><segment id="17"><source>H2 LEAK</source>
+        <target>氢气泄漏</target></segment><segment id="18"><source>H2 LEAK</source>
+        <target>氢气泄漏</target></segment><segment id="44"><source>WATER RECYCLING</source><target>WATER RECYCLING</target></segment><segment id="45"><source>WATER RECYCLING</source><target>WATER RECYCLING</target></segment><segment id="46"><source>WATER RECYCLING</source><target>WATER RECYCLING</target></segment></unit></file></xliff>

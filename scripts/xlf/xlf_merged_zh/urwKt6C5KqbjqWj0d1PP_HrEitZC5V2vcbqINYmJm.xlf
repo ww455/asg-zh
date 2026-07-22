@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="urwKt6C5KqbjqWj0d1PP_HrEitZC5V2vcbqINYmJm">
+    <unit id="67C2C55A31E3CF78" xml:space="preserve">
+      <notes>
+        <note id="methodName">LoadState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— LoadState</source>
+      </segment>
+      <segment id="3">
+        <source>][cap]</source>
+        <target>][cap]</target>
+      </segment>
+      <segment id="7">
+        <source>][ieq]</source>
+        <target>][ieq]</target>
+      </segment>
+      <segment id="11">
+        <source>][geq]</source>
+        <target>][geq]</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

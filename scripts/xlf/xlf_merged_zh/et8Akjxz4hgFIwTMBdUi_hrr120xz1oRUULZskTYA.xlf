@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="et8Akjxz4hgFIwTMBdUi_hrr120xz1oRUULZskTYA">
+    <unit id="D72895029F4BAD95" xml:space="preserve">
+      <notes>
+        <note id="methodName">SetParameters</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— SetParameters</source>
+      </segment>
+      <segment id="3">
+        <source>undefined initial position</source>
+        <target>未定义 initial position</target>
+      </segment>
+      <segment id="5">
+        <source>undefined direction vector</source>
+        <target>未定义 direction vector</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

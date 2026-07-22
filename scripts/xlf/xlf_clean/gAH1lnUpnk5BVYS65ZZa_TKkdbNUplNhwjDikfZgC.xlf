@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="gAH1lnUpnk5BVYS65ZZa_TKkdbNUplNhwjDikfZgC"><unit id="10C1B204A231B847" xml:space="preserve"><notes><note id="methodName">FrameUpdate</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FrameUpdate</source></segment><segment id="1"><source>⨺ = select translation mode
+◭ = Set OTC Flare (r, α, z) parameters</source>
+        <target>⨺ = 选择平移模式
+◭ = 按轨管指令调定消速 (r, α, z) 参数</target></segment><segment id="2"><source>⨺ = select translation mode
+◭ = Set OTC PATH ▸rαz translation parameters</source>
+        <target>⨺ = 选择平移模式
+◭ = 按轨管指令调定路径 ▸rαz 平移参数</target></segment><segment id="3"><source>⨺ = select translation mode
+◭ = Set OTC PATH z▸rα translation parameters</source>
+        <target>⨺ = 选择平移模式
+◭ = 按轨管指令调定路径 z▸rα 平移参数</target></segment><segment id="4"><source>⨺ = select translation mode
+◭ = Set OTC PATH ▸ DIP parameters</source>
+        <target>⨺ = 选择平移模式
+◭ = 按轨管指令调定路径 ▸ 停泊点参数</target></segment><segment id="5"><source>⨺ = select translation mode
+◭ = set (r,α,z) target to current location</source>
+        <target>⨺ = 选择平移模式
+◭ = 将当前位置设为目标 (r,α,z)</target></segment><segment id="6"><source>⨺ = select translation mode
+◭ = set (r,α,z) target to current location</source>
+        <target>⨺ = 选择平移模式
+◭ = 将当前位置设为目标 (r,α,z)</target></segment><segment id="7"><source>⨺ = select translation mode
+◭ = Set OTC Dep. Burn (Crs, Slp, ΔV) parameters</source>
+        <target>⨺ = 选择平移模式
+◭ = 按轨管指令调定离港点火 (航向, 坡度, ΔV) 参数</target></segment></unit><unit id="7F3C50E145C4917C" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7F3C50E145C4917C</source></segment><segment id="7"><source>ETE</source>
+        <target>预计航路时间</target></segment><segment id="13"><source>ETE</source>
+        <target>预计航路时间</target></segment><segment id="19"><source>ETE</source>
+        <target>预计航路时间</target></segment><segment id="23"><source>⤯εp</source>
+        <target>位偏</target></segment><segment id="25"><source>slp</source>
+        <target>坡度</target></segment><segment id="28"><source>⤯εt</source>
+        <target>时偏</target></segment><segment id="30"><source>⤰εp</source>
+        <target>位偏</target></segment><segment id="32"><source>slp</source>
+        <target>坡度</target></segment><segment id="34"><source>⤰εt</source>
+        <target>时偏</target></segment><segment id="44"><source>v → 0</source>
+        <target>速度 → 0</target></segment><segment id="45"><source>∆p</source>
+        <target>位移</target></segment><segment id="48"><source>∆t</source>
+        <target>需时</target></segment><segment id="50"><source>v |⚓</source>
+        <target>对 ⚓</target></segment><segment id="56"><source>⚠ path ETA discrepancy</source>
+        <target>⚠ 路径预达时间不一致</target></segment><segment id="75"><source>NO NAV DATA</source>
+        <target>无导航数据</target></segment></unit><unit id="9DF765A1B2FF0DC1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 9DF765A1B2FF0DC1</source></segment><segment id="2"><source>crs→ </source><target>crs→ </target></segment><segment id="4"><source>slp→ </source><target>slp→ </target></segment></unit><unit id="F7119B26245DF77B" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— F7119B26245DF77B</source></segment><segment id="1"><source>Port </source><target>Port </target></segment><segment id="2"><source>State??</source>
+        <target>状态??</target></segment><segment id="3"><source>Locked ∇</source>
+        <target>已锁定 ∇</target></segment><segment id="8"><source>⌖ DIP</source>
+        <target>⌖ 停泊</target></segment><segment id="10"><source>⌖ DIP</source>
+        <target>⌖ 停泊</target></segment><segment id="12"><source>ATT ●</source>
+        <target>姿控 ●</target></segment><segment id="13"><source>ATT ○</source>
+        <target>姿控 ○</target></segment><segment id="14"><source>DCK PRT ●</source>
+        <target>对接口 ●</target></segment><segment id="15"><source>DCK PRT ○</source>
+        <target>对接口 ○</target></segment><segment id="18"><source>Port ##</source>
+        <target>对接口 ##</target></segment></unit><unit id="231BA11C891D126D" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 231BA11C891D126D</source></segment><segment id="0"><source>DIR ▸rαz</source><target>DIR ▸rαz</target></segment><segment id="1"><source>PATH ▸rαz</source>
+        <target>路径 ▸rαz</target></segment><segment id="2"><source>PATH ▸z▸rα</source>
+        <target>路径 ▸z▸rα</target></segment><segment id="3"><source>DIR ▸DIP</source>
+        <target>直飞 ▸停泊点</target></segment><segment id="4"><source>PATH ▸DIP</source>
+        <target>路径 ▸停泊点</target></segment><segment id="5"><source>PATH ▸z▸DIP</source>
+        <target>路径 ▸z▸停泊点</target></segment></unit><unit id="2757F3044FF4B004" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 2757F3044FF4B004</source></segment><segment id="2"><source>v→ --</source>
+        <target>转移速度 --</target></segment><segment id="3"><source>v→ --</source>
+        <target>转移速度 --</target></segment></unit><unit id="A09287A46E6FB944" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— A09287A46E6FB944</source></segment><segment id="11"><source>Set 📡</source>
+        <target>设定 📡</target></segment><segment id="12"><source>Close</source>
+        <target>关闭</target></segment><segment id="22"><source>OFF</source>
+        <target>关闭</target></segment><segment id="23"><source>RX</source>
+        <target>收</target></segment><segment id="24"><source>RX+TX</source>
+        <target>收+发</target></segment><segment id="28"><source>OFF</source>
+        <target>关闭</target></segment><segment id="29"><source>RX</source>
+        <target>收</target></segment><segment id="30"><source>RX+TX</source>
+        <target>收+发</target></segment><segment id="33"><source>All Comms OFF</source>
+        <target>所有通信组件关</target></segment><segment id="35"><source>No flight restrictions</source>
+        <target>无飞行限制</target></segment><segment id="42"><source>??</source><target>??</target></segment><segment id="45"><source>No flight restrictions</source>
+        <target>无飞行限制</target></segment><segment id="52"><source>??</source><target>??</target></segment><segment id="55"><source>Undefined flight restrictions</source>
+        <target>未定义飞行限制</target></segment></unit><unit id="CD0CAB4D8F5965DC" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— CD0CAB4D8F5965DC</source></segment><segment id="0"><source>Information</source><target>Information</target></segment><segment id="2"><source>Warning</source><target>Warning</target></segment><segment id="3"><source>Error</source>
+        <target>错误</target></segment><segment id="4"><source>Electrical</source>
+        <target>电气</target></segment><segment id="5"><source>Helium</source><target>Helium</target></segment><segment id="6"><source>Cryogenic</source><target>Cryogenic</target></segment><segment id="7"><source>Deuterium</source><target>Deuterium</target></segment><segment id="8"><source>Thermal</source>
+        <target>热控制</target></segment></unit><unit id="7ECFEF70E2621ACB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source></segment><segment id="0"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="BD3D09131F8D5446" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— BD3D09131F8D5446</source></segment><segment id="9"><source>$CLR$</source>
+        <target>$清空$</target></segment><segment id="12"><source>Select / Clear anchor object</source>
+        <target>选择 / 清空锚点对象</target></segment><segment id="16"><source>Comms: request navigation data
+(⨺: select unit+slot)</source>
+        <target>通信：请求导航数据
+（⨺：选择通信组件与槽位）</target></segment><segment id="20"><source>⨺ = target velocity</source>
+        <target>⨺ = 目标速度</target></segment><segment id="22"><source>STOP ▲</source>
+        <target>停止 ▲</target></segment><segment id="24"><source>Engage [stop and hold at v=0 position]</source>
+        <target>接通【停止并保持于速度 = 0 时的位置】</target></segment><segment id="26"><source>FREE △</source>
+        <target>滑行 △</target></segment><segment id="28"><source>Arm [Free Flight] (no control)</source>
+        <target>预位【自由滑行】（无控滑行）</target></segment><segment id="30"><source>⨺ = set target [r] (distance from origin in the reference plane)
+LMB = toggle between 1 m and 100 m increments</source>
+        <target>⨺ = 设定目标【r】（参考平面上距原点的距离）
+鼠标左键 = 切换调节步长为 1 m 或 100 m</target></segment><segment id="32"><source>⨺ = set target [α] (angle from 0° - the prograde direction - in the reference plane)
+LMB = toggle between 0.5° and 10° increments</source>
+        <target>⨺ = 设定目标【α】（参考平面上自 0° - 即顺向，顺时针转过的角度）
+鼠标左键 = 切换调节步长为 0.5° 或 10°</target></segment><segment id="34"><source>⨺ = set target [z] (altitude w.r.t the reference plane)
+LMB = toggle between 1 m and 100 m increments</source>
+        <target>⨺ = 设定目标【z】（相对于参考平面的高度）
+鼠标左键 = 切换调节步长为 1 m 或 100 m</target></segment><segment id="36"><source>⨺ = set departure [∆V], ◭ = toggle x 5 m/s increments</source>
+        <target>⨺ = 设定离港【∆V】，◭ = 切换调节步长为 x 5 m/s</target></segment><segment id="38"><source>⨺ = set departure [Course°], ◭ = toggle 10° increments</source>
+        <target>⨺ = 设定离港【航向°】，◭ = 切换调节步长为 10°</target></segment><segment id="40"><source>⨺ = set departure [Slope°], ◭ = toggle 10° increments</source>
+        <target>⨺ = 设定离港【坡度°】，◭ = 切换调节步长为 10°</target></segment><segment id="42"><source>⨺ = target port index</source>
+        <target>⨺ = 目标对接口序号</target></segment><segment id="44"><source>⨺ = select translation mode
+◭ = set (r,α,z) target to current location</source>
+        <target>⨺ = 选择平移模式
+◭ = 将当前位置设为目标 (r,α,z)</target></segment><segment id="48"><source>Arm [selected translation mode]</source>
+        <target>预位【选定的平移模式】</target></segment><segment id="52"><source>Arm [Dock to port]</source>
+        <target>预位【对接此对接口】</target></segment><segment id="56"><source>Set (r,α,z) to current position (∇.r,∇.α,∇.z)</source>
+        <target>将 (r,α,z) 设为当前位置 (∇.r,∇.α,∇.z)</target></segment><segment id="58"><source>Glide</source>
+        <target>滑行</target></segment><segment id="60"><source>Glide mode: display the projected arrival at the flaring zone</source>
+        <target>滑行模式：显示抵达消速区时的预测轨迹</target></segment></unit><unit id="62028316BC229EB4" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 62028316BC229EB4</source></segment><segment id="0"><source>§ ⚓? aaBB.IVI.M32.123.22 §</source><target>§ ⚓? aaBB.IVI.M32.123.22 §</target></segment><segment id="8"><source>§v→ 888.8 m/s§</source>
+        <target>§转移速度 888.8 m/s§</target></segment><segment id="10"><source>Mode</source>
+        <target>模式</target></segment><segment id="12"><source>§PATH ▸z▸[rα/DIP]§</source>
+        <target>§路径 ▸z▸[rα/停泊点]§</target></segment><segment id="34"><source>§⚠ path ETA discrepancy§</source><target>§⚠ path ETA discrepancy§</target></segment><segment id="36"><source>§ETE</source>
+        <target>§航时</target></segment><segment id="44"><source>§⤯εt and error message ########§</source><target>§⤯εt and error message ########§</target></segment><segment id="48"><source>v |⚓</source>
+        <target>对 ⚓</target></segment><segment id="52"><source>v |⥀</source>
+        <target>对⥀</target></segment><segment id="56"><source>v → 0</source>
+        <target>速度 → 0</target></segment><segment id="58"><source>∆p</source>
+        <target>位移</target></segment><segment id="62"><source>∆t</source>
+        <target>需时</target></segment></unit><unit id="FEAB4868F2E05695" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FEAB4868F2E05695</source></segment><segment id="0"><source>§Port #88§</source><target>§Port #88§</target></segment><segment id="2"><source>$§Passenger§§</source><target>$§Passenger§§</target></segment><segment id="4"><source>$§Engaged§§</source><target>$§Engaged§§</target></segment><segment id="6"><source>$# DIP.88 ○§</source>
+        <target>$# 停泊点.88 ○§</target></segment><segment id="8"><source>$ATT ○§</source>
+        <target>$姿控 ○§</target></segment><segment id="10"><source>$DCK PRT ○§</source><target>$DCK PRT ○§</target></segment></unit><unit id="E66F47FD4C5786A9" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E66F47FD4C5786A9</source></segment><segment id="2"><source>crs</source>
+        <target>航向</target></segment><segment id="4"><source>slp</source>
+        <target>坡度</target></segment><segment id="8"><source>§crs→ -888.8°§</source>
+        <target>§航向→ -888.8°§</target></segment><segment id="10"><source>§slp→ -888.8 °§</source>
+        <target>§坡度→ -888.8 °§</target></segment></unit></file></xliff>

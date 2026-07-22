@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="MY4segT9Daa7RqIKjmYM_MYSHi6T9hvFbIJMcJQpl">
+    <unit id="1B4A3127F99E9A73" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 1B4A3127F99E9A73</source>
+      </segment>
+      <segment id="5">
+        <source>globe</source>
+        <target>球体</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

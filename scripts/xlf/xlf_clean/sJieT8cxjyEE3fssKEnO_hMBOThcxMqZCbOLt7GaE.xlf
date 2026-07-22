@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?><xliff srcLang="en-us" trgLang="zh-cn" version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0"><file id="sJieT8cxjyEE3fssKEnO_hMBOThcxMqZCbOLt7GaE"><unit id="C2B36CC804129978" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— C2B36CC804129978</source></segment><segment id="0"><source>No update</source><target>No update</target></segment><segment id="1"><source>Out of propellant mass</source>
+        <target>推进剂耗尽</target></segment><segment id="2"><source>Long final leg</source>
+        <target>末航节过长</target></segment><segment id="3"><source>Stable orbit</source>
+        <target>稳定轨道</target></segment><segment id="4"><source>Max number of legs</source>
+        <target>航节数过多</target></segment><segment id="5"><source>Reached exit-condition time</source>
+        <target>达到退出条件时间</target></segment><segment id="6"><source>Escaping exit-condition body</source>
+        <target>从退出条件天体逃逸</target></segment><segment id="7"><source>Escaping exit-condition body (encounter)</source>
+        <target>从退出条件天体逃逸（交会）</target></segment><segment id="8"><source>Flew exit-condition maneuver</source>
+        <target>执行退出条件机动</target></segment><segment id="9"><source>Escaping system</source>
+        <target>从星系逃逸</target></segment><segment id="10"><source>Max num ∫ time</source>
+        <target>数值 ∫ 时间过长</target></segment><segment id="11"><source>Impact (body)</source>
+        <target>撞击（天体）</target></segment><segment id="12"><source>Impact (ring)</source>
+        <target>撞击（星环）</target></segment><segment id="13"><source>On ring near target</source>
+        <target>抵达目标附近星环</target></segment><segment id="14"><source>Invalid maneuver</source>
+        <target>非法机动</target></segment><segment id="15"><source>Inconsistent jump</source>
+        <target>跳跃不一致</target></segment><segment id="16"><source>Stopped on failed jump</source>
+        <target>因跳跃失败中止</target></segment><segment id="17"><source>System topology error</source>
+        <target>星系拓扑错误</target></segment><segment id="18"><source>Ship mass integration error</source>
+        <target>飞船质量积分错误</target></segment><segment id="19"><source>Undefined</source>
+        <target>未定义</target></segment><segment id="20"><source>Ship model not initialized</source>
+        <target>飞船模型未初始化</target></segment></unit></file></xliff>

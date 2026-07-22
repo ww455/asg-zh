@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="SlNUbiXQKunZ6iNZoqQR_ELE9gTXQVvZWbClIRPWD"><unit id="0EDEC448401CAA72" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 0EDEC448401CAA72</source></segment><segment id="5"><source>Incoming Conditions [{0}..{1}] / {2}</source>
+        <target>新状况 [{0}..{1}] / {2}</target></segment><segment id="6"><source>Incoming Conditions: CLEAR</source>
+        <target>新状况：无</target></segment></unit><unit id="138825EE5BB353C1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 138825EE5BB353C1</source></segment><segment id="4"><source>Ongoing Conditions [{0}..{1}] / {2}</source>
+        <target>当前状况 [{0}..{1}] / {2}</target></segment><segment id="5"><source>Ongoing Conditions: CLEAR</source>
+        <target>当前状况：无</target></segment></unit><unit id="AD9A0B2EDDD5849D" xml:space="preserve"><notes><note id="methodName">SaveState</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— SaveState</source></segment><segment id="0"><source>opacity</source><target>opacity</target></segment></unit><unit id="AD9A0B2EDDD5849D_1" xml:space="preserve"><notes><note id="methodName">LoadState</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— LoadState</source></segment><segment id="0"><source>opacity</source><target>opacity</target></segment></unit><unit id="8A55C31E0CAE86B8" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 8A55C31E0CAE86B8</source></segment><segment id="0"><source>Information</source><target>Information</target></segment><segment id="1"><source>Electrical</source>
+        <target>电气</target></segment><segment id="3"><source>Warning</source><target>Warning</target></segment><segment id="4"><source>Error</source>
+        <target>错误</target></segment></unit><unit id="7ECFEF70E2621ACB" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7ECFEF70E2621ACB</source></segment><segment id="0"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="7AE4FD28E3D7A513" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 7AE4FD28E3D7A513</source></segment><segment id="6"><source>WARNING</source>
+        <target>主 警 告</target></segment><segment id="8"><source>Reset the Master Warning notification</source>
+        <target>重置主警告通知</target></segment><segment id="10"><source>CAUTION</source>
+        <target>主 警 诫</target></segment><segment id="12"><source>Reset the Master Caution notification</source>
+        <target>重置主警诫通知</target></segment><segment id="17"><source>Docked Inhibit
+⚠ places the monitoring system into the DOCKED configuration ⚠</source>
+        <target>停靠抑制
+⚠ 将监控系统设为【停靠】配置 ⚠</target></segment><segment id="22"><source>Master Inhibit
+⚠ suppresses the audio warnings and the auto timewarp resets ⚠</source>
+        <target>主抑制
+⚠ 抑制声音警告，且不自动停止时间加速 ⚠</target></segment></unit><unit id="D5CE5896169BEF53" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D5CE5896169BEF53</source></segment><segment id="0"><source>Centralized Systems Monitoring</source><target>Centralized Systems Monitoring</target></segment></unit></file></xliff>

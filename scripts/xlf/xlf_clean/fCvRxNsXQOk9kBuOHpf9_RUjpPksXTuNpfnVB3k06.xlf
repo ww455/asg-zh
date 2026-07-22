@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="fCvRxNsXQOk9kBuOHpf9_RUjpPksXTuNpfnVB3k06"><unit id="FF4BDE444E290BB6" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FF4BDE444E290BB6</source></segment><segment id="29"><source>ESS Energy [MJ]</source>
+        <target>重要电源储能 [MJ]</target></segment><segment id="30"><source>CM LN2 [kg]</source>
+        <target>乘员舱液氮 [kg]</target></segment><segment id="31"><source>CM LO2 [kg]</source>
+        <target>乘员舱液氧 [kg]</target></segment><segment id="32"><source>Water [kg]</source>
+        <target>水 [kg]</target></segment><segment id="35"><source>Supplies</source>
+        <target>物资</target></segment><segment id="37"><source>Medical Supplies [kg]</source>
+        <target>医疗用品 [kg]</target></segment><segment id="39"><source>Supplies</source>
+        <target>物资</target></segment><segment id="41"><source>Pharmaceuticals [kg]</source>
+        <target>药品 [kg]</target></segment><segment id="43"><source>Supplies</source>
+        <target>物资</target></segment><segment id="45"><source>Hygiene Supplies [kg]</source>
+        <target>卫生用品 [kg]</target></segment><segment id="47"><source>Supplies</source>
+        <target>物资</target></segment><segment id="49"><source>WMU Filters [kg]</source>
+        <target>WMU 滤芯 [kg]</target></segment><segment id="51"><source>Supplies</source>
+        <target>物资</target></segment><segment id="53"><source>WMU Chemicals [kg]</source>
+        <target>WMU 化学品 [kg]</target></segment><segment id="55"><source>Supplies</source>
+        <target>物资</target></segment><segment id="57"><source>ARU Filters [kg]</source>
+        <target>ARU 滤芯 [kg]</target></segment><segment id="59"><source>Supplies</source>
+        <target>物资</target></segment><segment id="61"><source>Water Filters [kg]</source>
+        <target>水滤芯 [kg]</target></segment><segment id="63"><source>Supplies</source>
+        <target>物资</target></segment><segment id="65"><source>Water Sanitizers [kg]</source>
+        <target>水消毒剂 [kg]</target></segment><segment id="67"><source>Supplies</source>
+        <target>物资</target></segment><segment id="69"><source>Food Kits [kg]</source>
+        <target>食品包 [kg]</target></segment><segment id="71"><source>Supplies</source>
+        <target>物资</target></segment><segment id="73"><source>LiOH [kg]</source>
+        <target>氢氧化锂 [kg]</target></segment><segment id="75"><source>Supplies</source>
+        <target>物资</target></segment><segment id="77"><source>Fire Suppression</source>
+        <target>灭火剂</target></segment><segment id="79"><source>Supplies</source>
+        <target>物资</target></segment><segment id="81"><source>Sealant [kg]</source>
+        <target>密封套件 [kg]</target></segment><segment id="83"><source>Supplies</source>
+        <target>物资</target></segment><segment id="85"><source>EMER O2 [kg]</source>
+        <target>应急氧烛 [kg]</target></segment><segment id="87"><source>Supplies</source>
+        <target>物资</target></segment><segment id="89"><source>CM🔧 Supplies [kg]</source>
+        <target>乘员舱🔧 物资 [kg]</target></segment></unit></file></xliff>

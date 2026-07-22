@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="uOdid4Exqi5GBSJD3kVx_VXcbnkExb7oj5R9qeGXM">
+    <unit id="E8D6414BA6D3215A" xml:space="preserve">
+      <notes>
+        <note id="methodName">CheckDesc</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— CheckDesc</source>
+      </segment>
+      <segment id="16">
+        <source>. Call ComputeNumDrawInstances</source>
+        <target>调用 ComputeNumDrawInstances</target>
+      </segment>
+    </unit>
+    <unit id="4B33A7E69EDF0FBB" xml:space="preserve">
+      <notes>
+        <note id="methodName">GenerateSectionNormals</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— GenerateSectionNormals</source>
+      </segment>
+      <segment id="1">
+        <source>Collapsed prev edge i = </source>
+        <target>Collapsed prev edge i = </target>
+      </segment>
+      <segment id="3">
+        <source>Collapsed prev edge i = </source>
+        <target>Collapsed prev edge i = </target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

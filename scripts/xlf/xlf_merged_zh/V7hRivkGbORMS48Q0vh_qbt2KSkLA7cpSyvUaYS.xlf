@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="V7hRivkGbORMS48Q0vh_qbt2KSkLA7cpSyvUaYS">
+    <unit id="11D6A867134FF6A6" xml:space="preserve">
+      <notes>
+        <note id="methodName">Enter</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Enter</source>
+      </segment>
+      <segment id="0">
+        <source>Shutting down audio, </source>
+        <target>Shutting 下 audio,</target>
+      </segment>
+      <segment id="1">
+        <source> reported dropouts (after loading sequence)</source>
+        <target>reported dropouts (after 加载中 sequence)</target>
+      </segment>
+    </unit>
+    <unit id="62BAD4FE9AA7BC29" xml:space="preserve">
+      <notes>
+        <note id="methodName">Update</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Update</source>
+      </segment>
+      <segment id="0">
+        <source>Leaving simulation state</source>
+        <target>正在退出模拟状态</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

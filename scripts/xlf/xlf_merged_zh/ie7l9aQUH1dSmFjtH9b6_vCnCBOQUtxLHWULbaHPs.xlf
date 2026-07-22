@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="ie7l9aQUH1dSmFjtH9b6_vCnCBOQUtxLHWULbaHPs">
+    <unit id="EC3FD066093F2C4B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— EC3FD066093F2C4B</source>
+      </segment>
+      <segment id="1">
+        <source>Roles</source>
+        <target>Roles</target>
+      </segment>
+      <segment id="3">
+        <source>NPC Ship</source>
+        <target>NPC 飞船</target>
+      </segment>
+    </unit>
+    <unit id="6BD52B204F5B4CFF" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 6BD52B204F5B4CFF</source>
+      </segment>
+      <segment id="0">
+        <source>renderer</source>
+        <target>renderer</target>
+      </segment>
+    </unit>
+    <unit id="C6C531DA8538CBC2" xml:space="preserve">
+      <notes>
+        <note id="methodName">OpSave</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— OpSave</source>
+      </segment>
+      <segment id="3">
+        <source>opfm</source>
+        <target>opfm</target>
+      </segment>
+      <segment id="5">
+        <source>log.</source>
+        <target>log.</target>
+      </segment>
+      <segment id="6">
+        <source>opRP.</source>
+        <target>opRP.</target>
+      </segment>
+      <segment id="7">
+        <source>trj.</source>
+        <target>trj.</target>
+      </segment>
+      <segment id="8">
+        <source>comms.</source>
+        <target>comms.</target>
+      </segment>
+      <segment id="9">
+        <source>flt.</source>
+        <target>flt.</target>
+      </segment>
+      <segment id="10">
+        <source>sys.</source>
+        <target>sys.</target>
+      </segment>
+    </unit>
+    <unit id="9C2D4DD83EF41E8D" xml:space="preserve">
+      <notes>
+        <note id="methodName">OpTryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— OpTryLoad</source>
+      </segment>
+      <segment id="3">
+        <source>opfm</source>
+        <target>opfm</target>
+      </segment>
+      <segment id="5">
+        <source>log.</source>
+        <target>log.</target>
+      </segment>
+      <segment id="6">
+        <source>opRP.</source>
+        <target>opRP.</target>
+      </segment>
+      <segment id="7">
+        <source>trj.</source>
+        <target>trj.</target>
+      </segment>
+      <segment id="8">
+        <source>comms.</source>
+        <target>comms.</target>
+      </segment>
+      <segment id="9">
+        <source>flt.</source>
+        <target>flt.</target>
+      </segment>
+      <segment id="10">
+        <source>sys.</source>
+        <target>sys.</target>
+      </segment>
+      <segment id="14">
+        <source>🡅 Reload 🡅</source>
+        <target>🡅 重新加载 🡅</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

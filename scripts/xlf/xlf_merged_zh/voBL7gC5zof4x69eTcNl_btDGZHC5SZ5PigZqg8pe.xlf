@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="voBL7gC5zof4x69eTcNl_btDGZHC5SZ5PigZqg8pe">
+    <unit id="E0585E6F773848AA" xml:space="preserve">
+      <notes>
+        <note id="methodName">SaveState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— SaveState</source>
+      </segment>
+      <segment id="0">
+        <source>ind</source>
+        <target>ind</target>
+      </segment>
+      <segment id="1">
+        <source>ieq</source>
+        <target>ieq</target>
+      </segment>
+      <segment id="2">
+        <source>geq</source>
+        <target>geq</target>
+      </segment>
+    </unit>
+    <unit id="0753A3C49D7331EE" xml:space="preserve">
+      <notes>
+        <note id="methodName">LoadState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— LoadState</source>
+      </segment>
+      <segment id="0">
+        <source>ind</source>
+        <target>ind</target>
+      </segment>
+      <segment id="3">
+        <source>][cap]</source>
+        <target>][cap]</target>
+      </segment>
+      <segment id="4">
+        <source>ieq</source>
+        <target>ieq</target>
+      </segment>
+      <segment id="7">
+        <source>][ieq]</source>
+        <target>][ieq]</target>
+      </segment>
+      <segment id="8">
+        <source>geq</source>
+        <target>geq</target>
+      </segment>
+      <segment id="11">
+        <source>][geq]</source>
+        <target>][geq]</target>
+      </segment>
+      <segment id="15">
+        <source>][iPrev]</source>
+        <target>][iPrev]</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

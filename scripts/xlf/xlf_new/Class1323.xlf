@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?><xliff srcLang="en-us" trgLang="zh-cn" version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0"><file id="Class1323"><unit id="654627A9B2C0627A" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 654627A9B2C0627A</source></segment><segment id="0"><source>UI.Blue</source><target>UI.Blue</target></segment><segment id="1"><source>UI.Green</source><target>UI.Green</target></segment><segment id="2"><source>{0}.scratchPadScreen</source><target>{0}.scratchPadScreen</target></segment><segment id="3"><source>{0}.scratchPadText</source><target>{0}.scratchPadText</target></segment><segment id="4"><source>SegoeUISymbol.Regular.12</source><target>SegoeUISymbol.Regular.12</target></segment><segment id="5"><source>Solid.White</source><target>Solid.White</target></segment><segment id="6"><source>###############################
+###############################</source><target>###############################
+###############################</target></segment><segment id="7"><source>{0}.set1Button</source><target>{0}.set1Button</target></segment><segment id="8"><source>warp
+= 1</source><target>warp
+= 1</target></segment><segment id="9"><source>SegoeUISymbol.Regular.12</source><target>SegoeUISymbol.Regular.12</target></segment><segment id="10"><source>set time warp = 1</source><target>set time warp = 1</target></segment><segment id="11"><source>{0}.mult10Button</source><target>{0}.mult10Button</target></segment><segment id="12"><source>warp
+×10</source><target>warp
+×10</target></segment><segment id="13"><source>SegoeUISymbol.Regular.12</source><target>SegoeUISymbol.Regular.12</target></segment><segment id="14"><source>time warp = time warp ×10</source><target>time warp = time warp ×10</target></segment><segment id="15"><source>{0}.div10Button</source><target>{0}.div10Button</target></segment><segment id="16"><source>warp
+÷10</source><target>warp
+÷10</target></segment><segment id="17"><source>SegoeUISymbol.Regular.12</source><target>SegoeUISymbol.Regular.12</target></segment><segment id="18"><source>time warp = time warp ÷10</source><target>time warp = time warp ÷10</target></segment><segment id="19"><source>{0}.trackParentButton</source><target>{0}.trackParentButton</target></segment><segment id="20"><source>△ track
+parent object</source><target>△ track
+parent object</target></segment><segment id="21"><source>SegoeUISymbol.Regular.12</source><target>SegoeUISymbol.Regular.12</target></segment><segment id="22"><source>change camera tracking to parent object in system</source><target>change camera tracking to parent object in system</target></segment></unit><unit id="CA7BC779B9172344" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— CA7BC779B9172344</source></segment><segment id="0"><source>simTime = {0:%h}h {0:%m}m {0:%s}s
+time warp = x {1}</source><target>simTime = {0:%h}h {0:%m}m {0:%s}s
+time warp = x {1}</target></segment><segment id="1"><source>simTime = {0:%d}d {0:%h}h {0:%m}m {0:%s}s
+time warp = x {1}</source><target>simTime = {0:%d}d {0:%h}h {0:%m}m {0:%s}s
+time warp = x {1}</target></segment><segment id="2"><source>simTime = {0:f0}y {1:%d}d {1:%h}h {1:%m}m {1:%s}s
+time warp = x {2}</source><target>simTime = {0:f0}y {1:%d}d {1:%h}h {1:%m}m {1:%s}s
+time warp = x {2}</target></segment></unit></file></xliff>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="WgUjYO0HThfSWvmKeLrl_GgXKPp0Hk2l0koF7j7a2">
+    <unit id="15D8426A78CED37A" xml:space="preserve">
+      <notes>
+        <note id="methodName">Save</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Save</source>
+      </segment>
+      <segment id="1">
+        <source>dnm</source>
+        <target>dnm</target>
+      </segment>
+      <segment id="2">
+        <source>insts</source>
+        <target>insts</target>
+      </segment>
+      <segment id="5">
+        <source>avars</source>
+        <target>avars</target>
+      </segment>
+      <segment id="7">
+        <source>svars</source>
+        <target>svars</target>
+      </segment>
+      <segment id="11">
+        <source>prms</source>
+        <target>prms</target>
+      </segment>
+    </unit>
+    <unit id="17BB693580899ABA" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="1">
+        <source>dnm</source>
+        <target>dnm</target>
+      </segment>
+      <segment id="2">
+        <source>avars</source>
+        <target>avars</target>
+      </segment>
+      <segment id="4">
+        <source>svars</source>
+        <target>svars</target>
+      </segment>
+      <segment id="6">
+        <source>insts</source>
+        <target>insts</target>
+      </segment>
+      <segment id="11">
+        <source>prms</source>
+        <target>prms</target>
+      </segment>
+    </unit>
+    <unit id="B0DF57AC4DF7DAE7" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— B0DF57AC4DF7DAE7</source>
+      </segment>
+      <segment id="0">
+        <source>insts_</source>
+        <target>insts_</target>
+      </segment>
+      <segment id="2">
+        <source>svars_</source>
+        <target>svars_</target>
+      </segment>
+      <segment id="5">
+        <source>prms</source>
+        <target>prms</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

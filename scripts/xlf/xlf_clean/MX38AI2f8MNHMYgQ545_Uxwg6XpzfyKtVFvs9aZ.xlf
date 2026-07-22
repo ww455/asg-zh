@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="MX38AI2f8MNHMYgQ545_Uxwg6XpzfyKtVFvs9aZ"><unit id="76827316DB956A73" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 76827316DB956A73</source></segment><segment id="1"><source>Glossary pre-dimensioning line ##############</source><target>Glossary pre-dimensioning line ##############</target></segment></unit><unit id="3B0CF9C3989612A5" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 3B0CF9C3989612A5</source></segment><segment id="5"><source>Glossary [y]</source>
+        <target>术语表(Y)</target></segment><segment id="7"><source>Checklists [</source>
+        <target>检查单(</target></segment><segment id="9"><source>👥 Management [c]</source>
+        <target>👥 乘员管理(C)</target></segment><segment id="10"><source>🏹 Mission [m]</source>
+        <target>🏹 任务(M)</target></segment><segment id="11"><source>Save</source>
+        <target>保存</target></segment><segment id="12"><source>Load</source>
+        <target>加载</target></segment><segment id="13"><source>Resume session</source>
+        <target>恢复上次会话</target></segment><segment id="14"><source>Checklists opacity </source><target>Checklists opacity </target></segment><segment id="15"><source>Nav panels opacity </source><target>Nav panels opacity </target></segment><segment id="16"><source>Quit [ctrl]+[q]</source>
+        <target>退出(Ctrl+Q)</target></segment><segment id="17"><source>Close</source>
+        <target>关闭</target></segment></unit><unit id="EA91B6EB23D0A8A2" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— EA91B6EB23D0A8A2</source></segment><segment id="1"><source>Warning</source><target>Warning</target></segment><segment id="2"><source>Information</source><target>Information</target></segment><segment id="4"><source>Deuterium</source><target>Deuterium</target></segment></unit><unit id="E21FABD660FCCB73" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— E21FABD660FCCB73</source></segment><segment id="4"><source>To helm station &amp;lt;F1&amp;gt;</source>
+        <target>进入驾驶台 &amp;lt;F1&amp;gt;</target></segment><segment id="8"><source>To engineering station &amp;lt;F2&amp;gt;</source>
+        <target>进入工程站 &amp;lt;F2&amp;gt;</target></segment><segment id="12"><source>To navigation station &amp;lt;F3&amp;gt;</source>
+        <target>进入导航站 &amp;lt;F3&amp;gt;</target></segment><segment id="16"><source>To comms and sensors station &amp;lt;F4&amp;gt;</source>
+        <target>进入通信与传感器站 &amp;lt;F4&amp;gt;</target></segment><segment id="20"><source>To operations station &amp;lt;F5&amp;gt;</source>
+        <target>进入运维站 &amp;lt;F5&amp;gt;</target></segment><segment id="24"><source>External view &amp;lt;F6&amp;gt;</source>
+        <target>外部视角 &amp;lt;F6&amp;gt;</target></segment><segment id="28"><source>Crew management panel &amp;lt;c&amp;gt;</source>
+        <target>乘员管理面板 &amp;lt;C&amp;gt;</target></segment><segment id="32"><source>Mission execution panel &amp;lt;m&amp;gt;</source>
+        <target>任务执行面板 &amp;lt;C&amp;gt;</target></segment></unit><unit id="D27C2F9538C4F71B" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— D27C2F9538C4F71B</source></segment><segment id="2"><source>##year 888 day ggg 24▸60▸88.8##</source><target>##year 888 day ggg 24▸60▸88.8##</target></segment><segment id="4"><source>Pause / x1 time rate</source>
+        <target>暂停 / ×1 时间流速</target></segment><segment id="8"><source>Reset the simulation rate</source>
+        <target>重置模拟速率</target></segment><segment id="12"><source>Increase the simulation rate</source>
+        <target>加快模拟速率</target></segment><segment id="16"><source>Decrease the simulation rate</source>
+        <target>减慢模拟速率</target></segment><segment id="20"><source>Pin/unpin the UI</source>
+        <target>固定 / 取消固定用户界面</target></segment><segment id="24"><source>External view mode</source>
+        <target>外部视角模式</target></segment><segment id="28"><source>Interface menu</source>
+        <target>菜单</target></segment><segment id="30"><source>Current System ##################################§§§§§</source><target>Current System ##################################§§§§§</target></segment><segment id="32"><source>Orbiting ######################################§§§§</source><target>Orbiting ######################################§§§§</target></segment><segment id="36"><source>#Zoom +88#</source><target>#Zoom +88#</target></segment></unit><unit id="10E7DEBA3E5F1492" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 10E7DEBA3E5F1492</source></segment><segment id="0"><source>quicksave</source><target>quicksave</target></segment><segment id="1"><source>Quickload has been removed, please use the load menu!</source>
+        <target>快速加载功能已被移除，请使用菜单加载！</target></segment></unit></file></xliff>

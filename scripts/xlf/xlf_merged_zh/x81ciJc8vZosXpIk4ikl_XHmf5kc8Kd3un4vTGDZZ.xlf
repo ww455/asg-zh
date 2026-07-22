@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="x81ciJc8vZosXpIk4ikl_XHmf5kc8Kd3un4vTGDZZ">
+    <unit id="EFD27DACD5075687" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— EFD27DACD5075687</source>
+      </segment>
+      <segment id="9">
+        <source>Waiting for database query</source>
+        <target>等待数据库查询</target>
+      </segment>
+      <segment id="13">
+        <source>click to add contains(category) command to stack, wheel to change category</source>
+        <target>点击添加 contains(类别) 命令至堆栈，滚轮切换类别</target>
+      </segment>
+      <segment id="17">
+        <source>previous object category</source>
+        <target>previous object category</target>
+      </segment>
+      <segment id="21">
+        <source>next object category</source>
+        <target>next object category</target>
+      </segment>
+      <segment id="23">
+        <source>Auto
+⏩</source>
+        <target>自动 ⏩</target>
+      </segment>
+      <segment id="25">
+        <source>auto jump to selected system, zoom to instead</source>
+        <target>自动 jump to selected system, zoom to instead</target>
+      </segment>
+      <segment id="29">
+        <source>adds AND command to stack</source>
+        <target>添加 AND 命令至堆栈</target>
+      </segment>
+      <segment id="33">
+        <source>adds OR command to stack</source>
+        <target>添加 OR 命令至堆栈</target>
+      </segment>
+      <segment id="35">
+        <source>del</source>
+        <target>删除</target>
+      </segment>
+      <segment id="37">
+        <source>clears the scratchpad</source>
+        <target>清除暂存区</target>
+      </segment>
+      <segment id="41">
+        <source>adds NOT command to stack</source>
+        <target>添加 NOT 命令至堆栈</target>
+      </segment>
+      <segment id="43">
+        <source> QUERY ⌕ </source>
+        <target> QUERY ⌕ </target>
+      </segment>
+      <segment id="45">
+        <source>launches the query and highlight systems on galaxy view</source>
+        <target>launches the query and highlight systems 开 galaxy view</target>
+      </segment>
+      <segment id="47">
+        <source> CLEAR ⌕ </source>
+        <target>清除 ⌕</target>
+      </segment>
+      <segment id="49">
+        <source>clears the galaxy view</source>
+        <target>清除银河视图</target>
+      </segment>
+      <segment id="51">
+        <source>-88 jump to cached system view 88-
+-88 jump to cached system view 88-</source>
+        <target>-88 jump to cached system view 88-
+-88 jump to cached system view 88-</target>
+      </segment>
+      <segment id="53">
+        <source>jump to cached system</source>
+        <target>jump to cached system</target>
+      </segment>
+    </unit>
+    <unit id="4822896A5C7EBA4C" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 4822896A5C7EBA4C</source>
+      </segment>
+      <segment id="0">
+        <source>Waiting for database query</source>
+        <target>等待数据库查询</target>
+      </segment>
+    </unit>
+    <unit id="F4CCAE29E1BB0C20" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— F4CCAE29E1BB0C20</source>
+      </segment>
+      <segment id="0">
+        <source>Running</source>
+        <target>运行中</target>
+      </segment>
+    </unit>
+    <unit id="4822896A5C7EBA4C_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 4822896A5C7EBA4C</source>
+      </segment>
+      <segment id="0">
+        <source>Waiting for database query</source>
+        <target>等待数据库查询</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

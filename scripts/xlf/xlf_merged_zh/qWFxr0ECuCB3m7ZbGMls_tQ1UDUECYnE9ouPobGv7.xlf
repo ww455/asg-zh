@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="qWFxr0ECuCB3m7ZbGMls_tQ1UDUECYnE9ouPobGv7">
+    <unit id="6BD52B204F5B4CFF" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 6BD52B204F5B4CFF</source>
+      </segment>
+      <segment id="0">
+        <source>renderer</source>
+        <target>renderer</target>
+      </segment>
+    </unit>
+    <unit id="92A4BCA0202F5213" xml:space="preserve">
+      <notes>
+        <note id="methodName">SetModel</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— SetModel</source>
+      </segment>
+      <segment id="0">
+        <source>Ring space station</source>
+        <target>环形空间站</target>
+      </segment>
+      <segment id="1">
+        <source>Ring space station</source>
+        <target>环形空间站</target>
+      </segment>
+      <segment id="2">
+        <source>Ring space station</source>
+        <target>环形空间站</target>
+      </segment>
+      <segment id="6">
+        <source>ports</source>
+        <target>ports</target>
+      </segment>
+      <segment id="7">
+        <source>ports</source>
+        <target>ports</target>
+      </segment>
+      <segment id="8">
+        <source>ports(</source>
+        <target>ports(</target>
+      </segment>
+      <segment id="12">
+        <source>Electrical</source>
+        <target>电气</target>
+      </segment>
+      <segment id="13">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="14">
+        <source>Error</source>
+        <target>错误</target>
+      </segment>
+    </unit>
+    <unit id="ED07480E3BF3B4E6" xml:space="preserve">
+      <notes>
+        <note id="methodName">GetInformationFields</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— GetInformationFields</source>
+      </segment>
+      <segment id="4">
+        <source>Hostile Gov facility</source>
+        <target>敌对政府设施</target>
+      </segment>
+      <segment id="5">
+        <source>Foreign Gov facility</source>
+        <target>外国政府设施</target>
+      </segment>
+      <segment id="6">
+        <source>📡: PPS (SRPS), OTC, OS, AF</source>
+        <target>📡: PPS (近程定位), 轨管, 轨勤, 联盟舰队</target>
+      </segment>
+      <segment id="7">
+        <source>📡: PPS (SRPS), OTC, OS</source>
+        <target>📡: PPS (近程定位), 轨管, 轨勤</target>
+      </segment>
+      <segment id="8">
+        <source>Class {0}  🏨 {1}  🍇 {2}</source>
+        <target>{0} 级  🏨 {1}  🍇 {2}</target>
+      </segment>
+      <segment id="10">
+        <source>👥 Passenger ports </source>
+        <target>👥 Passenger ports </target>
+      </segment>
+      <segment id="11">
+        <source>🛢 Standard ports </source>
+        <target>🛢 Standard ports </target>
+      </segment>
+      <segment id="12">
+        <source>🗃 Mil/Cargo ports </source>
+        <target>🗃 Mil/Cargo ports </target>
+      </segment>
+      <segment id="13">
+        <source>🔧 Shipyard groups </source>
+        <target>🔧 Shipyard groups </target>
+      </segment>
+      <segment id="14">
+        <source>Orbital data</source>
+        <target>轨道数据</target>
+      </segment>
+      <segment id="15">
+        <source>Orbiting {0}</source>
+        <target>环绕 {0}</target>
+      </segment>
+      <segment id="16">
+        <source>Orbit radius </source>
+        <target>Orbit radius </target>
+      </segment>
+      <segment id="18">
+        <source>Altitude </source>
+        <target>Altitude </target>
+      </segment>
+      <segment id="20">
+        <source>Local ring thickness </source>
+        <target>Local ring thickness </target>
+      </segment>
+      <segment id="22">
+        <source>Period </source>
+        <target>Period </target>
+      </segment>
+      <segment id="23">
+        <source>Velocity </source>
+        <target>Velocity </target>
+      </segment>
+    </unit>
+    <unit id="F381F8157DD4DDE5" xml:space="preserve">
+      <notes>
+        <note id="methodName">Renderer_OnReadyToLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Renderer_OnReadyToLoad</source>
+      </segment>
+      <segment id="1">
+        <source>renderer deferred load problem</source>
+        <target>renderer deferred load problem</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

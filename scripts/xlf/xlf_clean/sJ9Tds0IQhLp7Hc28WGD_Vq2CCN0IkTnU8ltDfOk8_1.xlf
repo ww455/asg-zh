@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="sJ9Tds0IQhLp7Hc28WGD_Vq2CCN0IkTnU8ltDfOk8_1"><unit id="98F15313A0CC1929" xml:space="preserve"><notes><note id="methodName">Run</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Run</source></segment><segment id="2"><source>Run</source>
+        <target>运行</target></segment><segment id="4"><source>Run</source>
+        <target>运行</target></segment><segment id="6"><source>Run</source>
+        <target>运行</target></segment><segment id="8"><source>Run</source>
+        <target>运行</target></segment><segment id="10"><source>Run</source>
+        <target>运行</target></segment><segment id="12"><source>Run</source>
+        <target>运行</target></segment><segment id="14"><source>Run</source>
+        <target>运行</target></segment></unit><unit id="81A1D5F7547419C5" xml:space="preserve"><notes><note id="methodName">Save</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— Save</source></segment><segment id="0"><source>stk</source><target>stk</target></segment><segment id="1"><source>sts</source><target>sts</target></segment></unit><unit id="D116AD25F1C09148" xml:space="preserve"><notes><note id="methodName">TryLoad</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— TryLoad</source></segment><segment id="2"><source>stk</source><target>stk</target></segment><segment id="3"><source>sts</source><target>sts</target></segment></unit></file></xliff>

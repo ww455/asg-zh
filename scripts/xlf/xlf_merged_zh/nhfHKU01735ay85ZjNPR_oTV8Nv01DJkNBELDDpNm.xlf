@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="nhfHKU01735ay85ZjNPR_oTV8Nv01DJkNBELDDpNm">
+    <unit id="274088A0CDE8B724" xml:space="preserve">
+      <notes>
+        <note id="methodName">Save</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Save</source>
+      </segment>
+      <segment id="0">
+        <source>lst</source>
+        <target>lst</target>
+      </segment>
+    </unit>
+    <unit id="274088A0CDE8B724_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryLoad</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryLoad</source>
+      </segment>
+      <segment id="0">
+        <source>lst</source>
+        <target>lst</target>
+      </segment>
+    </unit>
+    <unit id="14A34F759C06D513" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 14A34F759C06D513</source>
+      </segment>
+      <segment id="0">
+        <source>Expecting 2,3 or 4 parameters</source>
+        <target>需要 2、3 或 4 个参数</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

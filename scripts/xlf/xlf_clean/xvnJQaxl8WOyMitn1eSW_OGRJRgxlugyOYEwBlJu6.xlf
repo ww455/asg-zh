@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="xvnJQaxl8WOyMitn1eSW_OGRJRgxlugyOYEwBlJu6"><unit id="44C68814DB0F38A9" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 44C68814DB0F38A9</source></segment><segment id="1"><source>Undefined</source>
+        <target>未定义</target></segment></unit><unit id="E1FD56BDFEA1C603" xml:space="preserve"><notes><note id="methodName">FrameUpdate</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— FrameUpdate</source></segment><segment id="0"><source>Start: ship state</source><target>Start: ship state</target></segment><segment id="2"><source>Start: current plan</source>
+        <target>起始于：当前计划</target></segment><segment id="4"><source>Start time </source><target>Start time </target></segment><segment id="5"><source>Start time </source><target>Start time </target></segment><segment id="7"><source>Start ∆</source>
+        <target>起始于 ∆</target></segment><segment id="10"><source>Start ∆↓⍈ </source><target>Start ∆↓⍈ </target></segment><segment id="11"><source>Start ∆↓⍈ </source><target>Start ∆↓⍈ </target></segment><segment id="13"><source>Undefined start time</source>
+        <target>未定义起始时间</target></segment></unit><unit id="50A24178C02C9C90" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 50A24178C02C9C90</source></segment><segment id="1"><source>ETE</source>
+        <target>预计航路时间</target></segment><segment id="3"><source>E∆V</source>
+        <target>估∆V</target></segment><segment id="5"><source>⦽</source>
+        <target>跳跃 ⦽</target></segment><segment id="7"><source>ETA</source>
+        <target>预达</target></segment><segment id="10"><source>ETE</source>
+        <target>预计航路时间</target></segment><segment id="12"><source>E∆V</source>
+        <target>估∆V</target></segment><segment id="14"><source>⦽</source>
+        <target>跳跃 ⦽</target></segment><segment id="15"><source>ETA</source>
+        <target>预达</target></segment><segment id="17"><source>ETE</source>
+        <target>预计航路时间</target></segment><segment id="19"><source>E∆V</source>
+        <target>估∆V</target></segment><segment id="21"><source>⦽</source>
+        <target>跳跃 ⦽</target></segment><segment id="22"><source>ETA</source>
+        <target>预达</target></segment><segment id="24"><source>??</source><target>??</target></segment><segment id="27"><source> km/s ↔ dest</source><target> km/s ↔ dest</target></segment></unit><unit id="63B6E16988E7C0CC" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 63B6E16988E7C0CC</source></segment><segment id="10"><source>Zoom to destination</source>
+        <target>缩放至目的地</target></segment><segment id="14"><source>◭ Set the selected map object as destination
+⨺ to scroll the history of selected bodies</source>
+        <target>◭ 将所选地图对象设为目的地
+⨺ 滚动浏览选取天体历史</target></segment><segment id="16"><source>Clr</source>
+        <target>移除</target></segment><segment id="18"><source>Clear the destination</source>
+        <target>清空目的地</target></segment><segment id="20"><source>Reckon</source>
+        <target>估算</target></segment><segment id="22"><source>Search for a path to the destination and provide a cost estimation</source>
+        <target>搜索到目的地的路径，并给出开销评估</target></segment><segment id="24"><source>Plan</source>
+        <target>计划</target></segment><segment id="26"><source>Try and build a detailed flight plan to the destination</source>
+        <target>尝试构建到目的地的详细飞行计划</target></segment><segment id="29"><source>Start</source>
+        <target>起始于</target></segment><segment id="31"><source>Planning start: ∇⤴ = from ship's state, ⍈⤴ = from current plan</source>
+        <target>规划起始于：∇⤴ = 飞船当前状态，⍈⤴ = 当前计划</target></segment><segment id="35"><source>Planning start = current plan's start time + start delay</source>
+        <target>规划起始时间 = 当前计划起始时间 + 起始延迟</target></segment><segment id="39"><source>Planning start = current plan's stop time + start delay
+(stop time = end of last maneuver or jump)</source>
+        <target>规划起始时间 = 当前计划结束时间 + 起始延迟
+（结束时间 = 最后一次机动或跳跃结束时）</target></segment><segment id="43"><source>Planning start = cursor time + start delay</source>
+        <target>规划起始时间 = 光标时间 + 起始延迟</target></segment><segment id="45"><source>Start delay</source>
+        <target>起始延迟</target></segment><segment id="51"><source>Center: ⨺ to change value, ◭ reset (30 min)
+Ring: ⨺ to change increment value</source>
+        <target>内圈：⨺ 调整数值，◭ 重置（为 30 min）
+外圈：⨺ 设定调节步长</target></segment></unit><unit id="3A5478A2A1CA2B64" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 3A5478A2A1CA2B64</source></segment><segment id="1"><source>Planning start = current time + start delay</source>
+        <target>规划起始时间 = 当前时间 + 起始延迟</target></segment><segment id="3"><source>Planning start = current plan's start time + start delay</source>
+        <target>规划起始时间 = 当前计划起始时间 + 起始延迟</target></segment></unit><unit id="00766ACFDB2F95C1" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 00766ACFDB2F95C1</source></segment><segment id="1"><source>Undefined</source>
+        <target>未定义</target></segment><segment id="2"><source>Undefined departure time</source>
+        <target>未定义出发时间</target></segment></unit><unit id="058ACC3D5A24B724" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 058ACC3D5A24B724</source></segment><segment id="0"><source>Information</source><target>Information</target></segment><segment id="2"><source>Warning</source><target>Warning</target></segment><segment id="3"><source>Error</source>
+        <target>错误</target></segment><segment id="4"><source>Electrical</source>
+        <target>电气</target></segment><segment id="5"><source>Cryogenic</source><target>Cryogenic</target></segment><segment id="12"><source>Shutter</source><target>Shutter</target></segment></unit><unit id="2C3D3428A2CA3A78" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 2C3D3428A2CA3A78</source></segment><segment id="0"><source>Flight Planner</source><target>Flight Planner</target></segment><segment id="2"><source>§ ##---- this is a warning message ----## §</source><target>§ ##---- this is a warning message ----## §</target></segment><segment id="4"><source>Target Orbit</source>
+        <target>目标轨道</target></segment><segment id="8"><source>$Start: ship's current state$</source><target>$Start: ship's current state$</target></segment><segment id="10"><source>Flight</source>
+        <target>飞行</target></segment><segment id="12"><source>$Start time 8888.88 888:88:88 $$$$$$</source><target>$Start time 8888.88 888:88:88 $$$$$$</target></segment><segment id="14"><source>Log</source>
+        <target>日志</target></segment></unit><unit id="00CB14D92DD32C53" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
+— 00CB14D92DD32C53</source></segment><segment id="0"><source>± 1 min</source><target>± 1 min</target></segment><segment id="1"><source>± 5 min</source><target>± 5 min</target></segment><segment id="2"><source>± 10 min</source><target>± 10 min</target></segment><segment id="6"><source>undef</source>
+        <target>未定义</target></segment></unit></file></xliff>

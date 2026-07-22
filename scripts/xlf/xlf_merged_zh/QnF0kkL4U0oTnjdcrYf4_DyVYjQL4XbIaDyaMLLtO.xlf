@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="QnF0kkL4U0oTnjdcrYf4_DyVYjQL4XbIaDyaMLLtO">
+    <unit id="3C0552E5463BB241" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 3C0552E5463BB241</source>
+      </segment>
+      <segment id="0">
+        <source>sys_mru1</source>
+        <target>sys_mru1</target>
+      </segment>
+      <segment id="1">
+        <source>sys_mru2</source>
+        <target>sys_mru2</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

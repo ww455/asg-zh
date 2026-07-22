@@ -1,0 +1,357 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="YQ31fHomgi5QZ16CxBId_yNRQS2omfptDj8JAMBRD">
+    <unit id="C3CB29A08791404B" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— C3CB29A08791404B</source>
+      </segment>
+      <segment id="1">
+        <source>Must be applied onto a ballistic leg (no thrust)</source>
+        <target>只能在一弹道（无推进）航节上应用此例程</target>
+      </segment>
+      <segment id="3">
+        <source>Invalid departure parent body</source>
+        <target>非法出发父天体</target>
+      </segment>
+      <segment id="4">
+        <source>Unsupported target location</source>
+        <target>Unsupported target location</target>
+      </segment>
+    </unit>
+    <unit id="60DC97C81866153C" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 60DC97C81866153C</source>
+      </segment>
+      <segment id="0">
+        <source>TryCompleteTwoStepTransfer propagation error: </source>
+        <target>TryCompleteTwoStepTransfer propagation error: </target>
+      </segment>
+      <segment id="1">
+        <source>TryCompleteTwoStepTransfer: inconsistent leg sequence</source>
+        <target>TryCompleteTwoStepTransfer: inconsistent leg sequence</target>
+      </segment>
+    </unit>
+    <unit id="C5A9137A198917C0" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— C5A9137A198917C0</source>
+      </segment>
+      <segment id="0">
+        <source>TryMidCourseCorrection propagation error: </source>
+        <target>TryMidCourseCorrection propagation error: </target>
+      </segment>
+      <segment id="1">
+        <source>TryMidCourseCorrection: inconsistent leg sequence</source>
+        <target>TryMidCourseCorrection: inconsistent leg sequence</target>
+      </segment>
+    </unit>
+    <unit id="B1F3D77635C403F7" xml:space="preserve">
+      <notes>
+        <note id="methodName">TryExecRendezVous</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— TryExecRendezVous</source>
+      </segment>
+      <segment id="2">
+        <source>TryExecRendezVous propagation error: </source>
+        <target>TryExecRendezVous propagation error: </target>
+      </segment>
+      <segment id="3">
+        <source>TryExecRendezVous inconsistent leg sequence</source>
+        <target>TryExecRendezVous 航段序列不一致</target>
+      </segment>
+    </unit>
+    <unit id="AA1D934E5812DC02" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— AA1D934E5812DC02</source>
+      </segment>
+      <segment id="34">
+        <source>⚠ Generic App parameters</source>
+        <target>⚠ 通用应用参数</target>
+      </segment>
+      <segment id="35">
+        <source>Thrust</source>
+        <target>推力</target>
+      </segment>
+      <segment id="37">
+        <source>Tfr to App time</source>
+        <target>转移至进近时间</target>
+      </segment>
+      <segment id="43">
+        <source>RDV Clearance</source>
+        <target>会合净空距离</target>
+      </segment>
+      <segment id="45">
+        <source>Flare Distance</source>
+        <target>消速区距离</target>
+      </segment>
+      <segment id="47">
+        <source>Flare Azimuth</source>
+        <target>消速区方位</target>
+      </segment>
+      <segment id="48">
+        <source>deg</source>
+        <target>deg</target>
+      </segment>
+      <segment id="49">
+        <source>Flare Altitude</source>
+        <target>消速区高度</target>
+      </segment>
+      <segment id="51">
+        <source>Flare ∆V</source>
+        <target>消速 ∆V</target>
+      </segment>
+      <segment id="53">
+        <source>App. Course</source>
+        <target>进近航向</target>
+      </segment>
+      <segment id="54">
+        <source>deg</source>
+        <target>deg</target>
+      </segment>
+      <segment id="55">
+        <source>App. Slope</source>
+        <target>进近坡度</target>
+      </segment>
+      <segment id="56">
+        <source>deg</source>
+        <target>deg</target>
+      </segment>
+      <segment id="57">
+        <source>Enable two-step</source>
+        <target>启用两步转移</target>
+      </segment>
+      <segment id="58">
+        <source>Hohmann x0.9 in rings</source>
+        <target>星环处霍曼 x0.9</target>
+      </segment>
+    </unit>
+    <unit id="BD1C43E904DC6D18" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— BD1C43E904DC6D18</source>
+      </segment>
+      <segment id="0">
+        <source>⚠ Generic App parameters</source>
+        <target>⚠ 通用应用参数</target>
+      </segment>
+    </unit>
+    <unit id="BD1C43E904DC6D18_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— BD1C43E904DC6D18</source>
+      </segment>
+      <segment id="0">
+        <source>⚠ Generic App parameters</source>
+        <target>⚠ 通用应用参数</target>
+      </segment>
+    </unit>
+    <unit id="96F257A83F9F5BCA" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 96F257A83F9F5BCA</source>
+      </segment>
+      <segment id="0">
+        <source>Approaching target (</source>
+        <target>接近目标（</target>
+      </segment>
+      <segment id="1">
+        <source> tfr trials, </source>
+        <target> tfr trials, </target>
+      </segment>
+    </unit>
+    <unit id="65F042F9E290ADAE" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 65F042F9E290ADAE</source>
+      </segment>
+      <segment id="2">
+        <source> km/s), app. ∆V </source>
+        <target> km/s), app. ∆V </target>
+      </segment>
+      <segment id="6">
+        <source> km/s), app. ∆V </source>
+        <target> km/s), app. ∆V </target>
+      </segment>
+      <segment id="10">
+        <source> m/s), app. ∆V </source>
+        <target> m/s), app. ∆V </target>
+      </segment>
+      <segment id="12">
+        <source>⚠ no transfer solution</source>
+        <target>⚠ 无转移解</target>
+      </segment>
+    </unit>
+    <unit id="0A526D74D7D7915D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 0A526D74D7D7915D</source>
+      </segment>
+      <segment id="0">
+        <source>Undefined target</source>
+        <target>Undefined target</target>
+      </segment>
+      <segment id="1">
+        <source>⚠ Undefined target</source>
+        <target>⚠ 未定义目标</target>
+      </segment>
+      <segment id="2">
+        <source>Invalid target</source>
+        <target>非法目标</target>
+      </segment>
+      <segment id="3">
+        <source>⚠ Invalid target</source>
+        <target>⚠ 非法目标</target>
+      </segment>
+      <segment id="4">
+        <source>No target trajectory</source>
+        <target>无目标轨迹</target>
+      </segment>
+      <segment id="5">
+        <source>⚠ No target trajectory</source>
+        <target>⚠ 无目标轨迹</target>
+      </segment>
+      <segment id="6">
+        <source>No target trajectory</source>
+        <target>无目标轨迹</target>
+      </segment>
+      <segment id="7">
+        <source>⚠ No target trajectory</source>
+        <target>⚠ 无目标轨迹</target>
+      </segment>
+      <segment id="8">
+        <source>Not an orbiter</source>
+        <target>Not an orbiter</target>
+      </segment>
+      <segment id="9">
+        <source>⚠ Not an orbiter</source>
+        <target>⚠ Not an orbiter</target>
+      </segment>
+      <segment id="10">
+        <source>Invalid parent body</source>
+        <target>非法父天体</target>
+      </segment>
+      <segment id="11">
+        <source>⚠ Invalid parent body</source>
+        <target>⚠ 非法父天体</target>
+      </segment>
+    </unit>
+    <unit id="73300415B830A29D" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 73300415B830A29D</source>
+      </segment>
+      <segment id="0">
+        <source>⚠ No trajectory data</source>
+        <target>⚠ No trajectory data</target>
+      </segment>
+      <segment id="1">
+        <source>⚠ Undefined cursor position</source>
+        <target>⚠ 未定义光标位置</target>
+      </segment>
+      <segment id="2">
+        <source>⚠ Must be invoked on a conic leg (⥀, ☇)</source>
+        <target>⚠ 必须在一圆锥曲线航节（⥀, ☇）上调用</target>
+      </segment>
+      <segment id="3">
+        <source>⚠ Invalid departure parent body</source>
+        <target>⚠ 非法出发父天体</target>
+      </segment>
+      <segment id="4">
+        <source>⚠ Target must be co-orbiter</source>
+        <target>⚠ 目标必须环绕同一天体</target>
+      </segment>
+      <segment id="5">
+        <source>⚠ Obsolete target trajectory</source>
+        <target>⚠ 目标轨迹过时</target>
+      </segment>
+    </unit>
+    <unit id="AFB28D7A95E73987" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— AFB28D7A95E73987</source>
+      </segment>
+      <segment id="1">
+        <source>⇨ Hohmann window period = </source>
+        <target>⇨ Hohmann window period = </target>
+      </segment>
+    </unit>
+    <unit id="D507BA96B66F6DEA" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— D507BA96B66F6DEA</source>
+      </segment>
+      <segment id="1">
+        <source>Target must be co-orbiter</source>
+        <target>目标必须环绕同一天体</target>
+      </segment>
+      <segment id="2">
+        <source>Undefined initial state vector</source>
+        <target>未定义初始状态矢量</target>
+      </segment>
+    </unit>
+    <unit id="C601D9EDCF53B839" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— C601D9EDCF53B839</source>
+      </segment>
+      <segment id="0">
+        <source>No transfer solution</source>
+        <target>否 transfer solution</target>
+      </segment>
+    </unit>
+    <unit id="14F331A4A8E2255B" xml:space="preserve">
+      <notes>
+        <note id="methodName">Run</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— Run</source>
+      </segment>
+      <segment id="0">
+        <source>State machine error</source>
+        <target>State machine error</target>
+      </segment>
+      <segment id="1">
+        <source>Approach target OK ({0} tfr {1}, {2} propagations)</source>
+        <target>进近目标成功（{0} 转移{1}，{2} 次预报）</target>
+      </segment>
+      <segment id="2">
+        <source>trial</source>
+        <target>尝试</target>
+      </segment>
+      <segment id="3">
+        <source>trials</source>
+        <target>尝试</target>
+      </segment>
+      <segment id="10">
+        <source> (encounter)</source>
+        <target> (encounter)</target>
+      </segment>
+      <segment id="12">
+        <source>(encounter)</source>
+        <target>（交会）</target>
+      </segment>
+      <segment id="16">
+        <source> (arrMvrs timing)</source>
+        <target> (arrMvrs timing)</target>
+      </segment>
+      <segment id="18">
+        <source> (depMvrs timing)</source>
+        <target> (depMvrs timing)</target>
+      </segment>
+      <segment id="19">
+        <source>Cancelled</source>
+        <target>已取消</target>
+      </segment>
+      <segment id="20">
+        <source>State machine error</source>
+        <target>状态机错误</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

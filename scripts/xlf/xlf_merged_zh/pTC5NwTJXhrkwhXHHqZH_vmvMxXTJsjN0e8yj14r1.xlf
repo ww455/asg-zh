@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="pTC5NwTJXhrkwhXHHqZH_vmvMxXTJsjN0e8yj14r1">
+    <unit id="11EB203EF593F9F1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 11EB203EF593F9F1</source>
+      </segment>
+      <segment id="0">
+        <source>Unknown</source>
+        <target>未知</target>
+      </segment>
+      <segment id="1">
+        <source>Undefined</source>
+        <target>未定义</target>
+      </segment>
+      <segment id="2">
+        <source>Remote</source>
+        <target>远程</target>
+      </segment>
+      <segment id="3">
+        <source>Remote Player Ready</source>
+        <target>远程玩家就绪</target>
+      </segment>
+      <segment id="4">
+        <source>Player Flow</source>
+        <target>玩家流程</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

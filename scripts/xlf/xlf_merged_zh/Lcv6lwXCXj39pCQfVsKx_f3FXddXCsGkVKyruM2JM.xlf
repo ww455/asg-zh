@@ -1,0 +1,355 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0">
+  <file id="Lcv6lwXCXj39pCQfVsKx_f3FXddXCsGkVKyruM2JM">
+    <unit id="FCFFD79DD90CA862" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— FCFFD79DD90CA862</source>
+      </segment>
+      <segment id="5">
+        <source> kPa</source>
+        <target> kPa</target>
+      </segment>
+      <segment id="17">
+        <source> kPa</source>
+        <target> kPa</target>
+      </segment>
+    </unit>
+    <unit id="C0579AF8AEB9EFDC" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— C0579AF8AEB9EFDC</source>
+      </segment>
+      <segment id="3">
+        <source> kPa</source>
+        <target> kPa</target>
+      </segment>
+    </unit>
+    <unit id="C0579AF8AEB9EFDC_1" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— C0579AF8AEB9EFDC</source>
+      </segment>
+      <segment id="3">
+        <source> kPa</source>
+        <target> kPa</target>
+      </segment>
+    </unit>
+    <unit id="39726E73139EE4B9" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 39726E73139EE4B9</source>
+      </segment>
+      <segment id="4">
+        <source> kPa</source>
+        <target> kPa</target>
+      </segment>
+    </unit>
+    <unit id="29A53C17D259F5F9" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 29A53C17D259F5F9</source>
+      </segment>
+      <segment id="7">
+        <source> MPa</source>
+        <target> MPa</target>
+      </segment>
+    </unit>
+    <unit id="713349964986AEB0" xml:space="preserve">
+      <notes>
+        <note id="methodName">SaveState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— SaveState</source>
+      </segment>
+      <segment id="0">
+        <source>opacity</source>
+        <target>opacity</target>
+      </segment>
+    </unit>
+    <unit id="713349964986AEB0_1" xml:space="preserve">
+      <notes>
+        <note id="methodName">LoadState</note>
+      </notes>
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— LoadState</source>
+      </segment>
+      <segment id="0">
+        <source>opacity</source>
+        <target>opacity</target>
+      </segment>
+    </unit>
+    <unit id="A0301BF3D5F5D065" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— A0301BF3D5F5D065</source>
+      </segment>
+      <segment id="0">
+        <source>Hydrogen</source>
+        <target>Hydrogen</target>
+      </segment>
+      <segment id="2">
+        <source>Information</source>
+        <target>Information</target>
+      </segment>
+      <segment id="4">
+        <source>Warning</source>
+        <target>Warning</target>
+      </segment>
+      <segment id="5">
+        <source>Error</source>
+        <target>错误</target>
+      </segment>
+      <segment id="6">
+        <source>Oxygen</source>
+        <target>Oxygen</target>
+      </segment>
+      <segment id="8">
+        <source>Electrical</source>
+        <target>电气</target>
+      </segment>
+      <segment id="9">
+        <source>Thermal</source>
+        <target>热控制</target>
+      </segment>
+      <segment id="10">
+        <source>Cryogenic</source>
+        <target>Cryogenic</target>
+      </segment>
+    </unit>
+    <unit id="E2E72B7B4407D989" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— E2E72B7B4407D989</source>
+      </segment>
+      <segment id="0">
+        <source>Shutter</source>
+        <target>Shutter</target>
+      </segment>
+      <segment id="1">
+        <source>Shutter</source>
+        <target>Shutter</target>
+      </segment>
+    </unit>
+    <unit id="A318B756F706883F" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— A318B756F706883F</source>
+      </segment>
+      <segment id="22">
+        <source>Passive pressurization valve #{0}</source>
+        <target>被动增压活门 #{0}</target>
+      </segment>
+      <segment id="27">
+        <source>◭: start high-pressure pump #{0}
+⨺: adjust target pressure</source>
+        <target>◭：起动高压泵 #{0}
+⨺：调节目标压力</target>
+      </segment>
+      <segment id="33">
+        <source>Pressurant manifold cross-valve [{0}↔{1}]</source>
+        <target>增压气体总管交输活门【{0}↔{1}】</target>
+      </segment>
+      <segment id="38">
+        <source>Pressurization valve #{0}</source>
+        <target>增压活门 #{0}</target>
+      </segment>
+      <segment id="43">
+        <source>Pressurization valve #{0}</source>
+        <target>增压活门 #{0}</target>
+      </segment>
+      <segment id="48">
+        <source>Pressurant drain valve #{0}</source>
+        <target>增压排放活门 #{0}</target>
+      </segment>
+      <segment id="52">
+        <source>Pressurant drain valve #{0} (guard)</source>
+        <target>增压排放活门 #{0}（护盖）</target>
+      </segment>
+      <segment id="57">
+        <source>Pressurant drain valve #{0}</source>
+        <target>增压排放活门 #{0}</target>
+      </segment>
+      <segment id="61">
+        <source>Pressurant drain valve #{0} (guard)</source>
+        <target>增压排放活门 #{0}（护盖）</target>
+      </segment>
+      <segment id="66">
+        <source>Pressurization bleed valve #{0}
+(active pressurization system)</source>
+        <target>增压引气活门 #{0}
+（主动增压系统）</target>
+      </segment>
+      <segment id="71">
+        <source>LH2 valve #{0}</source>
+        <target>液氢活门 #{0}</target>
+      </segment>
+      <segment id="76">
+        <source>LH2 manifold cross-valve [{0}↔{1}]</source>
+        <target>液氢总管交输活门【{0}↔{1}】</target>
+      </segment>
+      <segment id="81">
+        <source>LO2 valve #{0}</source>
+        <target>液氧活门 #{0}</target>
+      </segment>
+      <segment id="86">
+        <source>LO2 manifold cross-valve [{0}↔{1}]</source>
+        <target>液氧总管交输活门【{0}↔{1}】</target>
+      </segment>
+      <segment id="91">
+        <source>LH2 pump #{0}
+(and LH2 → H2 vaporizer)</source>
+        <target>液氢泵 #{0}
+（与液氢 → 氢气蒸发器）</target>
+      </segment>
+      <segment id="97">
+        <source>LO2 pump #{0}
+(and LO2 → O2 vaporizer)</source>
+        <target>液氧泵 #{0}
+（与液氧 → 氧气蒸发器）</target>
+      </segment>
+      <segment id="103">
+        <source>H2 manifold cross-valve [{0}↔{1}]</source>
+        <target>氢气总管交输活门【{0}↔{1}】</target>
+      </segment>
+      <segment id="108">
+        <source>O2 manifold cross-valve [{0}↔{1}]</source>
+        <target>氧气总管交输活门【{0}↔{1}】</target>
+      </segment>
+      <segment id="138">
+        <source>Pressurant fill valve</source>
+        <target>增压气体加注活门</target>
+      </segment>
+      <segment id="140">
+        <source>Pressurant fill valve (guard)</source>
+        <target>增压气体加注活门（护盖）</target>
+      </segment>
+      <segment id="144">
+        <source>Pressurant manifold refill configuration
+(pressurant valves and cross-valves)</source>
+        <target>增压气体总管补加配置
+（各增压气体活门与交输活门）</target>
+      </segment>
+      <segment id="148">
+        <source>LH2 fill valve</source>
+        <target>液氢加注活门</target>
+      </segment>
+      <segment id="150">
+        <source>LH2 fill valve (guard)</source>
+        <target>液氢加注活门（护盖）</target>
+      </segment>
+      <segment id="154">
+        <source>LH2 manifold refill configuration
+(LH2 valves and cross-valves)</source>
+        <target>液氢总管补加配置
+（各液氢活门与交输活门）</target>
+      </segment>
+      <segment id="158">
+        <source>LO2 fill valve</source>
+        <target>液氧加注活门</target>
+      </segment>
+      <segment id="160">
+        <source>LO2 fill valve (guard)</source>
+        <target>液氧加注活门（护盖）</target>
+      </segment>
+      <segment id="164">
+        <source>LO2 manifold refill configuration
+(LO2 valves and cross-valves)</source>
+        <target>液氧总管补加配置
+（各液氧活门与交输活门）</target>
+      </segment>
+    </unit>
+    <unit id="4060C9F4E0DC553F" xml:space="preserve">
+      <segment id="__IGNORABLE_method_begin_mark">
+        <source>— ¶ —————————————————————
+— 4060C9F4E0DC553F</source>
+      </segment>
+      <segment id="0">
+        <source>Cryogenic Fluids</source>
+        <target>低温流体</target>
+      </segment>
+      <segment id="4">
+        <source>Prnt H2</source>
+        <target>增压氢</target>
+      </segment>
+      <segment id="8">
+        <source>LH2</source>
+        <target>液氢</target>
+      </segment>
+      <segment id="12">
+        <source>LO2</source>
+        <target>液氧</target>
+      </segment>
+      <segment id="16">
+        <source>-88.88 MPa</source>
+        <target>-88.88 兆帕</target>
+      </segment>
+      <segment id="20">
+        <source>-88.8 MPa</source>
+        <target>-88.8 兆帕</target>
+      </segment>
+      <segment id="24">
+        <source>-88.8 MPa</source>
+        <target>-88.8 兆帕</target>
+      </segment>
+      <segment id="32">
+        <source>-888.8 MPa</source>
+        <target>-888.8 MPa</target>
+      </segment>
+      <segment id="40">
+        <source>-888.8 MPa</source>
+        <target>-888.8 MPa</target>
+      </segment>
+      <segment id="46">
+        <source>-888.8 MPa</source>
+        <target>-888.8 MPa</target>
+      </segment>
+      <segment id="48">
+        <source>-888.8 MPa</source>
+        <target>-888.8 MPa</target>
+      </segment>
+      <segment id="66">
+        <source>-888.8 MPa</source>
+        <target>-888.8 MPa</target>
+      </segment>
+      <segment id="68">
+        <source>-888.8 MPa</source>
+        <target>-888.8 MPa</target>
+      </segment>
+      <segment id="82">
+        <source>H2</source>
+        <target>氢气</target>
+      </segment>
+      <segment id="84">
+        <source>O2</source>
+        <target>氧气</target>
+      </segment>
+      <segment id="86">
+        <source>CM·O2·A 🠴</source>
+        <target>乘员氧气·A 🠴</target>
+      </segment>
+      <segment id="88">
+        <source>CM·O2·B 🠴</source>
+        <target>乘员氧气·B 🠴</target>
+      </segment>
+      <segment id="90">
+        <source>CM·LO2·A 🠴</source>
+        <target>乘员液氧·A 🠴</target>
+      </segment>
+      <segment id="92">
+        <source>CM·LO2·B 🠴</source>
+        <target>乘员液氧·B 🠴</target>
+      </segment>
+      <segment id="94">
+        <source>🠶 CM·H2·A</source>
+        <target>🠶 乘员氢气·A</target>
+      </segment>
+      <segment id="96">
+        <source>🠶 CM·H2·B</source>
+        <target>🠶 乘员氢气·B</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>
