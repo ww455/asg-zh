@@ -14,16 +14,114 @@ namespace LibILocalizer2
     {
         static readonly string ignorableSegIdPrefix = "__IGNORABLE_";
 
-        public static MethodTransUnit? TryExtract(MethodDef method, bool copySrcToTgt = true)
+        /// <summary>
+        /// Methods classified by namespace+name whose string arguments are NOT UI text.
+        /// When a ldstr is directly consumed by one of these, we skip it.
+        /// </summary>
+        static readonly HashSet<(string ns, string name)> SkipConsumers = [
+            // String comparison — the ldstr is a comparison target, not UI text
+            ("System.String", "Equals"),
+            ("System.String", "Compare"),
+            ("System.String", "CompareOrdinal"),
+            ("System.String", "IndexOf"),
+            ("System.String", "IndexOfAny"),
+            ("System.String", "LastIndexOf"),
+            ("System.String", "LastIndexOfAny"),
+            ("System.String", "StartsWith"),
+            ("System.String", "EndsWith"),
+            ("System.String", "Contains"),
+            ("System.String", "IsNullOrEmpty"),
+            ("System.String", "IsNullOrWhiteSpace"),
+            ("System.String", "op_Equality"),
+            ("System.String", "op_Inequality"),
+            // Console/Diagnostics — logging/debug strings
+            ("System.Console", "Write"),
+            ("System.Console", "WriteLine"),
+            ("System.Diagnostics.Debug", "Write"),
+            ("System.Diagnostics.Debug", "WriteLine"),
+            ("System.Diagnostics.Debug", "Print"),
+            // Type/Reflection — type name strings
+            ("System.Type", "GetType"),
+            ("System.Type", "GetTypeFromHandle"),
+        ];
+
+        /// <summary>
+        /// Namespace prefixes that indicate non-UI string consumption.
+        /// </summary>
+        static readonly string[] SkipNamespacePrefixes = [
+            "System.IO",
+            "System.Reflection",
+        ];
+
+        static bool IsSkippableByConsumer(IList<Instruction> instrs, int ldstrIndex)
         {
-            // '\r' will not be preserved in XLIFF so we remove them at first to avoid weird mismatch.
-            var strs = method.Body?.Instructions
-                .Where(i => i.OpCode == OpCodes.Ldstr)
-                .Select(i => (i.Operand as string)!.Replace("\r", ""));
-            if (strs is null || !strs.Any()) return null;
+            // Look at the next 1-3 instructions to find the consumer
+            int end = Math.Min(ldstrIndex + 4, instrs.Count);
+            for (int j = ldstrIndex + 1; j < end; j++)
+            {
+                var instr = instrs[j];
+                if (instr.OpCode == OpCodes.Call || instr.OpCode == OpCodes.Callvirt || instr.OpCode == OpCodes.Newobj)
+                {
+                    if (instr.Operand is IMethod method)
+                    {
+                        string? fn = method.DeclaringType?.FullName;
+                        if (fn is null) return false;
+
+                        // Check exact (ns, name) entries
+                        if (SkipConsumers.Contains((fn, method.Name))) return true;
+
+                        // Check namespace prefixes (IO, Reflection)
+                        foreach (var prefix in SkipNamespacePrefixes)
+                            if (fn.StartsWith(prefix, StringComparison.Ordinal)) return true;
+                    }
+                    // Once we hit a call with this string on stack, it's the consumer — stop looking
+                    break;
+                }
+                if (instr.OpCode == OpCodes.Stloc_0 || instr.OpCode == OpCodes.Stloc_1 ||
+                    instr.OpCode == OpCodes.Stloc_2 || instr.OpCode == OpCodes.Stloc_3 ||
+                    instr.OpCode == OpCodes.Stloc_S || instr.OpCode == OpCodes.Stloc ||
+                    instr.OpCode == OpCodes.Stfld || instr.OpCode == OpCodes.Stsfld ||
+                    instr.OpCode == OpCodes.Stind_Ref)
+                {
+                    // Stored to variable/field — could be used anywhere for UI, keep by default
+                    break;
+                }
+                if (instr.OpCode == OpCodes.Box)
+                {
+                    // Boxed to object — conservative, keep
+                    break;
+                }
+                // Skip nop/prefix-only instructions before the consumer
+                if (instr.OpCode == OpCodes.Nop || instr.OpCode.OpCodeType == OpCodeType.Prefix)
+                    continue;
+                // Unrecognized instruction — keep the string (conservative)
+                break;
+            }
+            return false;
+        }
+
+        public static MethodTransUnit? TryExtract(MethodDef method, bool copySrcToTgt = true, bool skipConsumerFilter = false)
+        {
+            var instrs = method.Body?.Instructions;
+            if (instrs is null) return null;
+
+            var rawStrs = new List<(string text, int index)>();
+            for (int i = 0; i < instrs.Count; i++)
+            {
+                if (instrs[i].OpCode != OpCodes.Ldstr) continue;
+                string s = (instrs[i].Operand as string)!;
+                // '\r' will not be preserved in XLIFF so we remove them at first.
+                s = s.Replace("\r", "");
+                if (!skipConsumerFilter || !IsSkippableByConsumer(instrs, i))
+                {
+                    rawStrs.Add((s, i));
+                }
+            }
+
+            if (rawStrs.Count == 0) return null;
             MethodTransUnit mu = new();
             if (ASGNameTool.IsDeobfed(method.Name)) mu.methodName = method.Name;
-            foreach (var s in strs)
+            foreach (var (s, _) in rawStrs)
             {
                 mu.segments.Add((s, copySrcToTgt ? s : null));
             }

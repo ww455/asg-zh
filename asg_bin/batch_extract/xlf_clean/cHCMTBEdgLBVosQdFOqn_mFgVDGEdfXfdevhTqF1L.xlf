@@ -1,4 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ns0:xliff xmlns:ns0="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><ns0:file id="cHCMTBEdgLBVosQdFOqn_mFgVDGEdfXfdevhTqF1L"><ns0:unit id="26270F791972D2C9" xml:space="preserve"><ns0:notes><ns0:note id="methodName">BuildMesh</ns0:note></ns0:notes><ns0:segment id="__IGNORABLE_method_begin_mark"><ns0:source>— ¶ —————————————————————
-— BuildMesh</ns0:source></ns0:segment><ns0:segment id="1"><ns0:source>High thruster count</ns0:source><ns0:target>High 推力器 count</ns0:target></ns0:segment></ns0:unit><ns0:unit id="CE898D441856C50E" xml:space="preserve"><ns0:notes><ns0:note id="methodName">CreateMesh</ns0:note></ns0:notes><ns0:segment id="__IGNORABLE_method_begin_mark"><ns0:source>— ¶ —————————————————————
-— CreateMesh</ns0:source></ns0:segment><ns0:segment id="1"><ns0:source>invalid template</ns0:source><ns0:target>invalid template</ns0:target></ns0:segment></ns0:unit></ns0:file></ns0:xliff>

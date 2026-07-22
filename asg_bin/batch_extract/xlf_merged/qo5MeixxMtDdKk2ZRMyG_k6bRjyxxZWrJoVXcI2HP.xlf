@@ -1,5 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?><xliff srcLang="en-us" trgLang="zh-cn" version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0"><file id="qo5MeixxMtDdKk2ZRMyG_k6bRjyxxZWrJoVXcI2HP"><unit id="4B28128F5FC29BBA" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
-— 4B28128F5FC29BBA</source></segment><segment id="0"><source>Prime planets [</source><target>Prime planets [</target></segment><segment id="1"><source>..</source><target>..</target></segment><segment id="2"><source>]</source>
-        <target>】</target></segment><segment id="3"><source>QuerySearchForAlliancePrimePlanets.ctor: wSet can't be null</source><target>QuerySearchForAlliancePrimePlanets.ctor: wSet can't be null</target></segment></unit><unit id="60EB8AE5D90D6EFF" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
-— 60EB8AE5D90D6EFF</source></segment><segment id="0"><source> Ranking = </source><target> Ranking = </target></segment><segment id="1"><source>No data</source>
-        <target>无数据</target></segment></unit></file></xliff>

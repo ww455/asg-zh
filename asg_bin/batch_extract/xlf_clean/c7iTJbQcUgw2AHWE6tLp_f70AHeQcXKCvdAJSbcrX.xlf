@@ -1,4 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ns0:xliff xmlns:ns0="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><ns0:file id="c7iTJbQcUgw2AHWE6tLp_f70AHeQcXKCvdAJSbcrX"><ns0:unit id="534F2A781001429B" xml:space="preserve"><ns0:segment id="__IGNORABLE_method_begin_mark"><ns0:source>— ¶ —————————————————————
-— 534F2A781001429B</ns0:source></ns0:segment><ns0:segment id="1"><ns0:source>key must be non-zero</ns0:source><ns0:target>key must be non-zero</ns0:target></ns0:segment></ns0:unit><ns0:unit id="E82EF4043D4E8ED7" xml:space="preserve"><ns0:notes><ns0:note id="methodName">SetMainUpdater</ns0:note></ns0:notes><ns0:segment id="__IGNORABLE_method_begin_mark"><ns0:source>— ¶ —————————————————————
-— SetMainUpdater</ns0:source></ns0:segment><ns0:segment id="1"><ns0:source>updater can't be null</ns0:source><ns0:target>updater can't be null</ns0:target></ns0:segment></ns0:unit></ns0:file></ns0:xliff>

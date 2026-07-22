@@ -10,13 +10,13 @@ namespace LibILocalizer2
 {
     public class TypeTransFile(string name)
     {
-        public static TypeTransFile? TryExtract(TypeDef type, string? name = null)
+        public static TypeTransFile? TryExtract(TypeDef type, string? name = null, bool skipConsumerFilter = false)
         {
             name ??= type.Name;
             TypeTransFile? tf = null;
             foreach (var method in type.Methods)
             {
-                var mu = MethodTransUnit.TryExtract(method);
+                var mu = MethodTransUnit.TryExtract(method, skipConsumerFilter: skipConsumerFilter);
                 if (mu is not null)
                 {
                     tf ??= new TypeTransFile(name);
