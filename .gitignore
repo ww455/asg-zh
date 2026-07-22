@@ -22,10 +22,13 @@ path.json
 **/obj/
 
 # 翻译中间产物
-asg_bin/batch_extract/xlf_merged_single.xlf
-asg_bin/batch_extract/xlf_merged_single.csv
-asg_bin/batch_extract/xlf_clean_for_translate.csv
-asg_bin/batch_extract/xlf_clean/target/
+scripts/xlf/xlf_merged_single.xlf
+scripts/xlf/xlf_merged_single.csv
+scripts/xlf/xlf_clean_for_translate.csv
+scripts/xlf/xlf_clean/target/
+
+# 构建工具输出
+**/out/
 
 # 旧打包 / 输出
 release/
