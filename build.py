@@ -18,7 +18,7 @@ import shutil
 import sys
 from datetime import date
 
-ASM_TOOL_DIR = os.path.join(os.path.dirname(__file__), 'asg_bin', 'asm_tool')
+ASM_TOOL_DIR = os.path.join(os.path.dirname(__file__), 'tools', 'asm_tool')
 ASM_TOOL = ['dotnet', 'run', '--project', ASM_TOOL_DIR, '--']
 
 RUNTIME_TMX = os.path.join(
@@ -49,7 +49,7 @@ def main():
     project_root = os.path.dirname(__file__) or '.'
     project_root = os.path.abspath(project_root)
     if xlf_dir is None:
-        xlf_dir = os.path.join(project_root, 'asg_bin', 'batch_extract', 'xlf_merged')
+        xlf_dir = os.path.join(project_root, 'scripts', 'xlf', 'xlf_merged')
     else:
         xlf_dir = os.path.abspath(xlf_dir)
 
