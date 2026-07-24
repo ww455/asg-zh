@@ -1,6 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="HFmXIAgGC3NN35qUh6G8_uc1w7tgGUiOr6tTtehGA"><unit id="A16CDDE2FA53D1BC" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
-— A16CDDE2FA53D1BC</source></segment><segment id="0"><source>Tactical</source><target>Tactical</target></segment></unit><unit id="C44A1879A83DD3B4" xml:space="preserve"><notes><note id="methodName">InitRendering</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
-— InitRendering</source></segment><segment id="4"><source>Information</source><target>Information</target></segment><segment id="5"><source>Warning</source><target>Warning</target></segment><segment id="6"><source>Thermal</source>
-        <target>热控制</target></segment><segment id="7"><source>Electrical</source>
-        <target>电气</target></segment><segment id="8"><source>Deuterium</source><target>Deuterium</target></segment></unit></file></xliff>

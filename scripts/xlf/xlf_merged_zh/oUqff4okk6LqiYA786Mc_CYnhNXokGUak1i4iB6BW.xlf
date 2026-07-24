@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="oUqff4okk6LqiYA786Mc_CYnhNXokGUak1i4iB6BW"><unit id="6C5F366DAA87E417" xml:space="preserve"><notes><note id="methodName">CreateVGVertexShader</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
-— CreateVGVertexShader</source></segment><segment id="2"><source>Normal</source>
-        <target>法向推力</target></segment><segment id="6"><source>err = </source><target>err = </target></segment><segment id="8"><source>unknown</source>
-        <target>未知</target></segment><segment id="10"><source>Normal</source>
-        <target>法向推力</target></segment><segment id="14"><source>err = </source><target>err = </target></segment><segment id="17"><source>err = </source><target>err = </target></segment></unit><unit id="7C34CD9FE36D5452" xml:space="preserve"><notes><note id="methodName">CreateVGParticleUpdateGeometryShaderWithStreamOut</note></notes><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
-— CreateVGParticleUpdateGeometryShaderWithStreamOut</source></segment><segment id="2"><source>Normal</source>
-        <target>法向推力</target></segment><segment id="6"><source>err = </source><target>err = </target></segment><segment id="8"><source>unknown</source>
-        <target>未知</target></segment><segment id="11"><source>err = </source><target>err = </target></segment><segment id="14"><source>err = </source><target>err = </target></segment></unit></file></xliff>

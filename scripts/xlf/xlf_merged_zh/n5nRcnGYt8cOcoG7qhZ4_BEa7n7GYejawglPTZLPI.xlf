@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="n5nRcnGYt8cOcoG7qhZ4_BEa7n7GYejawglPTZLPI"><unit id="C2647A5E5EC82004" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
-— C2647A5E5EC82004</source></segment><segment id="1"><source>CONDUCTANCE ON</source>
-        <target>无法导通</target></segment><segment id="2"><source>CONDUCTANCE ON</source>
-        <target>无法导通</target></segment><segment id="3"><source>CONDUCTANCE ON</source>
-        <target>无法导通</target></segment><segment id="5"><source>CONDUCTANCE OFF</source>
-        <target>无法关断</target></segment><segment id="6"><source>CONDUCTANCE OFF</source>
-        <target>无法关断</target></segment><segment id="7"><source>CONDUCTANCE OFF</source>
-        <target>无法关断</target></segment></unit></file></xliff>

@@ -1,5 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-us" trgLang="zh-cn" version="2.0"><file id="do7dkruSHWIcZf4E0lv_vebGt2uPOOVpfXOlLSD"><unit id="4766C6A0D1A9A065" xml:space="preserve"><segment id="__IGNORABLE_method_begin_mark"><source>— ¶ —————————————————————
-— 4766C6A0D1A9A065</source></segment><segment id="6"><source>Loading, please wait!</source>
-        <target>加载中，请稍后！</target></segment><segment id="11"><source>Building all resources and game constructs on multiple threads</source>
-        <target>正在多线程构建所有资源和游戏构件</target></segment></unit></file></xliff>

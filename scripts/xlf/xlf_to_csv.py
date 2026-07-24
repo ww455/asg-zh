@@ -180,6 +180,12 @@ ASSERT_PATTERNS = [
     # 特定内部变量名 (用户提供)
     re.compile(r'^(Release|Graphics|ColorFormatIndex|AdapterIndex|OutputIndex|ModeIndex|MSAACountIndex|MSAAQualityIndex|System|ExtendedLog|SetProcessorAffinity)$'),
 
+    # 数据Key: 大写缩写+连字符+编号: EQPT-B0, CRYO-B0
+    re.compile(r'^[A-Z]{2,}-[A-Z][A-Z0-9]+$'),
+
+    # 数据Key: 驼峰.大写缩写+连字符+编号: ThSw.EQPT-B0, ThSw.CRYO-B0
+    re.compile(r'^[A-Z][a-zA-Z0-9]+\.[A-Z]{2,}-[A-Z0-9]+$'),
+
     # 下划线前缀变量: _num, _sys, _jdA_Fault 等
     re.compile(r'^_[a-zA-Z]'),
 

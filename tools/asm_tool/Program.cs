@@ -39,21 +39,25 @@ switch (command)
     case "dump-il":
         CmdDumpIl(module, extra);
         break;
+    case "extract-strings":
+        CmdExtractStrings(module, extra);
+        break;
     default:
         Console.WriteLine("""
 ASM Tool - ASG Assembly Manipulation Tool
 Usage: dotnet run -- <command> [asmPath] [args]
 
 Commands:
-  analyze <filter>       Analyze classes containing <filter>
-  find-strings <pattern> Find strings containing <pattern>
-  find-class <pattern>   Find classes containing string <pattern>
-  generate-csm [outfile]   Extract CSM messages and generate zh-cn.json
-  patch-csm [outfile]      Patch assembly with GetLoc calls for CSM units 1 & 2
+  analyze <filter>            Analyze classes containing <filter>
+  find-strings <pattern>      Find strings containing <pattern>
+  find-class <pattern>        Find classes containing string <pattern>
+  generate-csm [outfile]      Extract CSM messages and generate zh-cn.json
+  patch-csm [outfile]         Patch assembly with GetLoc calls for CSM units 1 & 2
   replace-strings <xlfDir> [excludeTmx]  Static string replacement
-  inject-hook <hookDll>   Inject Hook.Init() call at assembly entry point
-  classify-context [outfile] Classify ldstr as UI/assertion/exception via IL context
-  dump-il <filter>       Dump IL for matching types
+  inject-hook <hookDll>       Inject Hook.Init() call at assembly entry point
+  classify-context [outfile]  Classify ldstr as UI/assertion/exception via IL context
+  dump-il <filter>            Dump IL for matching types
+  extract-strings [outfile]   Extract ALL strings + detect Concat/Format patterns → CSV
 """);
         break;
 }
@@ -347,7 +351,7 @@ static void CmdPatchCsm(ModuleDefMD module, string outputFile)
 
     // Step 1: Load RtLocalizer.dll and get GetLoc method reference
     var exeDir = Path.GetDirectoryName(Path.GetFullPath(module.Location)) ?? ".";
-    var rtLocDll = Path.Combine(exeDir, "tools", "rtlocalizer", "bin", "Release", "net10.0", "RtLocalizer.dll");
+    var rtLocDll = Path.Combine(exeDir, "tools", "rtlocalizer", "bin", "Release", "net48", "RtLocalizer.dll");
     if (!File.Exists(rtLocDll))
     {
         Console.WriteLine($"  [ERROR] RtLocalizer.dll not found at {rtLocDll}");
@@ -369,46 +373,17 @@ static void CmdPatchCsm(ModuleDefMD module, string outputFile)
 
     int totalPatches = 0;
 
-    // ===== Unit 1: CSM display text (ELE9 Incoming/Ongoing methods) =====
-    totalPatches += PatchUnit(module, getLocMethod, 1,
-        searches: ["Incoming Conditions", "Ongoing Conditions"],
-        matchCall: null); // Patch ALL non-framework string calls in these methods
-
-    // ===== Unit 2: CSM voice/TTS =====
-    // The CSM message ToString (CSM {0}: [{1}, {2}, {3}]) is in FAWoIYgrlQ6CT9APRAYf.m7iW6RgrvqnRLpE5DNrv
-    // TTS playback happens in the voice handler class
-    // Search for "CSM {0}" to find CSM message type, then patch its string getters
-    totalPatches += PatchUnit(module, getLocMethod, 2,
-        searches: ["CSM {0}: [{1}"]);
-
-    // ===== Unit 3: Nav task parameter names (Install methods) =====
-    // Patch ALL non-framework string calls in Install methods
-    totalPatches += PatchUnit(module, getLocMethod, 3,
-        searches: ["uiDialog can't be null"],
-        matchCall: null);
-
-    // ===== Unit 4: Map object descriptions (ReadString in Deserialize methods) =====
-    totalPatches += PatchUnit4(module, getLocMethod);
-
-    // ===== Unit 5: Flight analyzer chart labels =====
-    totalPatches += PatchUnit(module, getLocMethod, 5,
-        searches: ["xGrid", "numPts"],
-        matchCall: null);
-
-    // ===== Unit 6: Checklist names =====
-    totalPatches += PatchUnit(module, getLocMethod, 6,
-        searches: ["\u26a0 no checklist"],
-        matchCall: null);
-
-    // ===== Unit 7: Crew role names =====
-    totalPatches += PatchUnit(module, getLocMethod, 7,
-        searches: ["Role"],
-        matchCall: null);
+    // ===== Render-call wrapper injection (set_Text + DrawText + TextLayout.ctor) =====
+    // Catches text from non-ldstr sources (variables, properties, method returns)
+    // that flow into WinForms controls or Direct2D DrawText.
+    totalPatches += InjectRenderCallWrappersMod(module, rtLocMod);
 
     Console.WriteLine($"\n  Total: {totalPatches} patches");
 
     // Step 3: Save patched assembly
-    module.Write(asmOutputPath);
+    var opts = new dnlib.DotNet.Writer.ModuleWriterOptions(module);
+    opts.MetadataOptions.Flags |= dnlib.DotNet.Writer.MetadataFlags.KeepOldMaxStack;
+    module.Write(asmOutputPath, opts);
     Console.WriteLine($"\n  Saved: {asmOutputPath}");
     Console.WriteLine("  Done!");
 }
@@ -516,6 +491,150 @@ static IMethod? FindGetLocMethodRef(ModuleDefMD targetModule, ModuleDef rtLocMod
         }
     }
     return null;
+}
+
+/// <summary>Find a static method by name with exact parameter count in RtLocalizer (for non-GetLoc methods).</summary>
+static IMethod? FindRtLocMethodRef(ModuleDefMD targetModule, ModuleDef rtLocModule, int paramCount, string methodName)
+{
+    foreach (var t in rtLocModule.Types)
+    {
+        if (t.Name == "StringExtension")
+        {
+            foreach (var m in t.Methods)
+            {
+                if (m.Name == methodName && m.IsStatic && m.Parameters.Count == paramCount)
+                {
+                    return targetModule.Import(m);
+                }
+            }
+        }
+    }
+    return null;
+}
+
+/// <summary>Replace rendering call sites with wrapper methods (set_Text ➔ SetTextLoc, etc.).</summary>
+static int InjectRenderCallWrappersMod(ModuleDefMD module, ModuleDef rtLocMod)
+{
+    var setTextLoc = FindRtLocMethodRef(module, rtLocMod, 2, "SetTextLoc");
+    var drawTextLoc = FindRtLocMethodRef(module, rtLocMod, 5, "DrawTextLoc");
+    var getLocStr = FindRtLocMethodRef(module, rtLocMod, 1, "GetLoc");
+
+    if (setTextLoc == null) Console.WriteLine("  [RenderWrappers] WARN: SetTextLoc not found");
+    if (drawTextLoc == null) Console.WriteLine("  [RenderWrappers] WARN: DrawTextLoc not found");
+    if (getLocStr == null) Console.WriteLine("  [RenderWrappers] WARN: GetLoc(string) not found");
+
+    int setTextCount = 0, textLayoutCount = 0, drawTextCount = 0;
+
+    foreach (var type in module.Types)
+    {
+        foreach (var method in type.Methods)
+        {
+            if (!method.HasBody) continue;
+
+            bool methodModified = false;
+            var instrs = method.Body.Instructions;
+            for (int i = 0; i < instrs.Count; i++)
+            {
+                var instr = instrs[i];
+                if (instr.Operand is not IMethod mr) continue;
+
+                var declType = mr.DeclaringType?.FullName ?? "";
+                var methName = mr.Name ?? "";
+
+                // Case 1: Control.set_Text(string) → SetTextLoc(object, string)
+                if (setTextLoc != null
+                    && (instr.OpCode == OpCodes.Callvirt || instr.OpCode == OpCodes.Call)
+                    && methName == "set_Text"
+                    && declType.Contains("System.Windows.Forms.Control"))
+                {
+                    instr.OpCode = OpCodes.Call;
+                    instr.Operand = setTextLoc;
+                    setTextCount++; methodModified = true;
+                }
+                // Case 2: TextLayout.ctor → store args, GetLoc text, re-push, newobj
+                // newobj stays unchanged (CLR requirement for obfuscated code).
+                // Instead, we intercept the text on the stack BEFORE newobj fires:
+                //   stloc factory  (pop all 5 ctor args to locals)
+                //   stloc text
+                //   stloc format
+                //   stloc width
+                //   stloc height
+                //   ldloc text      (load text back)
+                //   call GetLoc     (translate)
+                //   stloc text      (save translated back)
+                //   ldloc factory   (re-push all 5 args)
+                //   ldloc text
+                //   ldloc format
+                //   ldloc width
+                //   ldloc height
+                //   newobj ...      (original, unchanged — CLR is happy)
+                else if (getLocStr != null
+                    && instr.OpCode == OpCodes.Newobj
+                    && methName == ".ctor"
+                    && declType == "SharpDX.DirectWrite.TextLayout")
+                {
+                    // ctor signature: .ctor(IDisposable factory, string text, TextFormat format, float width, float height)
+                    var factoryVar = new Local(module.CorLibTypes.Object);
+                    var textVar = new Local(module.CorLibTypes.String);
+                    var formatVar = new Local(module.CorLibTypes.Object);
+                    var widthVar = new Local(module.CorLibTypes.Single);
+                    var heightVar = new Local(module.CorLibTypes.Single);
+
+                    method.Body.Variables.Add(factoryVar);
+                    method.Body.Variables.Add(textVar);
+                    method.Body.Variables.Add(formatVar);
+                    method.Body.Variables.Add(widthVar);
+                    method.Body.Variables.Add(heightVar);
+
+                    // Build the intercept sequence.
+                    // Stack before newobj (bottom→top): [factory, text, format, width, height]
+                    // CLR pops from TOP, so stloc order must be height→width→format→text→factory.
+                    var patchInstrs = new Instruction[]
+                    {
+                        Instruction.Create(OpCodes.Stloc, heightVar),   // pop height
+                        Instruction.Create(OpCodes.Stloc, widthVar),    // pop width
+                        Instruction.Create(OpCodes.Stloc, formatVar),   // pop format
+                        Instruction.Create(OpCodes.Stloc, textVar),     // pop text ← THIS is what we translate
+                        Instruction.Create(OpCodes.Stloc, factoryVar),  // pop factory
+                        Instruction.Create(OpCodes.Ldloc, textVar),     // load text
+                        Instruction.Create(OpCodes.Call, getLocStr),    // GetLoc(text) → translated text
+                        Instruction.Create(OpCodes.Stloc, textVar),     // save translated text back
+                        Instruction.Create(OpCodes.Ldloc, factoryVar),  // re-push factory
+                        Instruction.Create(OpCodes.Ldloc, textVar),     // re-push translated text
+                        Instruction.Create(OpCodes.Ldloc, formatVar),   // re-push format
+                        Instruction.Create(OpCodes.Ldloc, widthVar),    // re-push width
+                        Instruction.Create(OpCodes.Ldloc, heightVar),   // re-push height
+                    };
+
+                    // Insert before newobj (in reverse order to maintain forward sequence)
+                    for (int j = patchInstrs.Length - 1; j >= 0; j--)
+                        instrs.Insert(i, patchInstrs[j]);
+
+                    i += patchInstrs.Length;
+                    textLayoutCount++; methodModified = true;
+                }
+                // Case 3: RenderTarget.DrawText → DrawTextLoc
+                else if (drawTextLoc != null
+                    && (instr.OpCode == OpCodes.Callvirt || instr.OpCode == OpCodes.Call)
+                    && methName == "DrawText"
+                    && declType.Contains("SharpDX.Direct2D1.RenderTarget"))
+                {
+                    instr.OpCode = OpCodes.Call;
+                    instr.Operand = drawTextLoc;
+                    drawTextCount++; methodModified = true;
+                }
+                }
+
+                // Increase max stack and fix branches for obfuscated methods.
+                // TextLayout intercept adds 13 IL instructions which can overflow short branches.
+                if (methodModified) { method.Body.MaxStack = 32; method.Body.SimplifyBranches(); }
+            }
+        }
+
+    int total = setTextCount + textLayoutCount + drawTextCount;
+    if (total > 0)
+        Console.WriteLine($"  [RenderWrappers] Replaced {setTextCount} set_Text, {textLayoutCount} TextLayout.ctor, {drawTextCount} DrawText calls");
+    return total;
 }
 
 static int InjectGetLocOnStringCalls(MethodDef method, IMethod getLocMethod, int unitId,
@@ -1310,6 +1429,518 @@ static void ClassifyStringUsage(string s, IList<Instruction> instrs, int startId
         if (methodHasIo && s.Length > 3)
             perString[s].Add("io_method");
     }
+}
+
+// ── extract-strings: Comprehensive string extraction + Concat/Format pattern detection ──
+// Scans all IL for ldstr and String.Concat/Format calls, reconstructs format strings
+// for dynamic runtime strings, and outputs a CSV cross-referenced with translations.json.
+static void CmdExtractStrings(ModuleDefMD module, string outputFile)
+{
+    if (string.IsNullOrEmpty(outputFile))
+        outputFile = "extracted_strings.csv";
+
+    // ── Load existing translations for cross-reference ──
+    // module.Location is e.g. "E:\asg-zh-master\ASG_Slayed.exe" — one dir up is project root
+    var moduleDir = Path.GetDirectoryName(Path.GetFullPath(module.Location)) ?? ".";
+    var transJson = Path.Combine(moduleDir, "translations.json");
+    var masterCsv = Path.Combine(moduleDir, "scripts", "xlf", "xlf_merged_single.csv");
+
+    var knownEntries = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal);
+    knownEntries["translations"] = new HashSet<string>(StringComparer.Ordinal);
+    knownEntries["csv"] = new HashSet<string>(StringComparer.Ordinal);
+
+    // Load translations.json
+    if (File.Exists(transJson))
+    {
+        try
+        {
+            var j = JsonSerializer.Deserialize<Dictionary<string, object>>(File.ReadAllText(transJson));
+            if (j != null && j.TryGetValue("entries", out var entriesObj) && entriesObj is JsonElement je)
+            {
+                foreach (var kv in je.EnumerateObject())
+                    knownEntries["translations"].Add(kv.Name);
+            }
+        }
+        catch { }
+        Console.WriteLine($"  translations.json: {knownEntries["translations"].Count} entries");
+    }
+    else Console.WriteLine("  [WARN] translations.json not found — no cross-ref");
+
+    // Load master CSV
+    if (File.Exists(masterCsv))
+    {
+        try
+        {
+            foreach (var line in File.ReadLines(masterCsv).Skip(1))
+            {
+                // CSV columns: source_file,unit_id,segment_id,source,target,context
+                // Extract column 4 (source) — handle quoted fields properly
+                var src = ParseCsvColumn(line, 3); // 0-indexed column index
+                if (src != null && src.Length > 0)
+                    knownEntries["csv"].Add(src);
+            }
+        }
+        catch { }
+        Console.WriteLine($"  master CSV: {knownEntries["csv"].Count} source entries");
+    }
+    else Console.WriteLine("  [WARN] master CSV not found — no cross-ref");
+
+    Console.WriteLine();
+
+    // ── Phase 1: Collect ALL ldstr with source contexts ──
+    var ldstrMap = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal); // text → set of "Type::Method"
+    var concatPatterns = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal); // format string → set of "Type::Method"
+    var formatPatterns = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal); // format string → set of "Type::Method"
+
+    int totalMethods = 0;
+    int totalLdstrOccurrences = 0;
+
+    // Pre-identify String.Concat and String.Format method descriptors
+    // We match by declaring type name and method name (cross-assembly via string comparison)
+    var concatNames = new HashSet<string>(StringComparer.Ordinal)
+    {
+        "System.String::Concat"
+    };
+    var formatNames = new HashSet<string>(StringComparer.Ordinal)
+    {
+        "System.String::Format"
+    };
+
+    foreach (var type in module.Types)
+    {
+        if (!type.HasMethods) continue;
+        foreach (var method in type.Methods)
+        {
+            if (!method.HasBody) continue;
+            totalMethods++;
+            var context = $"{type.FullName}::{method.Name}";
+
+            var instrs = method.Body.Instructions;
+            try { method.Body.SimplifyBranches(); } catch { }
+
+            for (int i = 0; i < instrs.Count; i++)
+            {
+                var instr = instrs[i];
+
+                // ── Track ldstr ──
+                if (instr.OpCode == OpCodes.Ldstr)
+                {
+                    var s = (string)instr.Operand!;
+                    if (string.IsNullOrEmpty(s)) continue;
+                    totalLdstrOccurrences++;
+                    if (!ldstrMap.ContainsKey(s))
+                        ldstrMap[s] = new HashSet<string>();
+                    ldstrMap[s].Add(context);
+                    continue;
+                }
+
+                // ── Detect calls ──
+                if (instr.OpCode != OpCodes.Call && instr.OpCode != OpCodes.Callvirt)
+                    continue;
+                if (instr.Operand is not IMethod called) continue;
+                var declFullName = called.DeclaringType?.FullName ?? "";
+                var methodKey = $"{declFullName}::{called.Name}";
+
+                // ── String.Concat detection ──
+                if (concatNames.Contains(methodKey))
+                {
+                    // Determine arg count from method signature
+                    // Concat(string,string) → 2, Concat(string,string,string) → 3, Concat(string,string,string,string) → 4
+                    // Concat(object) and Concat(params string[]) have different sigs
+                    var sig = called.MethodSig;
+                    if (sig == null) continue;
+                    int paramCount = sig.Params.Count;
+                    // Skip params string[] overload (has exactly 1 param of type string[])
+                    if (paramCount == 1) continue;
+
+                    // Scan backward to find the args
+                    var args = ScanBackwardValuePushes(instrs, i, paramCount);
+                    if (args.Count < paramCount) continue; // couldn't find enough args
+
+                    // Reconstruct: ldstr → static text, anything else → {N}
+                    var parts = new List<string>();
+                    int placeholderIdx = 0;
+                    bool hasDynamic = false;
+                    foreach (var arg in args)
+                    {
+                        if (arg.OpCode == OpCodes.Ldstr)
+                        {
+                            var text = (string)arg.Operand!;
+                            if (text.Length > 0)
+                                parts.Add(text);
+                            // else: empty string from concat, skip it
+                        }
+                        else
+                        {
+                            parts.Add($"{{{placeholderIdx}}}");
+                            placeholderIdx++;
+                            hasDynamic = true;
+                        }
+                    }
+
+                    // Only keep if it has at least one dynamic part (purely static concat is just a ldstr)
+                    // AND at least one static ldstr part (otherwise it's fully dynamic → not a pattern we can use)
+                    if (hasDynamic)
+                    {
+                        var hasStatic = args.Any(a => a.OpCode == OpCodes.Ldstr && ((string)a.Operand!).Length > 0);
+                        if (hasStatic)
+                        {
+                            var reconstructed = string.Join("", parts);
+                            if (!concatPatterns.ContainsKey(reconstructed))
+                                concatPatterns[reconstructed] = new HashSet<string>();
+                            concatPatterns[reconstructed].Add(context);
+                        }
+                    }
+                }
+
+                // ── String.Format detection ──
+                if (formatNames.Contains(methodKey))
+                {
+                    var sig = called.MethodSig;
+                    if (sig == null) continue;
+                    int paramCount = sig.Params.Count;
+                    // Format format, arg0, arg1, ...  (at least 1 param: the format string)
+                    // Skip params object[] overload (paramCount == 1)
+                    if (paramCount < 2) continue;
+
+                    // Scan backward: the last paramCount instructions before the call are the args
+                    // First arg (bottom of stack) = format string
+                    var args = ScanBackwardValuePushes(instrs, i, paramCount);
+                    if (args.Count < paramCount) continue;
+
+                    // The first arg (lowest on stack, last in the reversed list) should be the format string
+                    // args are in left-to-right order (arg1, arg2, ..., argN)
+                    var formatArg = args[0];
+                    if (formatArg.OpCode == OpCodes.Ldstr)
+                    {
+                        var formatStr = (string)formatArg.Operand!;
+                        if (formatStr.Length > 0 && (formatStr.Contains("{0") || formatStr.Contains("{1")))
+                        {
+                            if (!formatPatterns.ContainsKey(formatStr))
+                                formatPatterns[formatStr] = new HashSet<string>();
+                            formatPatterns[formatStr].Add(context);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // ── Phase 2: Cross-reference and write CSV ──
+    Console.WriteLine($"Methods scanned:        {totalMethods}");
+    Console.WriteLine($"Total ldstr occurrences: {totalLdstrOccurrences}");
+    Console.WriteLine($"Unique ldstr strings:    {ldstrMap.Count}");
+    Console.WriteLine($"Concat patterns found:   {concatPatterns.Count}");
+    Console.WriteLine($"Format patterns found:   {formatPatterns.Count}");
+    Console.WriteLine();
+
+    using var sw = new StreamWriter(outputFile, false, System.Text.Encoding.UTF8);
+    sw.WriteLine("source,type,context,in_translations,in_csv,occurrences,likely_ui");
+
+    int written = 0;
+    int uiCount = 0;
+
+    // Helper: write one row
+    void WriteRow(string src, string type, string ctx, int occ)
+    {
+        var inTrans = knownEntries["translations"].Contains(src) ? "yes" : "no";
+        var inCsv = knownEntries["csv"].Contains(src) ? "yes" : "no";
+        var likelyUi = IsLikelyUiString(src, type) ? "yes" : "no";
+        sw.WriteLine($"{EscapeCsv(src)},{type},{EscapeCsv(ctx)},{inTrans},{inCsv},{occ},{likelyUi}");
+        written++;
+        if (likelyUi == "yes") uiCount++;
+    }
+
+    // Write all ldstr (sorted by likely_ui first, then alphabetically)
+    foreach (var kv in ldstrMap.OrderByDescending(x => IsLikelyUiString(x.Key, "ldstr")).ThenBy(x => x.Key))
+    {
+        var src = kv.Key;
+        var ctx = string.Join("; ", kv.Value.OrderBy(x => x).Take(5));
+        if (kv.Value.Count > 5) ctx += $" ... (+{kv.Value.Count - 5} more)";
+        WriteRow(src, "ldstr", ctx, kv.Value.Count);
+    }
+
+    // Write concat patterns (all likely_ui)
+    foreach (var kv in concatPatterns.OrderBy(x => x.Key))
+    {
+        var ctx = string.Join("; ", kv.Value.OrderBy(x => x).Take(3));
+        if (kv.Value.Count > 3) ctx += $" ... (+{kv.Value.Count - 3} more)";
+        WriteRow(kv.Key, "concat", ctx, kv.Value.Count);
+    }
+
+    // Write format patterns (all likely_ui)
+    foreach (var kv in formatPatterns.OrderBy(x => x.Key))
+    {
+        var ctx = string.Join("; ", kv.Value.OrderBy(x => x).Take(3));
+        if (kv.Value.Count > 3) ctx += $" ... (+{kv.Value.Count - 3} more)";
+        WriteRow(kv.Key, "format", ctx, kv.Value.Count);
+    }
+
+    Console.WriteLine($"Output CSV: {outputFile} ({written} rows, {uiCount} likely UI)");
+    Console.WriteLine();
+
+    // ── Summary of NEW strings (not in translations or CSV) ──
+    var newLdstr = ldstrMap.Where(kv => !knownEntries["translations"].Contains(kv.Key) && !knownEntries["csv"].Contains(kv.Key)).ToList();
+    var newConcat = concatPatterns.Where(kv => !knownEntries["translations"].Contains(kv.Key) && !knownEntries["csv"].Contains(kv.Key)).ToList();
+    var newFormat = formatPatterns.Where(kv => !knownEntries["translations"].Contains(kv.Key) && !knownEntries["csv"].Contains(kv.Key)).ToList();
+
+    Console.WriteLine("=== NEW strings not in translations.json or master CSV ===");
+    Console.WriteLine($"  New ldstr:   {newLdstr.Count} (UI: {newLdstr.Count(kv => IsLikelyUiString(kv.Key, "ldstr"))})");
+    Console.WriteLine($"  New concat:  {newConcat.Count}");
+    Console.WriteLine($"  New format:  {newFormat.Count}");
+
+    if (newLdstr.Count > 0)
+    {
+        Console.WriteLine("\nNew likely-UI ldstr (up to 30):");
+        foreach (var (text, ctxs) in newLdstr.Where(kv => IsLikelyUiString(kv.Key, "ldstr")).Take(30))
+        {
+            var sampleCtx = ctxs.First();
+            Console.WriteLine($"  \"{EscapeStr(text)}\"  ← {sampleCtx}");
+        }
+    }
+    if (newConcat.Count > 0)
+    {
+        Console.WriteLine("\nNew concat patterns:");
+        foreach (var (text, ctxs) in newConcat.Take(20))
+        {
+            var sampleCtx = ctxs.First();
+            Console.WriteLine($"  \"{EscapeStr(text)}\"  ← {sampleCtx}");
+        }
+    }
+    if (newFormat.Count > 0)
+    {
+        Console.WriteLine("\nNew format patterns:");
+        foreach (var (text, ctxs) in newFormat.Take(20))
+        {
+            var sampleCtx = ctxs.First();
+            Console.WriteLine($"  \"{EscapeStr(text)}\"  ← {sampleCtx}");
+        }
+    }
+    Console.WriteLine();
+    Console.WriteLine("Done! Add new strings to master CSV for translation.");
+}
+
+/// <summary>Heuristic: is this string likely user-visible UI text (vs internal code identifier, field name, path, etc.)?</summary>
+static bool IsLikelyUiString(string s, string type)
+{
+    // Concat and Format patterns are UI candidates, but filter out identifier templates
+    if (type == "concat" || type == "format")
+    {
+        // If after removing placeholders only identifier chars remain, it's a serialization key
+        if (s.Contains("{0") || s.Contains("{1"))
+        {
+            var stripped = System.Text.RegularExpressions.Regex.Replace(s, @"\{\d+\}", "");
+            if (stripped.Length > 0 && stripped.All(c => char.IsLetterOrDigit(c) || c is '.' or '_'))
+            {
+                if (!stripped.Contains(' ') && stripped.Length < 30)
+                    return false;
+            }
+        }
+        return true;
+    }
+
+    // Empty or whitespace → no
+    if (string.IsNullOrWhiteSpace(s)) return false;
+
+    // Starts with '.' → field name (.fusionLines, .soundEmitterFactory) → no
+    if (s[0] == '.') return false;
+    // Starts with '_' → private field (_fusionPower, _status) → no
+    if (s[0] == '_') return false;
+
+    // Starts with digit → IDs, counts → no
+    if (char.IsDigit(s[0]) && s.All(c => char.IsDigit(c) || c is '.' or '-' or '+' or 'e' or 'E'))
+        return false;
+
+    // Pure registry path → no
+    if (s.StartsWith("SOFTWARE\\", StringComparison.OrdinalIgnoreCase) ||
+        s.StartsWith("HKEY_", StringComparison.OrdinalIgnoreCase))
+        return false;
+
+    // Contains path separators → file paths → no
+    if (s.Contains('\\') || s.Contains(":/")) return false;
+
+    // File extensions → resource refs → skip
+    string[] exts = { ".json", ".xml", ".md", ".exe", ".dll", ".txt", ".png", ".wav", ".ogg", ".cs", ".unity" };
+    foreach (var ext in exts)
+        if (s.EndsWith(ext, StringComparison.OrdinalIgnoreCase)) return false;
+
+    // Very short → unlikely UI (but keep if it has UI chars)
+    if (s.Length <= 2)
+    {
+        return s.Any(c => c > 127 || c is '§' or '○' or '⚠' or '°' or '●' or '○' or '◆' or '◇' or '★' or '☆');
+    }
+
+    // All-numeric string → no
+    if (s.All(c => char.IsDigit(c) || c is ' ' or '.' or '-' or '+' or ',' or '%' or 'x' or '×'))
+        return s.Length > 3; // "100%" or "3.14" could be UI, "17" or "42" is probably not
+
+    // Has special UI characters → almost certainly UI
+    if (s.Any(c => c is '§' or '○' or '⚠' or '°' or '●' or '◆' or '◇' or '★' or '☆' or '☀' or '▶' or '◆' or '⊙'))
+        return true;
+
+    // Contains {0} style placeholder → template string → check if it's UI or code identifier
+    if (s.Contains("{0") || s.Contains("{1"))
+    {
+        // If removing all {N} leaves only identifier chars (. _ letters digits), it's a
+        // serialization key template (e.g. "{0}_status", "{0}.multiLabel", "{0}lst") → skip
+        var stripped = System.Text.RegularExpressions.Regex.Replace(s, @"\{\d+\}", "");
+        if (stripped.Length > 0 && stripped.All(c => char.IsLetterOrDigit(c) || c is '.' or '_'))
+        {
+            // But keep it if it has spaces or looks like natural language
+            if (!stripped.Contains(' ') && stripped.Length < 30)
+                return false;
+        }
+        return true; // has multi-word content around placeholders → UI
+    }
+
+    // Has spaces and mixed case → natural language → likely UI
+    bool hasSpace = s.Contains(' ');
+    bool hasUpper = s.Any(char.IsUpper);
+    bool hasLower = s.Any(char.IsLower);
+
+    if (hasSpace && hasUpper && hasLower) return true;
+    if (hasSpace && s.Length > 10) return true; // long multi-word → UI
+
+    // Starts with lowercase letter + has spaces → UI (e.g., "back to Earth")
+    if (hasSpace && char.IsLower(s[0]) && hasUpper) return true;
+
+    // Contains punctuation typical of UI text
+    if (s.Contains(',') && hasSpace) return true;
+    if (s.Contains(':') && hasSpace) return true;
+
+    // Pure code identifier (ASCII alphanumeric + underscore, no spaces) → skip
+    if (s.All(c => char.IsLetterOrDigit(c) || c == '_') && !hasSpace)
+    {
+        // Exception: if it's all uppercase and >2 chars but also all same case, might be acronym/UI label
+        // But be conservative: only keep genuinely multi-word-like patterns
+        if (s.All(char.IsUpper) && s.Length > 2 && s.Length < 10)
+        {
+            // Check it's not a single word like "UID", "TEXT", "MODE" etc.
+            // These show up in many contexts and are usually enum/property names
+            return false;
+        }
+        return false;
+    }
+
+    // Has non-ASCII chars (CJK, accented, etc.) → could be existing translation
+    if (s.Any(c => c > 127)) return true;
+
+    // Format strings like "OS: {0}" are caught above by {0} check
+    // Numbers like "3.14" → probably UI (display value)
+
+    return false;
+}
+
+/// <summary>Scan backward from a call instruction to find the last N value-pushing instructions (the call's arguments).</summary>
+static List<Instruction> ScanBackwardValuePushes(IList<Instruction> instrs, int callIndex, int count)
+{
+    var result = new List<Instruction>();
+    int found = 0;
+    for (int i = callIndex - 1; i >= 0 && found < count; i--)
+    {
+        var instr = instrs[i];
+        if (IsValuePush(instr))
+        {
+            result.Add(instr);
+            found++;
+        }
+    }
+    result.Reverse(); // reverse to get left-to-right argument order
+    return result;
+}
+
+/// <summary>Check if an instruction pushes a new value onto the evaluation stack.</summary>
+static bool IsValuePush(Instruction instr)
+{
+    switch (instr.OpCode.Code)
+    {
+        // Load constant
+        case Code.Ldnull:
+        case Code.Ldstr:
+        // Load local
+        case Code.Ldloc_0: case Code.Ldloc_1: case Code.Ldloc_2: case Code.Ldloc_3:
+        case Code.Ldloc_S:
+        case Code.Ldloca_S:
+        // Load argument
+        case Code.Ldarg_0: case Code.Ldarg_1: case Code.Ldarg_2: case Code.Ldarg_3:
+        case Code.Ldarg_S:
+        case Code.Ldarga_S:
+        // Load integer constant
+        case Code.Ldc_I4_M1: case Code.Ldc_I4_0: case Code.Ldc_I4_1:
+        case Code.Ldc_I4_2: case Code.Ldc_I4_3: case Code.Ldc_I4_4:
+        case Code.Ldc_I4_5: case Code.Ldc_I4_6: case Code.Ldc_I4_7:
+        case Code.Ldc_I4_8:
+        case Code.Ldc_I4_S: case Code.Ldc_I4:
+        case Code.Ldc_I8: case Code.Ldc_R4: case Code.Ldc_R8:
+        // Load field
+        case Code.Ldfld: case Code.Ldflda: case Code.Ldsfld: case Code.Ldsflda:
+        // Load element
+        case Code.Ldelem: case Code.Ldelem_I: case Code.Ldelem_I1: case Code.Ldelem_I2:
+        case Code.Ldelem_I4: case Code.Ldelem_I8: case Code.Ldelem_R4: case Code.Ldelem_R8:
+        case Code.Ldelem_Ref: case Code.Ldelem_U1: case Code.Ldelem_U2: case Code.Ldelem_U4:
+        case Code.Ldlen:
+        // Load indirect
+        case Code.Ldind_I: case Code.Ldind_I1: case Code.Ldind_I2: case Code.Ldind_I4:
+        case Code.Ldind_I8: case Code.Ldind_R4: case Code.Ldind_R8: case Code.Ldind_Ref:
+        case Code.Ldind_U1: case Code.Ldind_U2: case Code.Ldind_U4:
+        // Address-of
+        case Code.Ldtoken:
+        // Box
+        case Code.Box:
+        // New
+        case Code.Newarr: case Code.Newobj:
+        // Dup (duplicates top of stack — still a push)
+        case Code.Dup:
+        // Sizeof
+        case Code.Sizeof:
+        // Call and Callvirt (if non-void return — handled by caller)
+        case Code.Call: case Code.Callvirt:
+            return true;
+        default:
+            return false;
+    }
+}
+
+/// <summary>Parse a column from a CSV line, handling quoted fields properly.</summary>
+static string? ParseCsvColumn(string line, int colIndex)
+{
+    int currentCol = 0;
+    bool inQuotes = false;
+    for (int i = 0; i < line.Length; i++)
+    {
+        if (line[i] == '"') { inQuotes = !inQuotes; continue; }
+        if (!inQuotes && line[i] == ',')
+        {
+            currentCol++;
+            continue;
+        }
+        if (currentCol == colIndex)
+        {
+            // Collect rest of this column (until next unquoted comma)
+            int start = i;
+            int end = start;
+            bool q = false;
+            while (end < line.Length)
+            {
+                if (line[end] == '"') q = !q;
+                else if (!q && line[end] == ',') break;
+                end++;
+            }
+            var val = line[start..end].Trim();
+            // Unescape: remove surrounding quotes, replace "" with "
+            if (val.Length >= 2 && val[0] == '"' && val[^1] == '"')
+                val = val[1..^1].Replace("\"\"", "\"");
+            return val;
+        }
+    }
+    return null;
+}
+
+static string EscapeCsv(string s)
+{
+    if (s.Contains(',') || s.Contains('"') || s.Contains('\n') || s.Contains('\r'))
+        return "\"" + s.Replace("\"", "\"\"") + "\"";
+    return s;
 }
 
 static string EscapeStr(string s) =>
